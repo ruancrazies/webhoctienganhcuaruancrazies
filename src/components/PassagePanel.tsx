@@ -1,59 +1,13 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
 import type { ClientPassage, RevealedPassage } from "@/core/types";
 import { Icon } from "@/components/Icon";
+import { useSpeech } from "@/lib/useSpeech";
 
 const SKILL_LABEL = { reading: "Bài đọc", listening: "Bài nghe" } as const;
 
-/** Tách lời thoại thành các đoạn ngắn: Chrome tự dừng giọng đọc nếu một lần đọc quá dài. */
-const chunks = (text: string) => text.split(/\n+/).flatMap((line) => line.match(/[^.!?]+[.!?]*\s*/g) ?? [line]).map((s) => s.trim()).filter(Boolean);
-
-function useSpeech(text: string) {
-  const [playing, setPlaying] = useState(false);
-  const run = useRef(0); // đổi số này để hủy chuỗi đang đọc
-
-  const stop = () => {
-    run.current += 1;
-    setPlaying(false);
-    try {
-      speechSynthesis.cancel();
-    } catch {
-      /* bỏ qua */
-    }
-  };
-
-  const play = (rate: number) => {
-    if (typeof speechSynthesis === "undefined") return;
-    stop();
-    const mine = run.current;
-    const parts = chunks(text);
-    const voices = speechSynthesis.getVoices();
-    const voice = voices.find((v) => v.lang.toLowerCase().startsWith("en-us")) ?? voices.find((v) => v.lang.toLowerCase().startsWith("en"));
-    const next = (i: number) => {
-      if (run.current !== mine) return;
-      if (i >= parts.length) {
-        setPlaying(false);
-        return;
-      }
-      const u = new SpeechSynthesisUtterance(parts[i]);
-      u.lang = "en-US";
-      u.rate = rate;
-      if (voice) u.voice = voice;
-      u.onend = () => next(i + 1);
-      u.onerror = () => setPlaying(false);
-      speechSynthesis.speak(u);
-    };
-    setPlaying(true);
-    next(0);
-  };
-
-  useEffect(() => stop, []); // chỉ dọn (hủy giọng đọc) khi rời bài
-  return { playing, play, stop };
-}
-
 function Listening({ passage }: { passage: ClientPassage }) {
-  const { playing, play, stop } = useSpeech(passage.speech ?? "");
+  const { playing, play, stop } = useSpeech([passage.speech ?? ""]);
   return (
     <div className="stack" style={{ gap: 10 }}>
       {passage.audioUrl ? (

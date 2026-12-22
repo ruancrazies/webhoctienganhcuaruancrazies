@@ -3,8 +3,11 @@ import type { NextConfig } from "next";
 const config: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
-  // levels.yml được đọc lúc chạy (server/config.ts): phải đóng gói cùng hàm serverless trên Vercel.
-  outputFileTracingIncludes: { "/**": ["./content/taxonomy/levels.yml"] },
+  // levels.yml (server/config.ts) và bài đọc (server/readingLibrary.ts) được đọc lúc chạy: phải đóng gói cùng hàm serverless trên Vercel.
+  outputFileTracingIncludes: {
+    "/**": ["./content/taxonomy/levels.yml"],
+    "/read/**": ["./content/reading/texts/*.json"],
+  },
   async headers() {
     return [
       {

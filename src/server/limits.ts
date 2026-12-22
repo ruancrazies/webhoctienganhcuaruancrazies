@@ -14,3 +14,5 @@ export const COSMETIC_EQUIP_PER_HOUR = 60; // đổi theme/avatar/khung
 export const COSMETIC_POLL_PER_HOUR = 240; // trình duyệt hỏi thông báo tối đa mỗi phút một lần mỗi tab
 export const EVENT_CLAIM_PER_HOUR = 60; // nhận thưởng nhiệm vụ sự kiện
 export const ADMIN_PER_MINUTE = 30; // mọi thao tác của trang quản trị (mỗi admin)
+export const READ_LOOKUP_PER_MINUTE = 60; // bấm từ để tra nghĩa trong bài đọc
+export const READ_DONE_PER_HOUR = 60;

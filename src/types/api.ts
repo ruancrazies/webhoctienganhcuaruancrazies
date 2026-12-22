@@ -71,6 +71,11 @@ export type MarkReviewedRequest = z.infer<typeof markReviewedSchema>;
 export const claimQuestSchema = z.object({ quest: z.enum(["learn", "review", "play", "test", "all"]) });
 export type ClaimQuestRequest = z.infer<typeof claimQuestSchema>;
 
+export const readLookupSchema = z.object({ w: z.string().trim().min(1).max(40) });
+export type ReadLookupQuery = z.infer<typeof readLookupSchema>;
+export const readDoneSchema = z.object({ slug: z.string().regex(/^[a-z0-9-]{1,80}$/), level: z.enum(["easy", "medium", "hard"]) });
+export type ReadDoneRequest = z.infer<typeof readDoneSchema>;
+
 export const practiceStartSchema = z.object({});
 export const practiceSubmitSchema = z.object({
   testId: z.uuid(),
@@ -137,6 +142,10 @@ export type LearnCard = {
 };
 /** `nextCursor` undefined = đã tới cuối; "Làm mới" khi đó quay lại đầu danh sách. */
 export type LearnPage = { items: LearnCard[]; nextCursor?: string; mode: LearnMode };
+
+/** Nghĩa của một từ trong bài đọc. `locked`: từ thuộc cấp chưa mở nên chưa đánh dấu "Đã học" được. */
+export type ReadWord = Pick<LearnCard, "wordId" | "en" | "pos" | "vi" | "viAlt" | "ipa" | "cefr" | "state"> & { locked: boolean };
+export type ReadLookupResponse = { form: string; words: ReadWord[] };
 
 export type ExamStartResponse = { examId: string; items: Question[]; passages: ClientPassage[]; expiresAt: string; resumed: boolean };
 export type ExamResult = {

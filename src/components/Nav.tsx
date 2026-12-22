@@ -7,7 +7,7 @@ import { Icon, type IconName } from "./Icon";
 
 /** Bốn tab, mỗi thứ chỉ nằm ở một nơi. URL cũ giữ nguyên; chỉ đổi nơi sắp xếp: /insights thuộc tab Học, /results thuộc tab Tôi. */
 const TABS: { href: string; label: string; icon: IconName; match: (p: string) => boolean }[] = [
-  { href: "/", label: "Học", icon: "book", match: (p) => p === "/" || /^\/(level|learn|exam|play|insights)(\/|$)/.test(p) },
+  { href: "/", label: "Học", icon: "book", match: (p) => p === "/" || /^\/(level|learn|read|exam|play|insights)(\/|$)/.test(p) },
   { href: "/quests", label: "Nhiệm vụ", icon: "target", match: (p) => p.startsWith("/quests") },
   { href: "/leaderboard", label: "Xếp hạng", icon: "trophy", match: (p) => p.startsWith("/leaderboard") },
   { href: "/profile", label: "Tôi", icon: "user", match: (p) => /^\/(profile|results)(\/|$)/.test(p) },

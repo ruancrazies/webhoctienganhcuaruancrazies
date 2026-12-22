@@ -1,0 +1,107 @@
+import { buildCloze, isReadLevel, lemmaCandidates, levelForCefr, availableLevel, normalizeForm, type CatalogEntry, type ReadCloze, type ReadLevel, type ReadText } from "../../core/reading";
+import { learnState } from "../../core/srs";
+import { dayNo } from "../../core/streak";
+import type { Word } from "../../core/types";
+import type { ReadDoneRequest, ReadLookupQuery, ReadLookupResponse, ReadWord } from "../../types/api";
+import { ServiceError } from "../errors";
+import { HOUR, MINUTE, READ_DONE_PER_HOUR, READ_LOOKUP_PER_MINUTE } from "../limits";
+import { hitRateLimit } from "../ratelimit";
+import { catalog, catalogEntry, loadArticle } from "../readingLibrary";
+import { progressFor, readMarks, saveRead, wordsByEn, wordsByKeys, type ReadMark } from "../repo";
+import { logActivity } from "./activity";
+import { nowOf, type Ctx } from "./ctx";
+import { currentStudyLevel, getLevelStatuses } from "./levels";
+
+const MAX_SENSES = 4;
+
+/** Dấu "đã đọc" là phần phụ: DB lỗi (vd chưa áp migration 0022) thì vẫn đọc bài được, chỉ không hiện dấu. */
+async function marksSafe(userId: string, article?: string): Promise<ReadMark[]> {
+  try {
+    return await readMarks(userId, article);
+  } catch (e) {
+    console.error("[reading] không đọc được bài đã đọc:", e);
+    return [];
+  }
+}
+
+export type LibraryRow = CatalogEntry & { done: ReadLevel[] };
+export type ReadingLibrary = { rows: LibraryRow[]; level: ReadLevel; today: LibraryRow };
+
+/** Danh sách bài, mức mặc định theo cấp đang học, và bài gợi ý của ngày (ưu tiên bài chưa đọc). */
+export async function getReadingLibrary(userId: string, wantLevel?: string, ctx: Ctx = {}): Promise<ReadingLibrary> {
+  const [marks, cefr] = await Promise.all([marksSafe(userId), isReadLevel(wantLevel) ? null : currentStudyLevel(userId)]);
+  const done = new Map<string, ReadLevel[]>();
+  for (const m of marks) done.set(m.article, [...(done.get(m.article) ?? []), m.level]);
+  const rows = catalog.map((c) => ({ ...c, done: done.get(c.slug) ?? [] }));
+  const unread = rows.filter((r) => r.done.length === 0);
+  const pool = unread.length ? unread : rows;
+  // Bước nhảy nguyên tố để hai ngày liền nhau không ra hai bài cạnh nhau trong bảng chữ cái.
+  const today = pool[(dayNo(nowOf(ctx)) * 73) % pool.length];
+  return { rows, level: isReadLevel(wantLevel) ? wantLevel : levelForCefr(cefr!), today };
+}
+
+async function toReadWords(userId: string, words: Word[]): Promise<ReadWord[]> {
+  if (!words.length) return [];
+  const [progress, statuses] = await Promise.all([progressFor(userId, words.map((w) => w.id)), getLevelStatuses(userId)]);
+  const unlocked = new Set(statuses.filter((s) => s.unlocked).map((s) => s.cefr));
+  return words.map((w) => ({
+    wordId: w.id, en: w.en, pos: w.pos, vi: w.vi, viAlt: w.viAlt ?? [], ipa: w.ipa, cefr: w.cefr,
+    state: learnState(progress.get(w.id)), locked: !unlocked.has(w.cefr),
+  }));
+}
+
+export type ArticleView = {
+  entry: CatalogEntry;
+  level: ReadLevel;
+  paras: string[];
+  vocab: (ReadWord & { form: string })[];
+  cloze: ReadCloze[];
+  done: ReadLevel[];
+  next: CatalogEntry | null;
+};
+
+/** null = không có bài này. Mức không có thì trả mức gần nhất. */
+export async function getReadingArticle(userId: string, slug: string, wantLevel?: string): Promise<ArticleView | null> {
+  const entry = catalogEntry(slug);
+  const article = entry && loadArticle(slug);
+  if (!entry || !article) return null;
+  const level = availableLevel(entry.words, isReadLevel(wantLevel) ? wantLevel : levelForCefr(await currentStudyLevel(userId)));
+  const text = article.levels[level] as ReadText;
+
+  const [marks, words] = await Promise.all([marksSafe(userId), wordsByKeys(text.vocab.map((v) => v.key))]);
+  const cards = await toReadWords(userId, words);
+  const cardOf = new Map(words.map((w, i) => [w.key, cards[i]]));
+  const vocab = text.vocab.flatMap((v) => {
+    const c = cardOf.get(v.key);
+    return c ? [{ ...c, form: v.form }] : [];
+  });
+
+  // Gợi ý bài sau: cùng chủ đề và chưa đọc, đi tiếp theo thứ tự danh mục rồi quay vòng.
+  const read = new Set(marks.map((m) => m.article));
+  const at = catalog.indexOf(entry);
+  const after = [...catalog.slice(at + 1), ...catalog.slice(0, at)];
+  const next = after.find((c) => c.topic === entry.topic && !read.has(c.slug)) ?? after.find((c) => !read.has(c.slug)) ?? null;
+
+  return { entry, level, paras: text.paras, vocab, cloze: buildCloze(text, Math.random), done: marks.filter((m) => m.article === slug).map((m) => m.level), next };
+}
+
+/** Tra một từ bấm trong bài: đúng dạng gặp trước, rồi tới dạng gốc (studies → study). Không thấy thì trả danh sách rỗng. */
+export async function lookupWord(q: ReadLookupQuery, userId: string): Promise<ReadLookupResponse> {
+  if (!(await hitRateLimit(`read-lookup:${userId}`, MINUTE, READ_LOOKUP_PER_MINUTE))) {
+    throw new ServiceError(429, "RATE_LIMITED", "Bạn tra từ quá nhanh, chờ một chút nhé");
+  }
+  const forms = lemmaCandidates(q.w);
+  const rank = new Map(forms.map((f, i) => [f, i]));
+  const words = (await wordsByEn(forms)).sort((a, b) => rank.get(a.en)! - rank.get(b.en)!).slice(0, MAX_SENSES);
+  return { form: normalizeForm(q.w), words: await toReadWords(userId, words) };
+}
+
+export async function markRead(req: ReadDoneRequest, userId: string): Promise<{ ok: true }> {
+  if (catalogEntry(req.slug)?.words[req.level] === undefined) throw new ServiceError(404, "ARTICLE_NOT_FOUND", "Không tìm thấy bài đọc");
+  if (!(await hitRateLimit(`read-done:${userId}`, HOUR, READ_DONE_PER_HOUR))) {
+    throw new ServiceError(429, "RATE_LIMITED", "Bạn thao tác quá nhiều, hãy nghỉ một chút");
+  }
+  await saveRead(userId, req.slug, req.level);
+  await logActivity(userId, "read/done", { article: req.slug, level: req.level });
+  return { ok: true };
+}

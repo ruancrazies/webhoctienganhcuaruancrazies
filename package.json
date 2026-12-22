@@ -29,6 +29,7 @@
     "new:avatar": "tsx scripts/cosmetics/new.ts avatar",
     "new:frame": "tsx scripts/cosmetics/new.ts frame",
     "new:scene": "tsx scripts/cosmetics/new-scene.ts",
+    "reading:import": "tsx scripts/reading/import.ts",
     "test:e2e": "playwright test"
   },
   "dependencies": {
