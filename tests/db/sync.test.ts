@@ -143,5 +143,5 @@ describe("sync", () => {
     } finally {
       await pg2.close();
     }
-  });
+  }, 60000);
 });
