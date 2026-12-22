@@ -1,14 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { memo, useEffect, useMemo, useRef, useState, type FormEvent, type MouseEvent } from "react";
+import { memo, useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent, type MouseEvent } from "react";
 import { Icon } from "@/components/Icon";
-import { isHeading, normalizeForm, paraText, tokenize, type ReadCloze, type ReadLevel } from "@/core/reading";
+import { isHeading, normalizeForm, paraText, tokenize, type ReadCloze, type ReadLevel, type ReadTopic } from "@/core/reading";
 import { apiGet, apiPost, errorMessage } from "@/lib/api";
 import { STATE_LABEL, posLabel } from "@/lib/format";
 import { sfx, speak } from "@/lib/sound";
 import { useSpeech } from "@/lib/useSpeech";
 import type { ReadLookupResponse, ReadWord } from "@/types/api";
+import { TopicArt } from "../TopicArt";
 
 type Props = {
   slug: string;
@@ -17,8 +18,62 @@ type Props = {
   vocab: (ReadWord & { form: string })[];
   cloze: ReadCloze[];
   alreadyDone: boolean;
-  next: { title: string; href: string } | null;
+  next: { title: string; topic: ReadTopic; minutes: number; href: string } | null;
 };
+
+// ---- cỡ chữ: nhớ trên máy này, mọi bài dùng chung ----
+const SIZE_KEY = "eg-read-size";
+const SIZES = [17, 19, 21, 24];
+const DEFAULT_SIZE = 1;
+const sizeListeners = new Set<() => void>();
+let sizeNow: number | null = null;
+function readSize(): number {
+  if (sizeNow === null) {
+    let v = NaN;
+    try {
+      v = Number(localStorage.getItem(SIZE_KEY) ?? NaN);
+    } catch {
+      /* trình duyệt chặn lưu trữ: dùng cỡ mặc định */
+    }
+    sizeNow = SIZES[v] ? v : DEFAULT_SIZE;
+  }
+  return sizeNow;
+}
+function setSize(v: number) {
+  sizeNow = v;
+  try {
+    localStorage.setItem(SIZE_KEY, String(v));
+  } catch {
+    /* không nhớ được thì vẫn đổi cho lần đọc này */
+  }
+  sizeListeners.forEach((f) => f());
+}
+const onSize = (f: () => void) => {
+  sizeListeners.add(f);
+  return () => void sizeListeners.delete(f);
+};
+
+/** Vạch tiến độ: đáy màn hình đã đi tới đâu trong bài. Ghi thẳng vào style để cuộn không phải vẽ lại cả bài. */
+function useProgress() {
+  const article = useRef<HTMLElement>(null);
+  const bar = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    const paint = () => {
+      const r = article.current?.getBoundingClientRect();
+      if (!r || !bar.current) return;
+      const p = Math.min(1, Math.max(0, (window.innerHeight - r.top) / r.height));
+      bar.current.style.scale = `${p} 1`;
+    };
+    paint();
+    window.addEventListener("scroll", paint, { passive: true });
+    window.addEventListener("resize", paint);
+    return () => {
+      window.removeEventListener("scroll", paint);
+      window.removeEventListener("resize", paint);
+    };
+  }, []);
+  return { article, bar };
+}
 
 /** Một đoạn: mỗi từ là một <span data-w>. Bấm được xử lý ở vùng bao ngoài; người dùng bàn phím tra bằng ô "Tra từ". */
 const Para = memo(function Para({ text, marked, vocab }: { text: string; marked: ReadonlySet<string>; vocab: ReadonlySet<string> }) {
@@ -70,6 +125,8 @@ type Lookup = { form: string; words: ReadWord[] | null; error?: string };
 export function Reader({ slug, level, paras, vocab, cloze: initialCloze, alreadyDone, next }: Props) {
   const texts = useMemo(() => paras.map(paraText), [paras]);
   const speech = useSpeech(texts);
+  const size = useSyncExternalStore(onSize, readSize, () => DEFAULT_SIZE);
+  const { article, bar } = useProgress();
   const [cloze] = useState(initialCloze); // đề được bốc ở server mỗi lần tải: giữ nguyên bộ đầu tiên
   const [learned, setLearned] = useState<ReadonlySet<number>>(() => new Set());
   const [marked, setMarked] = useState<ReadonlySet<string>>(() => new Set());
@@ -126,24 +183,38 @@ export function Reader({ slug, level, paras, vocab, cloze: initialCloze, already
     return paras.map((p) => (isHeading(p) ? 0 : ++n));
   }, [paras]);
 
+  /** Lời ghi bên lề: mỗi từ nên biết nằm cạnh đoạn đầu tiên có nó. */
+  const notes = useMemo(() => {
+    const out: (typeof vocab)[] = paras.map(() => []);
+    const forms = texts.map((t, i) => (isHeading(paras[i]) ? null : new Set(tokenize(t).filter((x) => x.word).map((x) => normalizeForm(x.text)))));
+    for (const v of vocab) {
+      const i = forms.findIndex((f) => f?.has(normalizeForm(v.form)));
+      if (i >= 0) out[i].push(v);
+    }
+    return out;
+  }, [paras, texts, vocab]);
+
   return (
     <>
       <div className="rd-tools">
-        <div className="row">
-          {speech.playing ? (
-            <button type="button" className="btn btn-light" onClick={speech.stop}><Icon name="stop" />Dừng đọc</button>
-          ) : (
-            <>
-              <button type="button" className="btn btn-light" onClick={() => speech.play(0.9)}><Icon name="volume" />Nghe cả bài</button>
-              <button type="button" className="btn btn-light" onClick={() => speech.play(0.7)}><Icon name="turtle" />Nghe chậm</button>
-            </>
-          )}
+        {speech.playing ? (
+          <button type="button" className="rd-tool is-on" onClick={speech.stop}><Icon name="stop" /><span>Dừng đọc</span></button>
+        ) : (
+          <>
+            <button type="button" className="rd-tool" onClick={() => speech.play(0.9)}><Icon name="volume" /><span>Nghe cả bài</span></button>
+            <button type="button" className="rd-tool" onClick={() => speech.play(0.7)}><Icon name="turtle" /><span>Nghe chậm</span></button>
+          </>
+        )}
+        <div className="rd-size" role="group" aria-label="Cỡ chữ">
+          <button type="button" className="rd-tool" disabled={size === 0} onClick={() => setSize(size - 1)} aria-label="Chữ nhỏ hơn">A</button>
+          <button type="button" className="rd-tool" disabled={size === SIZES.length - 1} onClick={() => setSize(size + 1)} aria-label="Chữ to hơn">A</button>
         </div>
         <form className="rd-lookup" onSubmit={onLookupSubmit}>
           <label htmlFor="rd-lookup" className="sr-only">Tra từ tiếng Anh</label>
           <input id="rd-lookup" lang="en" value={typed} onChange={(e) => setTyped(e.target.value)} maxLength={40} placeholder="Tra từ" autoComplete="off" autoCapitalize="none" spellCheck={false} />
-          <button type="submit" className="icon-btn" aria-label="Tra nghĩa"><Icon name="search" size={18} /></button>
+          <button type="submit" className="rd-tool" aria-label="Tra nghĩa"><Icon name="search" size={18} /></button>
         </form>
+        <span className="rd-bar" aria-hidden="true"><span ref={bar} /></span>
       </div>
 
       {vocab.length > 0 ? (
@@ -155,7 +226,7 @@ export function Reader({ slug, level, paras, vocab, cloze: initialCloze, already
         </details>
       ) : null}
 
-      <article className="sheet rd-text" lang="en" onClick={onTextClick}>
+      <article ref={article} className="sheet rd-text" lang="en" onClick={onTextClick} style={{ fontSize: SIZES[size] }}>
         {paras.map((p, i) =>
           isHeading(p) ? (
             <h2 key={i}><Para text={texts[i]} marked={marked} vocab={vocabForms} /></h2>
@@ -163,6 +234,13 @@ export function Reader({ slug, level, paras, vocab, cloze: initialCloze, already
             <div key={i} className="rd-para" data-speaking={speech.at === i || undefined}>
               <button type="button" className="rd-n" lang="vi" aria-label={`Nghe từ đoạn ${numbers[i]}`} title="Nghe từ đoạn này" onClick={() => speech.play(0.9, i)}>{numbers[i]}</button>
               <p><Para text={texts[i]} marked={marked} vocab={vocabForms} /></p>
+              {notes[i].length > 0 ? (
+                <div className="rd-notes" lang="vi" role="group" aria-label={`Từ nên biết ở đoạn ${numbers[i]}`}>
+                  {notes[i].map((v) => (
+                    <button key={v.wordId} type="button" onClick={() => void open(normalizeForm(v.form))}><b lang="en">{v.form}</b> {v.vi}</button>
+                  ))}
+                </div>
+              ) : null}
             </div>
           ),
         )}
@@ -174,7 +252,7 @@ export function Reader({ slug, level, paras, vocab, cloze: initialCloze, already
         {look ? (
           <>
             <div className="rd-dock-head">
-              <b lang="en" className="rd-dock-word">{look.form}</b>
+              <b lang="en" className="rd-en rd-dock-word">{look.form}</b>
               {look.words?.[0]?.ipa ? <span className="wc-ipa">/{look.words[0].ipa.replace(/^\/|\/$/g, "")}/</span> : null}
               <button type="button" className="icon-btn" onClick={() => speak(look.form, { force: true })} aria-label={`Nghe phát âm ${look.form}`}><Icon name="volume" size={18} /></button>
               <button type="button" className="icon-btn" onClick={close} aria-label="Đóng nghĩa của từ"><Icon name="x" size={18} /></button>
@@ -236,7 +314,7 @@ function Finish({ slug, level, cloze, alreadyDone, next }: Pick<Props, "slug" | 
               const ok = picked[i] === c.answer;
               return (
                 <li key={i} className={graded ? `rv${ok ? " right" : ""}` : "rv rd-open"}>
-                  <p lang="en">{c.before}<span className="blank">{graded ? <b className="ok">{c.answer}</b> : picked[i] ?? <span className="sr-only">chỗ trống</span>}</span>{c.after}</p>
+                  <p lang="en" className="rd-en">{c.before}<span className="blank">{graded ? <b className="ok">{c.answer}</b> : picked[i] ?? <span className="sr-only">chỗ trống</span>}</span>{c.after}</p>
                   {graded ? (
                     <p className="small">{ok ? <span className="ok">Đúng</span> : picked[i] ? <>Bạn chọn <span className="no" lang="en">{picked[i]}</span></> : "Bạn chưa chọn"}</p>
                   ) : (
@@ -265,8 +343,16 @@ function Finish({ slug, level, cloze, alreadyDone, next }: Pick<Props, "slug" | 
         {!saved && (!hasQuiz || !graded || err) ? (
           <button type="button" className={hasQuiz && !graded ? "btn btn-light" : "btn"} disabled={saving} onClick={() => void save()}>{saving ? "Đang lưu…" : "Đánh dấu đã đọc"}</button>
         ) : null}
-        {saved && next ? <Link href={next.href} className={graded || !hasQuiz ? "btn" : "btn btn-light"}>Bài tiếp: <span lang="en">{next.title}</span></Link> : null}
       </div>
+      {next ? (
+        <Link href={next.href} className="rd-next" data-topic={next.topic}>
+          <TopicArt topic={next.topic} />
+          <span className="rd-label">
+            <span className="rd-label-meta">Đọc tiếp, {next.minutes} phút</span>
+            <span lang="en" className="rd-en rd-label-title">{next.title}</span>
+          </span>
+        </Link>
+      ) : null}
     </section>
   );
 }

@@ -36,6 +36,14 @@ describe("thư viện", () => {
     expect(b.level).toBe("hard");
     expect(b.today.slug).not.toBe(a.today.slug);
     expect(b.rows.find((r) => r.slug === a.today.slug)?.done).toEqual(["easy"]);
+    expect(b.leads.easy).toBeTruthy();
+  });
+
+  it("đọc một bài khác không làm đổi bài hôm nay", async () => {
+    const now = new Date("2026-12-22T05:00:00Z");
+    const a = await getReadingLibrary(ME, "easy", { now });
+    repo.readMarks.mockResolvedValue(a.rows.filter((r) => r.slug !== a.today.slug).slice(0, 5).map((r) => ({ article: r.slug, level: "easy" })));
+    expect((await getReadingLibrary(ME, "easy", { now })).today.slug).toBe(a.today.slug);
   });
 
   it("chưa áp migration (đọc dấu lỗi) thì vẫn mở được thư viện và bài", async () => {

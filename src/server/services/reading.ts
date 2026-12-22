@@ -1,4 +1,4 @@
-import { buildCloze, isReadLevel, lemmaCandidates, levelForCefr, availableLevel, normalizeForm, type CatalogEntry, type ReadCloze, type ReadLevel, type ReadText } from "../../core/reading";
+import { READ_LEVELS, buildCloze, isHeading, isReadLevel, lemmaCandidates, levelForCefr, availableLevel, normalizeForm, type CatalogEntry, type ReadCloze, type ReadLevel, type ReadText } from "../../core/reading";
 import { learnState } from "../../core/srs";
 import { dayNo } from "../../core/streak";
 import type { Word } from "../../core/types";
@@ -25,7 +25,8 @@ async function marksSafe(userId: string, article?: string): Promise<ReadMark[]> 
 }
 
 export type LibraryRow = CatalogEntry & { done: ReadLevel[] };
-export type ReadingLibrary = { rows: LibraryRow[]; level: ReadLevel; today: LibraryRow };
+/** leads: đoạn mở đầu của bài hôm nay ở từng mức, để so sánh ngay trên trang thư viện. */
+export type ReadingLibrary = { rows: LibraryRow[]; level: ReadLevel; today: LibraryRow; leads: Partial<Record<ReadLevel, string>> };
 
 /** Danh sách bài, mức mặc định theo cấp đang học, và bài gợi ý của ngày (ưu tiên bài chưa đọc). */
 export async function getReadingLibrary(userId: string, wantLevel?: string, ctx: Ctx = {}): Promise<ReadingLibrary> {
@@ -33,11 +34,14 @@ export async function getReadingLibrary(userId: string, wantLevel?: string, ctx:
   const done = new Map<string, ReadLevel[]>();
   for (const m of marks) done.set(m.article, [...(done.get(m.article) ?? []), m.level]);
   const rows = catalog.map((c) => ({ ...c, done: done.get(c.slug) ?? [] }));
-  const unread = rows.filter((r) => r.done.length === 0);
-  const pool = unread.length ? unread : rows;
   // Bước nhảy nguyên tố để hai ngày liền nhau không ra hai bài cạnh nhau trong bảng chữ cái.
-  const today = pool[(dayNo(nowOf(ctx)) * 73) % pool.length];
-  return { rows, level: isReadLevel(wantLevel) ? wantLevel : levelForCefr(cefr!), today };
+  // Bài đã đọc thì lấy bài chưa đọc kế tiếp, nên đọc xong một bài KHÁC không làm đổi bài hôm nay.
+  const start = (dayNo(nowOf(ctx)) * 73) % rows.length;
+  const today = [...rows.slice(start), ...rows.slice(0, start)].find((r) => r.done.length === 0) ?? rows[start];
+  const texts = loadArticle(today.slug)?.levels ?? {};
+  const leads: ReadingLibrary["leads"] = {};
+  for (const l of READ_LEVELS) leads[l] = texts[l]?.paras.find((p) => !isHeading(p));
+  return { rows, level: isReadLevel(wantLevel) ? wantLevel : levelForCefr(cefr!), today, leads };
 }
 
 async function toReadWords(userId: string, words: Word[]): Promise<ReadWord[]> {
