@@ -1,38 +1,9 @@
-# Mục còn phân vân
+# Mục phân vân: đã quyết ngày 24/12/2026
 
-Các mục dưới đây vẫn được giữ. Muốn bỏ mục nào thì thêm dòng của nó vào `bo.csv`.
+- **Bỏ** nhóm tên riêng mang nghĩa từ thường rất hiếm: các dòng có nhóm `tên riêng nghĩa hiếm` trong `bo.csv`.
+- **Giữ** năm nhóm dưới đây.
 
-## Tên riêng nhưng Sheet đang dùng nghĩa từ thường rất hiếm (nên bỏ nếu không muốn học từ hiếm)
-
-- `jonathan:n:1` (B2): táo Jonathan (táo đỏ chín muộn)
-- `maria:n:1` (B2): vùng tối trên Mặt Trăng
-- `timothy:n:1` (B2): cỏ Timothy (cỏ làm khô)
-- `leon:n:1` (B2): León (vùng lịch sử Tây Ban Nha)
-- `liza:n:1` (B2): cá đối (vùng Caribe)
-- `rosa:n:1` (B2): chi Hoa hồng (Rosa)
-- `prima:n:1` (B2): táo Prima (giống táo ăn)
-- `caroline:adj:1` (B2): thuộc thời vua Charles (Anh)
-- `coventry:n:1` (B2): sự tẩy chay, cô lập
-- `collins:n:1` (B2): rượu pha nước trái cây (Collins)
-- `clarence:n:1` (B2): xe ngựa bốn bánh có mui
-- `chen:n:1` (B2): ngỗng trời lông trắng
-- `amelia:n:1` (C1): thiếu chi bẩm sinh (mất cánh tay hoặc chân từ khi sinh)
-- `cole:n:1` (B2): cải xoăn, cải rổ
-- `colbert:n:1` (C1): bơ colbert (bơ trộn mùi tây, ngải giấm, chiết xuất thịt bò)
-- `gemma:n:1` (C1): chồi non
-- `aix:n:1` (C2): vịt trời
-- `aline:v:1` (C2): sắp hàng
-- `chara:n:1` (C2): tảo vôi (tảo lục ở hồ nước ngọt)
-- `charing:v:1` (C2): đang đốt thành than
-- `cristal:n:1` (C2): rượu sâm panh Cristal
-- `dobson:n:1` (C2): ấu trùng bọ cánh gân
-- `emmet:n:1` (C2): kiến
-- `molle:n:1` (C2): cây tiêu Peru (Schinus molle)
-- `newmarket:n:1` (C2): áo khoác đi cưỡi ngựa (thế kỷ 19)
-- `noma:n:1` (C2): cam tẩu mã
-- `ramona:n:1` (C2): cây ramona (cây thơm dùng làm gia vị)
-- `saratoga:n:1` (B2): cá saratoga (cá lớn ở Úc)
-- `wilton:n:1` (B2): thảm nhung Wilton
+Muốn đổi ý và bỏ mục nào thì thêm dòng của nó vào `bo.csv`.
 
 ## Địa danh, sự vật có tên riêng (có thể có giá trị học)
 

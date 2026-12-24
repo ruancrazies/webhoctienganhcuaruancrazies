@@ -4,7 +4,7 @@ Chưa áp vào Google Sheet hay DB. Bản vá lập từ dữ liệu Sheet ngày
 
 - `sua.csv`: các ô cần sửa (`cu` → `moi`), gồm nghĩa, nghĩa phụ, loại từ, phiên âm, cấp, chủ đề và câu ví dụ.
 - `bo.csv`: các dòng cần bỏ khỏi Sheet, kèm lý do. Với mục trùng, `giu_lai` là key được giữ.
-- `phan-van.md`: các mục còn giữ, chờ quyết định.
+- `phan-van.md`: các nhóm từng phân vân và quyết định (bỏ tên riêng nghĩa hiếm, giữ năm nhóm còn lại).
 - `trung-en-pos-khac-nghia.txt`: các nhóm cùng từ, cùng loại từ nhưng khác nghĩa, đều giữ.
 
 ## Cách áp dụng
