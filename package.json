@@ -16,6 +16,7 @@
     "content:genkeys": "tsx scripts/content/genkeys.ts",
     "content:validate": "tsx scripts/content/validate.ts",
     "content:stats": "tsx scripts/content/stats.ts",
+    "content:patch": "tsx scripts/content/patch.ts",
     "content:sync": "tsx scripts/content/sync.ts",
     "content:export": "tsx scripts/content/export.ts",
     "db:bench": "tsx tests/db/bench.ts",

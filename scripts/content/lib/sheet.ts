@@ -31,7 +31,7 @@ export function csvUrl(sheetId: string, src: TabSource): string {
     : `${base}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(src.name)}`; // headers=1: đúng 1 dòng tiêu đề, không để Google tự đoán rồi gộp dòng
 }
 
-async function fetchText(url: string, name: string): Promise<string> {
+export async function fetchText(url: string, name: string): Promise<string> {
   let lastErr: unknown;
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {

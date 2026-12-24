@@ -75,6 +75,7 @@ npm run content:probe                     # thử tải CSV từng tab từ Shee
 npm run content:validate                  # kiểm tra định dạng, báo tab + số dòng; mã thoát 1 nếu có lỗi
 npm run content:stats                     # đếm từ theo cefr × domain × pos
 npm run content:genkeys                   # sinh key cho dòng mới → content/import/keys-<tab>.txt
+npm run content:patch -- --patch <thư mục> --out-dir <thư mục>   # áp bản vá lên bản sao CSV, không ghi Sheet/DB
 
 # Dùng CSV tải tay thay vì gọi Sheet (mỗi tab một file <tên-tab>.csv, UTF-8):
 npm run content:validate -- --from-dir content/import
