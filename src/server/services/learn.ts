@@ -4,6 +4,7 @@ import type { LearnCard, LearnPage, LearnQuery, MarkLearnedRequest, MarkReviewed
 import { ServiceError } from "../errors";
 import { HOUR, LEARN_MARK_PER_HOUR, LEARN_LIST_PER_MINUTE, MINUTE } from "../limits";
 import { hitRateLimit } from "../ratelimit";
+import { examplesFromReading } from "../readingLibrary";
 import { listNewWords, listReviewWords, markLearned as repoMarkLearned, markReviewed as repoMarkReviewed, progressFor, resolveScope, sentencesFor, wordMeta } from "../repo";
 import { nowOf, type Ctx } from "./ctx";
 import { getLevelStatuses, requireUnlocked } from "./levels";
@@ -55,7 +56,8 @@ export async function listLearn(query: LearnQuery, userId: string): Promise<Lear
     cefr: w.cefr,
     domain: w.domain,
     state: learnState(progress.get(w.id)),
-    examples: (examples[w.id] ?? []).map((s) => ({ en: s.en, vi: s.vi })),
+    // kho ví dụ chưa có câu nào cho từ này thì mượn câu trong các bài đọc
+    examples: examples[w.id]?.length ? examples[w.id].map((s) => ({ en: s.en, vi: s.vi })) : examplesFromReading(w.key).slice(0, EXAMPLES_PER_WORD),
   }));
 
   const last = page[page.length - 1];

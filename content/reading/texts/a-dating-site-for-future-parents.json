@@ -116,5 +116,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How is Babyklar.nu different from other dating sites?",
+   "options": [
+    "People say honestly that they want a family soon",
+    "It is only for people who already have several children",
+    "It is only for people over 40",
+    "It is free for women"
+   ],
+   "why": "Ai cũng được yêu cầu nói thật về mong muốn sớm có con."
+  },
+  {
+   "q": "Why did Emmanuel Limal start the site?",
+   "options": [
+    "He couldn’t meet a woman who wanted children",
+    "He lost his job as an actor and needed some money",
+    "He wanted to move back to France",
+    "His daughter asked him to do it"
+   ],
+   "why": "Anh tìm trên mạng mãi mà không gặp ai muốn lập gia đình."
+  },
+  {
+   "q": "Why has the site come at a good time for Denmark?",
+   "options": [
+    "Danes are not having enough children",
+    "More people are getting married",
+    "The country has too many people",
+    "Internet is becoming cheaper"
+   ],
+   "why": "Mỗi gia đình chỉ có trung bình 1,7 con nên dân số đang giảm."
+  }
+ ]
 }

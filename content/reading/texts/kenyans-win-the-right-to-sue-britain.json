@@ -173,5 +173,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the court decide?",
+   "options": [
+    "The three Kenyans can take the British government to court",
+    "The three Kenyans must pay the British government for the case",
+    "Too much time had passed",
+    "Only the Kenyan government is responsible"
+   ],
+   "why": "Tòa cho phép ba người kiện chính phủ Anh."
+  },
+  {
+   "q": "What happened to the three people in the 1950s?",
+   "options": [
+    "They were put in prison and tortured",
+    "They fought for the British army",
+    "They moved to London",
+    "They worked as lawyers"
+   ],
+   "why": "Họ bị giam và tra tấn thời Kenya đấu tranh giành độc lập."
+  },
+  {
+   "q": "Why is the case important for people in other countries?",
+   "options": [
+    "They may also be able to sue Britain",
+    "They can now get a new home in Kenya",
+    "They will get free lawyers",
+    "They must open their archives"
+   ],
+   "why": "Nạn nhân ở Síp, Malaysia, Yemen cũng có thể khởi kiện."
+  }
+ ]
 }

@@ -1,0 +1,4 @@
+# Tệp sinh tự động được test so từng ký tự: luôn dùng LF, kể cả trên Windows.
+*.generated.ts text eol=lf
+*.generated.css text eol=lf
+content/reading/** text eol=lf

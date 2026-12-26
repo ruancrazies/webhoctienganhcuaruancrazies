@@ -173,5 +173,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the scientists do?",
+   "options": [
+    "They connected the brains of two rats",
+    "They taught two rats to speak to humans",
+    "They made rats bigger",
+    "They put human brains in rats"
+   ],
+   "why": "Thiết bị điện tử giúp hai con chuột chia sẻ thông tin."
+  },
+  {
+   "q": "How did the second rat know what to do?",
+   "options": [
+    "It got signals from the first rat’s brain",
+    "It saw the same light in its own box",
+    "It followed a smell",
+    "It heard a sound"
+   ],
+   "why": "Nó không thấy đèn mà nhận tín hiệu não từ con thứ nhất."
+  },
+  {
+   "q": "What does Anders Sandberg say about clever rats?",
+   "options": [
+    "He isn’t worried about them",
+    "They will control the world",
+    "They are better than humans",
+    "They should be free"
+   ],
+   "why": "Ông nói thí nghiệm này không tạo ra chuột siêu thông minh."
+  }
+ ]
 }

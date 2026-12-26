@@ -177,5 +177,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What do people in Damascus hear all the time?",
+   "options": [
+    "The sound of war",
+    "Loud music",
+    "Building work",
+    "Trains"
+   ],
+   "why": "Tiếng súng, tên lửa, máy bay vang cả ngày lẫn đêm."
+  },
+  {
+   "q": "How do ordinary people really feel?",
+   "options": [
+    "Worried and sad",
+    "Happy and safe",
+    "Bored",
+    "Excited about the future"
+   ],
+   "why": "Khi nói riêng, họ kể về nỗi sợ và sự chịu đựng."
+  },
+  {
+   "q": "Why does it take a long time to move around the city?",
+   "options": [
+    "There are many checkpoints",
+    "The roads are too narrow",
+    "There are no cars",
+    "The buses are free"
+   ],
+   "why": "Các chốt kiểm soát chặn xe để kiểm tra giấy tờ và túi đồ."
+  }
+ ]
 }

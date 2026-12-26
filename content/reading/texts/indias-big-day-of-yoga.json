@@ -187,5 +187,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Narendra Modi suggest to the United Nations?",
+   "options": [
+    "An international yoga day",
+    "A football competition",
+    "A vegetarian restaurant",
+    "A new religion"
+   ],
+   "why": "Modi đề xuất ngày này khi phát biểu ở New York năm 2014."
+  },
+  {
+   "q": "Who will have to do yoga in India?",
+   "options": [
+    "Police officers",
+    "Tourists",
+    "Shopkeepers",
+    "Farmers"
+   ],
+   "why": "Ấn Độ muốn bắt buộc cảnh sát tập yoga vì họ kém thể lực."
+  },
+  {
+   "q": "What does Suneel Singh say about yoga?",
+   "options": [
+    "It is for everybody",
+    "It is only for Hindus",
+    "It is too difficult for old people",
+    "It should be more expensive"
+   ],
+   "why": "Ông so sánh: bóng đá đâu chỉ của người Anh, yoga cũng vậy."
+  }
+ ]
 }

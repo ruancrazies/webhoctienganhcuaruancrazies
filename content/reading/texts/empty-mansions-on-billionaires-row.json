@@ -190,5 +190,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is strange about The Bishops Avenue?",
+   "options": [
+    "Many very expensive houses are empty and falling apart",
+    "The houses are very small but many families live in them",
+    "Nobody knows where it is",
+    "All the houses are free"
+   ],
+   "why": "Nhiều dinh thự hàng chục triệu bảng bị bỏ hoang nhiều năm."
+  },
+  {
+   "q": "Why do some rich people buy houses there?",
+   "options": [
+    "As an investment",
+    "To start farms",
+    "To help homeless people",
+    "To keep birds"
+   ],
+   "why": "Giới siêu giàu coi nhà ở Anh là khoản đầu tư, không phải chỗ ở."
+  },
+  {
+   "q": "What does Anil Varma want to build?",
+   "options": [
+    "Apartments, to bring people back",
+    "A new hospital for rich people",
+    "One bigger mansion",
+    "A bird park"
+   ],
+   "why": "Ông muốn xây khu 20 căn hộ để có người về ở lại."
+  }
+ ]
 }

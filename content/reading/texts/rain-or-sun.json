@@ -1,0 +1,139 @@
+{
+ "slug": "rain-or-sun",
+ "title": "Rain or sun?",
+ "topic": "nature",
+ "levels": {
+  "a1": {
+   "words": 86,
+   "paras": [
+    "What is the weather like today?",
+    "In some countries, there are four seasons. In spring, there are flowers. In summer, it is hot. In autumn, the leaves are red and yellow. In winter, it is cold, and sometimes there is snow.",
+    "In the south of Vietnam, there are only two seasons. One is dry, and one is rainy. In the rainy season, it often rains in the afternoon. The rain is heavy, but it often stops after an hour.",
+    "Take your umbrella! You may need it."
+   ],
+   "vocab": [
+    {
+     "key": "weather:n:1",
+     "form": "weather"
+    },
+    {
+     "key": "country:n:1",
+     "form": "countries"
+    },
+    {
+     "key": "summer:n:1",
+     "form": "summer"
+    },
+    {
+     "key": "autumn:n:1",
+     "form": "autumn"
+    },
+    {
+     "key": "leaves:n:1",
+     "form": "leaves"
+    },
+    {
+     "key": "winter:n:1",
+     "form": "winter"
+    },
+    {
+     "key": "rainy:adj:1",
+     "form": "rainy"
+    },
+    {
+     "key": "afternoon:n:1",
+     "form": "afternoon"
+    },
+    {
+     "key": "heavy:adj:1",
+     "form": "heavy"
+    },
+    {
+     "key": "hour:n:1",
+     "form": "hour"
+    }
+   ]
+  },
+  "a2": {
+   "words": 206,
+   "paras": [
+    "People talk about the weather all over the world. It is an easy way to start a conversation. But how do we know what the weather will be tomorrow?",
+    "Hundreds of years ago, people watched nature. They looked at the clouds, the wind and the animals. Many people believed that birds fly low before it rains. Sometimes they were right, and sometimes they got wet.",
+    "Today, we have better tools. Satellites take photos of the clouds from space. Weather stations measure the temperature, the wind and the rain. Then very fast computers use these numbers to make a forecast.",
+    "A forecast for tomorrow is usually right. A forecast for next week is less certain, because a small change today can make a big difference later. So when your phone says there is a 70% chance of rain, it does not mean that it will rain. It means that rain is likely, but you could be lucky.",
+    "Forecasts are not only useful for picnics. Farmers need them to choose the best day to plant. Fishermen need them to stay safe. When a big storm is coming, a good forecast can save many lives.",
+    "And if the forecast is wrong? Then you have something to talk about tomorrow."
+   ],
+   "vocab": [
+    {
+     "key": "space:n:1",
+     "form": "space"
+    },
+    {
+     "key": "temperature:n:1",
+     "form": "temperature"
+    },
+    {
+     "key": "forecast:n:1",
+     "form": "forecast"
+    },
+    {
+     "key": "certain:adj:1",
+     "form": "certain"
+    },
+    {
+     "key": "chance:n:1",
+     "form": "chance"
+    },
+    {
+     "key": "likely:adj:1",
+     "form": "likely"
+    },
+    {
+     "key": "useful:adj:1",
+     "form": "useful"
+    },
+    {
+     "key": "safe:adj:1",
+     "form": "safe"
+    },
+    {
+     "key": "storm:n:1",
+     "form": "storm"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "What is this text about?",
+   "options": [
+    "The weather",
+    "Food",
+    "Animals in the zoo",
+    "Clothes"
+   ],
+   "why": "Cả bài nói về thời tiết."
+  },
+  {
+   "q": "What can fall from the clouds, according to the text?",
+   "options": [
+    "Rain",
+    "Leaves",
+    "Stones",
+    "Salt"
+   ],
+   "why": "Bài nói về mưa; lá rụng là từ cây vào mùa thu."
+  },
+  {
+   "q": "What does the text tell us about tomorrow or this afternoon?",
+   "options": [
+    "It may rain, but it is not certain",
+    "It will always be sunny",
+    "It will never rain",
+    "It is always the same as today"
+   ],
+   "why": "Thời tiết có thể thay đổi: \"you may need it\", \"you could be lucky\"."
+  }
+ ]
+}

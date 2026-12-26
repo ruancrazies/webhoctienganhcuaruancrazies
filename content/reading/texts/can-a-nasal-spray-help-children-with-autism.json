@@ -164,5 +164,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What happened in the children’s brains after oxytocin?",
+   "options": [
+    "They reacted more normally to faces",
+    "They reacted more to cars",
+    "They stopped working for 45 minutes",
+    "They showed no change"
+   ],
+   "why": "Ảnh quét cho thấy não phản ứng với khuôn mặt bình thường hơn."
+  },
+  {
+   "q": "What does Kevin Pelphrey tell people not to do?",
+   "options": [
+    "Buy oxytocin online and use it at home",
+    "Talk to their doctor about new medicines",
+    "Take part in studies",
+    "Look at faces"
+   ],
+   "why": "Ông nói đây chưa phải thuốc điều trị, cần nghiên cứu thêm."
+  },
+  {
+   "q": "What is one problem with oxytocin as a treatment?",
+   "options": [
+    "Its effects are short",
+    "It tastes terrible",
+    "It only works on adults",
+    "It is illegal in the US"
+   ],
+   "why": "Tác dụng chỉ kéo dài khoảng 45 phút."
+  }
+ ]
 }

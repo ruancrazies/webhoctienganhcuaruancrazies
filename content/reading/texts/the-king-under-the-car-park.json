@@ -168,5 +168,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Where was the body of Richard III found?",
+   "options": [
+    "Under a car park in Leicester",
+    "Under the Tower of London",
+    "In a cathedral",
+    "On a farm in France"
+   ],
+   "why": "Nơi đó từng là nhà thờ Grey Friars."
+  },
+  {
+   "q": "How did scientists know that it was the king?",
+   "options": [
+    "His DNA matched a living relative’s",
+    "His name was on a stone",
+    "He was wearing a crown",
+    "There was a letter with the body"
+   ],
+   "why": "DNA khớp với hậu duệ của chị gái nhà vua, xương sống cũng cong."
+  },
+  {
+   "q": "How did Richard III die?",
+   "options": [
+    "In battle",
+    "In prison",
+    "From an illness",
+    "In his sleep"
+   ],
+   "why": "Ông chết trong trận Bosworth năm 1485 vì vết chém vào đầu."
+  }
+ ]
 }

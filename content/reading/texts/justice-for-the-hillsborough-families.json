@@ -178,5 +178,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the report show about the police?",
+   "options": [
+    "They had lied and blamed the fans",
+    "They had saved everyone",
+    "They were not at the stadium",
+    "They had closed the stadium"
+   ],
+   "why": "Cảnh sát che giấu sự thật và đổ lỗi cho cổ động viên."
+  },
+  {
+   "q": "What was the main cause of the disaster?",
+   "options": [
+    "The way the police controlled the crowd",
+    "A big fire in one part of the stadium",
+    "A fire in the stadium",
+    "Drunk players"
+   ],
+   "why": "Nguyên nhân chính là cảnh sát mất kiểm soát đám đông."
+  },
+  {
+   "q": "What did the families want for 23 years?",
+   "options": [
+    "The truth",
+    "A new stadium",
+    "Free tickets",
+    "A newspaper"
+   ],
+   "why": "Họ đấu tranh suốt 23 năm để biết sự thật."
+  }
+ ]
 }

@@ -161,5 +161,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why may people have to eat less meat in the future?",
+   "options": [
+    "There may not be enough water to produce it",
+    "Most farm animals will disappear from the world",
+    "Meat will taste bad",
+    "Farmers don’t want to work"
+   ],
+   "why": "Dân số tăng mà nước để sản xuất lương thực có hạn."
+  },
+  {
+   "q": "How much water does food from animals need?",
+   "options": [
+    "Much more than vegetarian food",
+    "Less than vegetarian food",
+    "The same as vegetarian food",
+    "No water at all"
+   ],
+   "why": "Thực phẩm giàu đạm động vật tốn nước gấp 5–10 lần."
+  },
+  {
+   "q": "What has made food prices go up?",
+   "options": [
+    "Very dry weather in some countries",
+    "Too much rain in the US and Russia",
+    "New restaurants",
+    "Fewer people in the world"
+   ],
+   "why": "Hạn hán ở Mỹ và Nga, gió mùa yếu ở châu Á."
+  }
+ ]
 }

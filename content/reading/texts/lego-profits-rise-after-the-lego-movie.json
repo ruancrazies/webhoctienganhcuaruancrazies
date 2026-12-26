@@ -100,5 +100,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did Lego sell more in 2014?",
+   "options": [
+    "Children bought toys linked to the film",
+    "The bricks became cheaper in every country",
+    "Other toy companies closed",
+    "Schools bought computers"
+   ],
+   "why": "Bộ phim giúp bán nhiều sản phẩm ăn theo."
+  },
+  {
+   "q": "What happened to Lego in 2003?",
+   "options": [
+    "It almost collapsed",
+    "It made its first film",
+    "It moved to China",
+    "It produced its first brick"
+   ],
+   "why": "Năm 2003 công ty suýt sụp đổ."
+  },
+  {
+   "q": "How did the new chief executive save the company?",
+   "options": [
+    "He focused on the bricks again",
+    "He sold the company",
+    "He made only films",
+    "He invented hundreds of new products"
+   ],
+   "why": "Ông bỏ hàng trăm sản phẩm và quay về với viên gạch."
+  }
+ ]
 }

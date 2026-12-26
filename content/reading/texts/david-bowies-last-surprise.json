@@ -207,5 +207,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What happened on Bowie’s 69th birthday?",
+   "options": [
+    "His last album came out",
+    "He gave a big concert",
+    "He got married",
+    "He moved to Berlin"
+   ],
+   "why": "Album Blackstar ra mắt ngày 8/1/2016, đúng sinh nhật ông."
+  },
+  {
+   "q": "Why did he change his name to Bowie?",
+   "options": [
+    "So people wouldn’t confuse him with another singer",
+    "His wife thought that it was a better name for a singer",
+    "His first band had that name",
+    "It was his mother’s name"
+   ],
+   "why": "Tên thật David Jones dễ nhầm với Davy Jones của nhóm Monkees."
+  },
+  {
+   "q": "Who was Ziggy Stardust?",
+   "options": [
+    "A character that Bowie played",
+    "The man who wrote all his songs",
+    "The writer of his songs",
+    "A real astronaut"
+   ],
+   "why": "Đó là nhân vật ngôi sao rock ngoài hành tinh do Bowie hóa thân."
+  }
+ ]
 }

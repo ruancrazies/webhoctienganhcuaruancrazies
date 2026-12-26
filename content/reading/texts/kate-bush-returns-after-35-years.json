@@ -191,5 +191,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Kate Bush ask her fans?",
+   "options": [
+    "Not to film or take photos",
+    "To sing all the songs with her",
+    "To bring flowers",
+    "To arrive late"
+   ],
+   "why": "Cô muốn tiếp xúc với khán giả, không phải với điện thoại."
+  },
+  {
+   "q": "Why did Krystian Zimerman leave the stage?",
+   "options": [
+    "A fan was filming him",
+    "He was ill",
+    "The piano was broken",
+    "Nobody was listening"
+   ],
+   "why": "Nghệ sĩ dương cầm bỏ ra vì có người quay phim."
+  },
+  {
+   "q": "What does Sam Watt think about filming at concerts?",
+   "options": [
+    "It makes the experience better",
+    "It should be against the law",
+    "It is boring",
+    "It is bad for phones"
+   ],
+   "why": "Anh làm cho ứng dụng ghép video của khán giả nên ủng hộ."
+  }
+ ]
 }

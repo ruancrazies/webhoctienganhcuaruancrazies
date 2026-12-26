@@ -162,5 +162,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is new about the tests?",
+   "options": [
+    "They check cars when they are driving on real roads",
+    "They take only one minute and drivers can do them at home",
+    "They are done by the drivers",
+    "They check only the colour of the smoke"
+   ],
+   "why": "Xe được đo khi chạy ngoài đường, không phải trong điều kiện lý tưởng."
+  },
+  {
+   "q": "How can car makers cheat in the old tests?",
+   "options": [
+    "They can tape up doors and windows",
+    "They can use a bicycle",
+    "They can pay the drivers",
+    "They can test the cars at night"
+   ],
+   "why": "Dán kín cửa để giảm sức cản gió, chạy trên đường thật nhẵn."
+  },
+  {
+   "q": "Why does Europe want better tests?",
+   "options": [
+    "Air pollution kills many people",
+    "Cars are too slow for modern roads",
+    "Petrol is too cheap",
+    "China asked for them"
+   ],
+   "why": "Ô nhiễm không khí giết hàng trăm nghìn người mỗi năm."
+  }
+ ]
 }

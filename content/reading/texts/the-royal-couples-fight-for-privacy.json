@@ -167,5 +167,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the French court tell the magazine?",
+   "options": [
+    "To stop using the photos and give them to the couple",
+    "To print more photos and pay the couple for each one",
+    "To write a nice story",
+    "To close forever"
+   ],
+   "why": "Tạp chí phải giao lại tệp ảnh trong 24 giờ."
+  },
+  {
+   "q": "Why were the couple angry about the photos?",
+   "options": [
+    "They were taken during a private holiday",
+    "They were in black and white and not clear",
+    "They were too small",
+    "They were taken in the palace"
+   ],
+   "why": "Họ cho rằng quyền riêng tư của mình bị xâm phạm."
+  },
+  {
+   "q": "What do the couple hope?",
+   "options": [
+    "Photographers will stop taking pictures like this",
+    "The magazine will become more popular in Britain",
+    "They can live in France",
+    "They will get a prize"
+   ],
+   "why": "Họ muốn vụ kiện làm gương cho giới săn ảnh."
+  }
+ ]
 }

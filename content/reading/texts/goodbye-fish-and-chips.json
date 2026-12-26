@@ -141,5 +141,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What has happened to tea in Britain?",
+   "options": [
+    "People drink much less of it than in the 1970s",
+    "It has disappeared from all the shops and cafés",
+    "It is more popular than ever",
+    "It has become a cold drink only"
+   ],
+   "why": "Lượng trà giảm hơn một nửa so với thập niên 1970."
+  },
+  {
+   "q": "Which food do people in Britain eat much more of today?",
+   "options": [
+    "Pizza and pasta",
+    "Bread",
+    "Fresh potatoes",
+    "Baked beans"
+   ],
+   "why": "Món Ý như pizza, mì tăng mạnh, còn bánh mì, khoai, đậu đều giảm."
+  },
+  {
+   "q": "Which fruit is the most popular?",
+   "options": [
+    "Bananas",
+    "Apples",
+    "Oranges",
+    "Strawberries"
+   ],
+   "why": "Chuối được ưa chuộng nhất ở Anh từ năm 1996."
+  }
+ ]
 }

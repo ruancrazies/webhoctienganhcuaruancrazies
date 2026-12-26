@@ -162,5 +162,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is metadata, according to the text?",
+   "options": [
+    "Information about who you called and when",
+    "A recording of everything that you said",
+    "The price of your phone",
+    "A photo on your phone"
+   ],
+   "why": "Siêu dữ liệu không chứa nội dung cuộc gọi."
+  },
+  {
+   "q": "What did the scientists discover with it?",
+   "options": [
+    "Very private things about people",
+    "Nothing that was useful to anyone",
+    "Only people’s phone models",
+    "New diseases"
+   ],
+   "why": "Họ biết được người có bệnh tim, có súng hay sắp có em bé."
+  },
+  {
+   "q": "What does Patrick Mutchler want governments to do?",
+   "options": [
+    "Think carefully before they collect this data",
+    "Collect more data from more people",
+    "Sell the data",
+    "Ban all phones"
+   ],
+   "why": "Ông cho rằng loại dữ liệu này để lộ quá nhiều điều riêng tư."
+  }
+ ]
 }

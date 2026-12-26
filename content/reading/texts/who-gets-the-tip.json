@@ -186,5 +186,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the UK government want?",
+   "options": [
+    "Low-paid workers should get the tips",
+    "Customers must always leave a tip",
+    "Restaurants should keep all tips",
+    "Tips should be illegal"
+   ],
+   "why": "Chính phủ muốn đổi quy định để tiền boa tới tay nhân viên."
+  },
+  {
+   "q": "Why is Ashley unhappy?",
+   "options": [
+    "Money from tips pays for broken glasses",
+    "Customers never leave any tips at all",
+    "The manager gives away free food",
+    "The pub is too quiet"
+   ],
+   "why": "Tiền boa bị trừ để đền ly đĩa vỡ, kể cả do khách làm."
+  },
+  {
+   "q": "What does Tom like about Italy?",
+   "options": [
+    "Customers just round up the bill",
+    "Customers never pay",
+    "Waiters don’t work at night",
+    "Tips are always very big"
+   ],
+   "why": "Bữa ăn 19 euro thì khách để lại tờ 20 euro."
+  }
+ ]
 }

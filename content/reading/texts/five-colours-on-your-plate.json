@@ -1,0 +1,136 @@
+{
+ "slug": "five-colours-on-your-plate",
+ "title": "Five colours on your plate",
+ "topic": "health",
+ "levels": {
+  "a1": {
+   "words": 74,
+   "paras": [
+    "Look at your plate. How many colours can you see?",
+    "Tomatoes are red. Carrots are orange. Bananas are yellow. Spinach is green. Some grapes are purple.",
+    "Fruit and vegetables are good for your body. Different colours are good for you in different ways. So eat many colours!",
+    "Water is good, too. Sweet drinks have a lot of sugar. Drink them only sometimes.",
+    "You can still eat cake. But do not eat it every day!"
+   ],
+   "vocab": [
+    {
+     "key": "plate:n:1",
+     "form": "plate"
+    },
+    {
+     "key": "grape:n:1",
+     "form": "grapes"
+    },
+    {
+     "key": "vegetable:n:1",
+     "form": "vegetables"
+    },
+    {
+     "key": "body:n:1",
+     "form": "body"
+    },
+    {
+     "key": "way:n:1",
+     "form": "ways"
+    },
+    {
+     "key": "have:v:1",
+     "form": "have"
+    },
+    {
+     "key": "sugar:n:1",
+     "form": "sugar"
+    },
+    {
+     "key": "cake:n:1",
+     "form": "cake"
+    }
+   ]
+  },
+  "a2": {
+   "words": 183,
+   "paras": [
+    "Here is an easy way to eat better: count the colours on your plate.",
+    "If your lunch is only white and brown, like bread, chips and chicken, something is missing. Fruit and vegetables have different colours because they have different natural chemicals in them, and many of these are good for us.",
+    "Orange foods, like carrots and pumpkins, help your eyes and your skin. Green vegetables, like spinach, have iron, and your blood needs it. Oranges, strawberries and peppers have a lot of vitamin C.",
+    "Many doctors say that we should eat at least five portions of fruit and vegetables every day. One portion is about 80 grams. That is one small banana or three big spoons of peas. It sounds difficult, but it isn’t. Have some fruit with your breakfast, eat a salad with your lunch and add two kinds of vegetables to your dinner.",
+    "Fresh food is great, but frozen vegetables are good, too. They are often cheaper, and they stay good for months.",
+    "And what about chocolate? It is brown, so it is a colour. But sorry, it doesn’t count!"
+   ],
+   "vocab": [
+    {
+     "key": "plate:n:1",
+     "form": "plate"
+    },
+    {
+     "key": "natural:adj:1",
+     "form": "natural"
+    },
+    {
+     "key": "carrot:n:1",
+     "form": "carrots"
+    },
+    {
+     "key": "skin:n:1",
+     "form": "skin"
+    },
+    {
+     "key": "spinach:n:1",
+     "form": "spinach"
+    },
+    {
+     "key": "blood:n:1",
+     "form": "blood"
+    },
+    {
+     "key": "strawberry:n:1",
+     "form": "strawberries"
+    },
+    {
+     "key": "pepper:n:1",
+     "form": "peppers"
+    },
+    {
+     "key": "peas:n:1",
+     "form": "peas"
+    },
+    {
+     "key": "frozen:v:1",
+     "form": "frozen"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "What does the text tell us to do?",
+   "options": [
+    "Eat fruit and vegetables of different colours",
+    "Eat only green food and nothing else",
+    "Buy new plates",
+    "Stop eating lunch"
+   ],
+   "why": "Mỗi màu rau quả tốt cho cơ thể theo một cách."
+  },
+  {
+   "q": "What colour is spinach?",
+   "options": [
+    "Green",
+    "Orange",
+    "Red",
+    "Yellow"
+   ],
+   "why": "Rau chân vịt màu xanh lá."
+  },
+  {
+   "q": "Which foods in the text are orange?",
+   "options": [
+    "Carrots",
+    "Bananas",
+    "Peas",
+    "Chips"
+   ],
+   "why": "Cà rốt được nêu làm ví dụ cho màu cam."
+  }
+ ]
+}

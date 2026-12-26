@@ -184,5 +184,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does Google’s car have instead of normal controls?",
+   "options": [
+    "An app and a stop button",
+    "A small steering wheel in the back",
+    "A driver in an office",
+    "Two extra pedals"
+   ],
+   "why": "Xe được gọi và chỉ đường bằng ứng dụng, giữa hai ghế có nút STOP."
+  },
+  {
+   "q": "Why must the roads be scanned before the car can use them?",
+   "options": [
+    "The car can’t process enough information in real time",
+    "The police want to know where all the other cars are parked",
+    "The roads are too old",
+    "The passengers want to see a map"
+   ],
+   "why": "Xe chưa thu thập và xử lý đủ thông tin ngay lúc chạy."
+  },
+  {
+   "q": "Who is worried about driverless cars?",
+   "options": [
+    "Taxi drivers",
+    "Pedestrians",
+    "Older passengers",
+    "Phone companies"
+   ],
+   "why": "Hiệp hội taxi lo tài xế sẽ mất việc."
+  }
+ ]
 }

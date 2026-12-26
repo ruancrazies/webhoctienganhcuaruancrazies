@@ -154,5 +154,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the study say about global warming?",
+   "options": [
+    "It may be stronger than people think",
+    "It has already stopped",
+    "It will be good for the tropics",
+    "It is caused by the sun"
+   ],
+   "why": "Nhiệt độ có thể tăng ít nhất 4 độ vào năm 2100 nếu không giảm khí thải."
+  },
+  {
+   "q": "What happens to clouds as the planet gets warmer?",
+   "options": [
+    "Fewer clouds form",
+    "More clouds form",
+    "Clouds become colder",
+    "Nothing changes"
+   ],
+   "why": "Ít mây hơn nên ít ánh nắng bị phản chiếu lại, trái đất càng nóng."
+  },
+  {
+   "q": "What would happen if the ice sheets melted?",
+   "options": [
+    "Sea levels would rise by many metres",
+    "The oceans would become smaller",
+    "There would be more fresh water to drink",
+    "The tropics would become cooler"
+   ],
+   "why": "Băng tan sẽ làm mực nước biển dâng nhiều mét."
+  }
+ ]
 }

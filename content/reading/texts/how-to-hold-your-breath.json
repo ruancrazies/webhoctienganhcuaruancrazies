@@ -166,5 +166,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does Sam Amps do before a dive?",
+   "options": [
+    "She breathes very slowly and then takes a deep breath",
+    "She breathes very fast and drinks a glass of cold water",
+    "She drinks cold water",
+    "She runs for several minutes"
+   ],
+   "why": "Cô thở thật chậm vài phút rồi hít một hơi thật sâu."
+  },
+  {
+   "q": "What happens to most people’s hearts under cold water?",
+   "options": [
+    "They beat more slowly",
+    "They beat faster and faster",
+    "They stop",
+    "Nothing changes"
+   ],
+   "why": "Dưới nước lạnh nhịp tim chậm lại, giúp ta khó chết đuối hơn."
+  },
+  {
+   "q": "How can holding your breath help patients with breast cancer?",
+   "options": [
+    "Doctors can give all the radiation at one time",
+    "They become healthy again without any treatment",
+    "They sleep better",
+    "They feel less hungry"
+   ],
+   "why": "Nín thở vài phút thì bác sĩ chiếu xạ một lần, đúng chỗ."
+  }
+ ]
 }

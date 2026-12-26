@@ -175,5 +175,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do tourists go to Kielder?",
+   "options": [
+    "The sky is very dark, so they can see the stars",
+    "The lake is warm enough to swim in all year",
+    "There are many shops",
+    "It never rains there"
+   ],
+   "why": "Nơi đây có danh hiệu Công viên Bầu trời Tối."
+  },
+  {
+   "q": "How has the dark sky helped local businesses?",
+   "options": [
+    "Tourists now come all year round",
+    "Hotels save money on lights",
+    "People buy more cars",
+    "Farmers can work at night"
+   ],
+   "why": "Khách tới cả mùa thu và mùa đông khi trời tối nhất."
+  },
+  {
+   "q": "What does Gary Fildes plan to build?",
+   "options": [
+    "A village for astronomy",
+    "A spaceship",
+    "A bigger car park",
+    "A school for drivers"
+   ],
+   "why": "Ông muốn xây \"làng thiên văn\" đầu tiên của nước Anh."
+  }
+ ]
 }

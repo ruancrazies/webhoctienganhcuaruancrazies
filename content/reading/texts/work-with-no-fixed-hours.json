@@ -169,5 +169,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is a zero-hours contract?",
+   "options": [
+    "A job without a fixed number of hours",
+    "A job where you never have to work",
+    "A job for only one day",
+    "A job with a very high salary"
+   ],
+   "why": "Người lao động không được bảo đảm có việc và lương mỗi tuần."
+  },
+  {
+   "q": "Why are these contracts difficult for workers?",
+   "options": [
+    "They don’t know when they will work",
+    "They have too many holidays every year",
+    "They must work at night",
+    "They have to buy a uniform"
+   ],
+   "why": "Giờ làm báo sát ngày, lại không có lương khi ốm."
+  },
+  {
+   "q": "Why does the National Trust use them?",
+   "options": [
+    "Its work depends on the weather",
+    "It has no full-time staff",
+    "It doesn’t want to pay people",
+    "It is closed in summer"
+   ],
+   "why": "Tổ chức cần đổi lịch nhân viên nhanh theo thời tiết."
+  }
+ ]
 }

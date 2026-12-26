@@ -160,5 +160,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is the best news in the study?",
+   "options": [
+    "Far fewer small children die than in 1970",
+    "Nobody dies of malaria now",
+    "All countries have the same life expectancy",
+    "People no longer get cancer"
+   ],
+   "why": "Số trẻ dưới năm tuổi tử vong giảm gần 60%."
+  },
+  {
+   "q": "What was surprising about malaria?",
+   "options": [
+    "Many more adults die of it than people thought",
+    "It only affects babies and very young children",
+    "It has disappeared from Africa",
+    "It is not a disease"
+   ],
+   "why": "Trước đây người ta tin sốt rét chủ yếu giết trẻ nhỏ."
+  },
+  {
+   "q": "What is a problem for people who live longer?",
+   "options": [
+    "Many live with disabilities or poor health",
+    "They can’t find a house that they like",
+    "They have too many children",
+    "They sleep too much"
+   ],
+   "why": "Sống lâu hơn nhưng nhiều người mang bệnh tâm lý, đau lưng, viêm khớp."
+  }
+ ]
 }

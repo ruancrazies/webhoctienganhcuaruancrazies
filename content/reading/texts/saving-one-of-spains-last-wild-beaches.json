@@ -177,5 +177,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why does the council want to build near the beach?",
+   "options": [
+    "To create jobs",
+    "To stop the wind",
+    "To protect the birds",
+    "To build a school"
+   ],
+   "why": "Tarifa có nhiều người thất nghiệp, nghề cá đang tàn."
+  },
+  {
+   "q": "Why are environmental groups against the plan?",
+   "options": [
+    "It could harm protected animals and plants",
+    "The hotels will be too expensive for local people",
+    "The beach is too far from Morocco",
+    "There are not enough cars"
+   ],
+   "why": "Dự án ảnh hưởng tới nơi sống của động thực vật được bảo vệ."
+  },
+  {
+   "q": "Why do surfers love Valdevaqueros?",
+   "options": [
+    "The wind is strong",
+    "The water is always calm",
+    "There are many hotels",
+    "It is quiet at night"
+   ],
+   "why": "Gió mạnh hợp với lướt ván buồm và lướt ván diều."
+  }
+ ]
 }

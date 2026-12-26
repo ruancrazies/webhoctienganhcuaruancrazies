@@ -158,5 +158,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does SOHAY do?",
+   "options": [
+    "It helps child workers go to school",
+    "It builds factories for young workers",
+    "It sells plastic toys",
+    "It gives jobs to children"
+   ],
+   "why": "Tổ chức đưa trẻ lao động ở khu ổ chuột Dhaka tới trường."
+  },
+  {
+   "q": "What happens at the centres after the children start school?",
+   "options": [
+    "They get extra help with homework",
+    "They go back to work in the afternoon",
+    "They must pay for lessons",
+    "They learn to use machines"
+   ],
+   "why": "Các em được kèm thêm bài tập về nhà."
+  },
+  {
+   "q": "Why do Zhorna’s brothers work?",
+   "options": [
+    "The family needs the money",
+    "They don’t like their sister",
+    "They have finished university",
+    "The law tells them to work"
+   ],
+   "why": "Bố mẹ cần tiền các anh kiếm được nhưng vẫn muốn con gái đi học."
+  }
+ ]
 }

@@ -161,5 +161,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Enric Duran do?",
+   "options": [
+    "He borrowed money from banks and never paid it back",
+    "He stole money with a gun and hid it in his house",
+    "He opened his own bank",
+    "He gave money to the banks"
+   ],
+   "why": "Anh vay gần nửa triệu euro từ 39 ngân hàng."
+  },
+  {
+   "q": "What did he do with the money?",
+   "options": [
+    "He gave it to projects against capitalism",
+    "He bought a big house",
+    "He hid it in a forest",
+    "He started a TV company for himself"
+   ],
+   "why": "Tiền được trao cho các nhà hoạt động xã hội."
+  },
+  {
+   "q": "How does he feel about it now?",
+   "options": [
+    "Proud",
+    "Sorry",
+    "Ashamed",
+    "Bored"
+   ],
+   "why": "Anh nói tự hào dù có thể phải ngồi tù."
+  }
+ ]
 }

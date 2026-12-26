@@ -171,5 +171,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What was the hardest part of the mission for Scott Kelly?",
+   "options": [
+    "How long it was",
+    "The food on the station",
+    "Working with his Russian colleague",
+    "The noise of the machines"
+   ],
+   "why": "Kelly nói thời gian kéo dài của chuyến bay là điều khó nhất."
+  },
+  {
+   "q": "Why does NASA want to know more about long stays in space?",
+   "options": [
+    "To prepare for a future trip to Mars",
+    "To test new hotels for rich tourists",
+    "To sell cheaper tickets",
+    "To repair the old station"
+   ],
+   "why": "Nghiên cứu này quan trọng cho chuyến bay tới sao Hỏa sau này."
+  },
+  {
+   "q": "What did Kelly find scary when he looked at the Earth?",
+   "options": [
+    "The thin atmosphere and the pollution",
+    "The big storms over the Bahamas at night",
+    "The lights of big cities",
+    "The lakes of the Himalayas"
+   ],
+   "why": "Anh thấy sợ khi nhìn bầu khí quyển mỏng cùng những vùng ô nhiễm lớn."
+  }
+ ]
 }

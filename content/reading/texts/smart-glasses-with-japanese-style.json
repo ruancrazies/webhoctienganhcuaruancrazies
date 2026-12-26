@@ -173,5 +173,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How is Telepathy One different from Google Glass?",
+   "options": [
+    "It is simpler and made for communication",
+    "It is bigger, heavier and more expensive",
+    "It has no camera",
+    "It can only be used in Japan"
+   ],
+   "why": "Kính tập trung vào chia sẻ hình ảnh, âm thanh với bạn bè."
+  },
+  {
+   "q": "Why did Takahito Iguchi move to Silicon Valley?",
+   "options": [
+    "To connect with the rest of the world",
+    "To study philosophy",
+    "To work for Google",
+    "To learn to make glasses by hand"
+   ],
+   "why": "Anh thấy Tokyo giàu văn hóa nhưng cô lập, khó mở rộng."
+  },
+  {
+   "q": "What does Iguchi hope his glasses will do?",
+   "options": [
+    "Help people understand each other",
+    "Replace all telephones and computers",
+    "Make people look rich",
+    "Help people see in the dark"
+   ],
+   "why": "Anh mơ mọi người hiểu nhau nhanh hơn."
+  }
+ ]
 }

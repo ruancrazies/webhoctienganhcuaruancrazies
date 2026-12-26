@@ -181,5 +181,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Who is Joseph Roche?",
+   "options": [
+    "A possible Mars One astronaut who has doubts",
+    "The rich boss of the company behind Mars One",
+    "A TV producer",
+    "A man who has been to Mars"
+   ],
+   "why": "Anh nằm trong danh sách rút gọn nhưng nghi ngờ dự án."
+  },
+  {
+   "q": "What was wrong with the selection process, in his opinion?",
+   "options": [
+    "It was only a short Skype call",
+    "It was too difficult for most people",
+    "It lasted several years",
+    "It was in Dutch"
+   ],
+   "why": "Phỏng vấn nhiều ngày bị đổi thành cuộc gọi Skype mười phút."
+  },
+  {
+   "q": "What does Gerard ’t Hooft say about the plans?",
+   "options": [
+    "They will take longer and cost more",
+    "They are perfect and nothing can go wrong",
+    "They are too cheap to fail",
+    "They should start tomorrow"
+   ],
+   "why": "Ông nói phải \"thêm một số 0 vào sau mọi thứ\"."
+  }
+ ]
 }

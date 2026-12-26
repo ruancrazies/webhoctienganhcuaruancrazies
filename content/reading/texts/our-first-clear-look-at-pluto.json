@@ -193,5 +193,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the new pictures of Pluto show?",
+   "options": [
+    "High mountains of ice",
+    "Rivers and forests",
+    "A new planet behind it",
+    "Old spacecraft"
+   ],
+   "why": "Các dãy núi bằng băng nước cao như dãy Alps."
+  },
+  {
+   "q": "How does Pluto’s status today differ from the past?",
+   "options": [
+    "It is now called a dwarf planet",
+    "It is now called a star",
+    "It is now the largest planet",
+    "It is now a moon of Earth"
+   ],
+   "why": "Từ năm 2006 Pluto là hành tinh lùn, không còn là hành tinh thứ chín."
+  },
+  {
+   "q": "What do scientists hope to learn from the mission?",
+   "options": [
+    "How planets began",
+    "How to live on the sun",
+    "How to move Pluto",
+    "How to stop storms"
+   ],
+   "why": "Dữ liệu có thể giúp hiểu nguồn gốc các hành tinh, kể cả Trái đất."
+  }
+ ]
 }

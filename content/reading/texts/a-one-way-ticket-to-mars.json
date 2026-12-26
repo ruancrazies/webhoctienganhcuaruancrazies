@@ -188,5 +188,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why will the astronauts not come back to Earth?",
+   "options": [
+    "There is no return ticket",
+    "They will be too famous",
+    "The company will sell the rocket",
+    "Mars has better weather"
+   ],
+   "why": "Muốn về cần tên lửa rời được sao Hỏa, mà dự án không có."
+  },
+  {
+   "q": "How could the project get some of its money?",
+   "options": [
+    "From TV broadcasting rights",
+    "From selling water from Mars",
+    "From the Olympic Games",
+    "From school donations"
+   ],
+   "why": "Tiền bản quyền truyền hình có thể trả một phần chi phí."
+  },
+  {
+   "q": "What could Mars’ gravity do to the astronauts?",
+   "options": [
+    "Change their bodies so much that they couldn’t live on Earth",
+    "Make them grow younger, so they would live to be two hundred",
+    "Make them stronger than before",
+    "Stop them from sleeping"
+   ],
+   "why": "Trọng lực thấp làm thay đổi xương, cơ và tuần hoàn."
+  }
+ ]
 }

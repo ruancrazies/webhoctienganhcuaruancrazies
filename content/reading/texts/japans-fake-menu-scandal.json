@@ -199,5 +199,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the hotels do wrong?",
+   "options": [
+    "They lied about the ingredients on their menus",
+    "They served food that was too cold for their guests",
+    "They forgot to pay their cooks",
+    "They closed without telling guests"
+   ],
+   "why": "Thực đơn ghi nguyên liệu đắt nhưng dùng loại rẻ hơn."
+  },
+  {
+   "q": "How did the scandal start?",
+   "options": [
+    "A customer complained in a blog",
+    "A cook talked to the police",
+    "A president became ill",
+    "A TV show visited the kitchen"
+   ],
+   "why": "Một khách viết blog rằng món \"sò điệp\" dùng loại sò rẻ hơn."
+  },
+  {
+   "q": "Why is this a bad time for the scandal?",
+   "options": [
+    "Japan wants other countries to buy its food again",
+    "It is the holiday season and all the hotels are full",
+    "Rice is too expensive",
+    "The hotels are being painted"
+   ],
+   "why": "Sau sự cố Fukushima, Nhật đang thuyết phục các nước mua lại thực phẩm của mình."
+  }
+ ]
 }

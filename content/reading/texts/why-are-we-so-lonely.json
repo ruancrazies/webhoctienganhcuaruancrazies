@@ -175,5 +175,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the 2010 survey show?",
+   "options": [
+    "Young adults feel lonely more often than older people",
+    "Only people over 80 years old feel lonely in Britain",
+    "Nobody in Britain is lonely",
+    "Rich people are the loneliest"
+   ],
+   "why": "Nhóm 18–34 tuổi thấy cô đơn nhiều hơn người trên 55."
+  },
+  {
+   "q": "When is social media a problem?",
+   "options": [
+    "When it replaces meeting people",
+    "When it connects us with family far away",
+    "When it is free",
+    "When it is used by parents"
+   ],
+   "why": "Mạng xã hội tốt để giữ liên lạc, không tốt khi thay việc gặp mặt."
+  },
+  {
+   "q": "What does Ruth Sutherland say is important?",
+   "options": [
+    "To build good relationships early in life",
+    "To live alone when you are young and old",
+    "To work more hours",
+    "To move to another country"
+   ],
+   "why": "Có quan hệ tốt từ sớm thì về già đỡ cô đơn."
+  }
+ ]
 }

@@ -178,5 +178,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is Doñana important?",
+   "options": [
+    "Many birds rest or live there",
+    "It has the best golf courses",
+    "It is the largest city in Spain",
+    "It has a famous castle"
+   ],
+   "why": "Đây là vùng đất ngập nước sống còn với chim ở Tây Âu."
+  },
+  {
+   "q": "What happened there in 1998?",
+   "options": [
+    "Poisonous water from a mine poured into the park",
+    "A big fire burned most of the trees in the park",
+    "The park was sold",
+    "An airport was built"
+   ],
+   "why": "Nước độc từ mỏ Los Frailes làm chết rất nhiều cá và chim."
+  },
+  {
+   "q": "Why does the local government want to open the mine again?",
+   "options": [
+    "To create jobs",
+    "To help the birds",
+    "To find water",
+    "To attract bird-watchers"
+   ],
+   "why": "Thất nghiệp có nơi trên 30%, mỏ sẽ tạo hơn 1.000 việc làm."
+  }
+ ]
 }

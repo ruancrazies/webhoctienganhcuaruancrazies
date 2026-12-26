@@ -168,5 +168,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did the closure of the banks hurt this island so much?",
+   "options": [
+    "People there use only cash",
+    "The island has too many banks",
+    "Everyone there works in a bank",
+    "Tourists pay only by card"
+   ],
+   "why": "Đảo không có máy ATM hay máy quẹt thẻ, chỉ dùng tiền mặt."
+  },
+  {
+   "q": "What else is the mayor worried about?",
+   "options": [
+    "Higher taxes",
+    "Too many tourists",
+    "A new airport",
+    "Bad weather"
+   ],
+   "why": "Chính phủ định bỏ ưu đãi thuế dành cho các đảo."
+  },
+  {
+   "q": "Why is food expensive on the island?",
+   "options": [
+    "It takes a long time to arrive",
+    "The shops are very big",
+    "Tourists buy everything",
+    "The fishermen are on strike"
+   ],
+   "why": "Mọi thứ, kể cả sữa và bánh mì, đều phải chở từ xa tới."
+  }
+ ]
 }

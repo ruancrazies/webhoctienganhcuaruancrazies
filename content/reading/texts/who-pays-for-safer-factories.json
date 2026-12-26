@@ -139,5 +139,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why are factories in Bangladesh being checked?",
+   "options": [
+    "A building collapsed and many people died",
+    "The clothes from there were too expensive",
+    "Workers wanted new machines",
+    "Tourists wanted to visit them"
+   ],
+   "why": "Vụ sập Rana Plaza năm 2013 làm 1.138 người chết."
+  },
+  {
+   "q": "Why are some factory owners angry?",
+   "options": [
+    "They lose money when their factories close",
+    "They have too many orders",
+    "They don’t like the colour of the buildings",
+    "Their workers earn too much"
+   ],
+   "why": "Họ đòi bồi thường chi phí đóng cửa và sửa chữa."
+  },
+  {
+   "q": "What does Jenny Holdcroft say about rich factory owners?",
+   "options": [
+    "They should pay for repairs themselves",
+    "They should get more money",
+    "They should move to another country",
+    "They should build hotels"
+   ],
+   "why": "Bà nói chủ đủ tiền thì phải tự chi cho sửa chữa và công nhân."
+  }
+ ]
 }

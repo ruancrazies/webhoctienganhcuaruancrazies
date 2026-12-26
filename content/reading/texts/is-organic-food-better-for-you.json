@@ -176,5 +176,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the study find in organic food?",
+   "options": [
+    "More antioxidants",
+    "More pesticides",
+    "More sugar",
+    "More toxic metals"
+   ],
+   "why": "Thực phẩm hữu cơ có nhiều chất chống oxy hóa hơn 19–69%."
+  },
+  {
+   "q": "What does Tom Sanders think is most important?",
+   "options": [
+    "That people eat fruit and vegetables at all",
+    "That all the food we eat is always organic",
+    "That people eat less fruit",
+    "That food is cheap"
+   ],
+   "why": "Ông nói quan trọng là ăn gì, không phải có hữu cơ hay không."
+  },
+  {
+   "q": "Why do some people criticize the study?",
+   "options": [
+    "The differences may come from climate or soil",
+    "It looked at only one small farm in England",
+    "It was written by shoppers",
+    "It was too short"
+   ],
+   "why": "Khác biệt có thể do khí hậu, đất, giống cây chứ không do canh tác hữu cơ."
+  }
+ ]
 }

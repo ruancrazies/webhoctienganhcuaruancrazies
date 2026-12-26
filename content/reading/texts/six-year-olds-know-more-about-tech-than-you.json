@@ -175,5 +175,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the report say about six-year-olds?",
+   "options": [
+    "They understand digital technology better than many adults",
+    "They can’t use tablets without the help of an adult",
+    "They prefer phone calls",
+    "They watch only live TV"
+   ],
+   "why": "Điểm hiểu biết số trung bình của các em cao hơn người 45 tuổi."
+  },
+  {
+   "q": "How do children aged 12 to 15 mostly communicate?",
+   "options": [
+    "With written messages and photos",
+    "By email and long letters",
+    "By letter",
+    "By long phone calls"
+   ],
+   "why": "Gọi điện chỉ chiếm 3% thời gian liên lạc của các em."
+  },
+  {
+   "q": "At what age do people understand digital technology best?",
+   "options": [
+    "14 to 15",
+    "6 to 7",
+    "45 to 49",
+    "Over 60"
+   ],
+   "why": "Nhóm 14–15 tuổi đạt điểm cao nhất, trung bình 113."
+  }
+ ]
 }

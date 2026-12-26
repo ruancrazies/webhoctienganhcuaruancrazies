@@ -169,5 +169,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Helena Costa become?",
+   "options": [
+    "Manager of a professional men’s team",
+    "President of a famous football club in Portugal",
+    "A player for France",
+    "A sports journalist"
+   ],
+   "why": "Cô là nữ huấn luyện viên đầu tiên của một đội nam chuyên nghiệp hai hạng đầu châu Âu."
+  },
+  {
+   "q": "Why did some people criticize the club’s decision?",
+   "options": [
+    "They thought it was only for publicity",
+    "They thought she was too old for the job",
+    "They thought she cost too much",
+    "They wanted a French player"
+   ],
+   "why": "Một số người cho rằng đây chỉ là chiêu gây chú ý."
+  },
+  {
+   "q": "What does Raymond Domenech think?",
+   "options": [
+    "Women can manage men’s teams well",
+    "Women should only manage women’s teams",
+    "The club made a mistake",
+    "Football needs fewer managers"
+   ],
+   "why": "Ông nói phụ nữ hiểu bóng đá, biết quản lý và làm tốt việc đó."
+  }
+ ]
 }

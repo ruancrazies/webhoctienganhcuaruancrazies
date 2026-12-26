@@ -174,5 +174,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do criminals like the €500 note?",
+   "options": [
+    "A lot of money fits into a small bag",
+    "It has a beautiful colour and picture",
+    "It is easy to make",
+    "Every shop takes it"
+   ],
+   "why": "Một triệu euro bằng tờ 500 nhét vừa túi laptop nhỏ."
+  },
+  {
+   "q": "What did the police find in Gao Ping’s warehouses?",
+   "options": [
+    "Millions of euros in cash",
+    "Stolen paintings and old books",
+    "Weapons",
+    "Empty boxes"
+   ],
+   "why": "Khoảng 12 triệu euro tiền mặt."
+  },
+  {
+   "q": "What does Peter Sands think about large notes?",
+   "options": [
+    "We should get rid of them",
+    "We should print more of them",
+    "They should be bigger",
+    "Only banks in Germany should use them"
+   ],
+   "why": "Ông nói bỏ tiền mệnh giá lớn sẽ gây khó cho kẻ xấu."
+  }
+ ]
 }

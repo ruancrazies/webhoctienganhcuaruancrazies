@@ -6,11 +6,16 @@ import type { Cefr } from "./types";
  * TÁCH khỏi bảng `passages`: bảng đó là kho ra đề thi và chỉ dùng được đoạn đã có câu hỏi.
  */
 
-export const READ_LEVELS = ["easy", "medium", "hard"] as const;
+export const READ_LEVELS = ["a1", "a2", "easy", "medium", "hard"] as const;
 export type ReadLevel = (typeof READ_LEVELS)[number];
 
-/** Ba bản của OneStopEnglish (Elementary / Intermediate / Advanced). Elementary = B1 theo cách xếp của tab `reading` trên Sheet. */
+/**
+ * easy / medium / hard: ba bản của OneStopEnglish (Elementary / Intermediate / Advanced). Elementary = B1 theo cách xếp của tab `reading` trên Sheet.
+ * a1 / a2: bài ngắn do web tự viết cho người mới học (content/reading/own).
+ */
 export const READ_LEVEL_INFO: Record<ReadLevel, { label: string; cefr: Cefr }> = {
+  a1: { label: "Vỡ lòng", cefr: "A1" },
+  a2: { label: "Cơ bản", cefr: "A2" },
   easy: { label: "Dễ", cefr: "B1" },
   medium: { label: "Vừa", cefr: "B2" },
   hard: { label: "Khó", cefr: "C1" },
@@ -32,13 +37,19 @@ export type ReadTopic = keyof typeof READ_TOPICS;
 export type VocabRef = { key: string; form: string };
 /** Đoạn bắt đầu bằng "# " là tiêu đề phụ. */
 export type ReadText = { words: number; paras: string[]; vocab: VocabRef[] };
-export type ReadArticle = { slug: string; title: string; topic: ReadTopic; levels: Partial<Record<ReadLevel, ReadText>> };
-export type CatalogEntry = { slug: string; title: string; topic: ReadTopic; words: Partial<Record<ReadLevel, number>> };
+/** Câu hỏi đọc hiểu: options[0] luôn là đáp án đúng, thứ tự được trộn lúc mở bài. Một bộ dùng chung cho mọi mức của bài. */
+export type ReadQuestion = { q: string; options: string[]; why: string };
+export type ReadArticle = { slug: string; title: string; topic: ReadTopic; levels: Partial<Record<ReadLevel, ReadText>>; questions: ReadQuestion[] };
+/** own: các mức do web tự viết, không lấy nguyên từ OneStopEnglish. */
+export type CatalogEntry = { slug: string; title: string; topic: ReadTopic; words: Partial<Record<ReadLevel, number>>; own?: ReadLevel[] };
 
 export const isReadLevel = (x: unknown): x is ReadLevel => READ_LEVELS.includes(x as ReadLevel);
 
 /** Mức hợp với cấp đang học. */
-export const levelForCefr = (c: Cefr): ReadLevel => (c === "C1" || c === "C2" ? "hard" : c === "B2" ? "medium" : "easy");
+export const levelForCefr = (c: Cefr): ReadLevel => (c === "C1" || c === "C2" ? "hard" : c === "B2" ? "medium" : c === "A1" ? "a1" : c === "A2" ? "a2" : "easy");
+
+/** Bài cho người mới học là một nhóm riêng: chọn A1/A2 thì ưu tiên nhóm này, chọn mức cao hơn thì ưu tiên bài báo. */
+export const isStarter = (l: ReadLevel) => l === "a1" || l === "a2";
 
 /** Bài không có mức được yêu cầu thì lấy mức gần nhất đang có. */
 export function availableLevel(words: Partial<Record<ReadLevel, unknown>>, want: ReadLevel): ReadLevel {
@@ -115,7 +126,7 @@ export function lemmaCandidates(raw: string): string[] {
 export type ReadCloze = { before: string; after: string; answer: string; options: string[] };
 export const CLOZE_COUNT = 5;
 
-const splitSentences = (p: string) => p.match(/[^.!?]+(?:[.!?]+["”’)]*(?=\s|$)|[.!?](?=\S)|$)+/g)?.map((s) => s.trim()) ?? [p];
+export const splitSentences = (p: string) => p.match(/[^.!?]+(?:[.!?]+["”’)]*(?=\s|$)|[.!?](?=\S)|$)+/g)?.map((s) => s.trim()) ?? [p];
 const suffixOf = (w: string) => /(?:ing|ed|ly|s)$/.exec(w)?.[0] ?? "";
 const posOf = (key: string) => key.split(":")[1];
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -145,3 +156,9 @@ export function buildCloze(text: Pick<ReadText, "paras" | "vocab">, rng: Rng): R
   }
   return out;
 }
+
+// ---------- câu hỏi đọc hiểu ----------
+
+export type ReadCheck = { q: string; options: string[]; answer: string; why: string };
+export const buildChecks = (questions: ReadQuestion[], rng: Rng): ReadCheck[] =>
+  questions.map(({ q, options, why }) => ({ q, options: shuffle(options, rng), answer: options[0], why }));

@@ -637,6 +637,11 @@ a.game:hover { background: var(--accent-soft); translate: 0 calc(var(--lift) * -
 .rd-quiz { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
 .rd-quiz .rv { gap: 12px; padding: 14px 16px; }
 .app .rd-quiz .rd-en { font-size: 17px; font-weight: 400; line-height: 1.65; text-wrap: wrap; }
+.app .rd-quiz .rd-q { font-weight: 650; line-height: 1.4; }
+.rd-quiz .pill { text-align: left; height: auto; white-space: normal; }
+.app .rd-ex { margin-top: 8px; }
+.app .rd-finish .rd-quiz + h2 { margin-top: 16px; }
+.rd-find input::placeholder, .rd-lookup input::placeholder { color: var(--text-soft); opacity: 1; }
 .rd-quiz .rd-open { border-left-color: var(--border); }
 .rd-quiz .blank { min-width: 88px; text-align: center; font-weight: 700; }
 .rd-score { font-family: var(--font-display); font-size: 24px; font-weight: 800; }
@@ -646,6 +651,7 @@ a.game:hover { background: var(--accent-soft); translate: 0 calc(var(--lift) * -
 .rd-next .rd-label-title { font-size: 18px; }
 .rd-next:hover .rd-label-title { text-decoration: underline; }
 @media (max-width: 559px) {
+  .rd-seg > * { flex-direction: column; gap: 0; padding: 6px 2px; font-size: 14px; line-height: 1.25; }
   .rd-tool:not(.is-on) > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
 @media (min-width: 720px) {

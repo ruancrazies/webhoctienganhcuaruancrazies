@@ -176,5 +176,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does streaming give people, compared with downloads?",
+   "options": [
+    "Access to music, not ownership",
+    "Better sound, but fewer songs",
+    "Free concerts",
+    "Music only on the radio"
+   ],
+   "why": "Tải nhạc là sở hữu, còn streaming là trả phí để được nghe."
+  },
+  {
+   "q": "Why is it hard to get everyone to pay for streaming?",
+   "options": [
+    "Most people don’t spend that much on music",
+    "Most people have no phone or computer at home",
+    "The songs are too short",
+    "Streaming only works at night"
+   ],
+   "why": "Phí 120 đô mỗi năm cao gấp nhiều lần số tiền người ta thường chi cho nhạc."
+  },
+  {
+   "q": "What is Apple’s big advantage over Spotify?",
+   "options": [
+    "It has much more money",
+    "It started streaming first",
+    "It has the only good singers",
+    "It is free to use"
+   ],
+   "why": "Apple có 178 tỉ đô trong ngân hàng, còn Spotify đang lỗ."
+  }
+ ]
 }

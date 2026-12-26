@@ -180,5 +180,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did Junior Smart join a gang?",
+   "options": [
+    "It filled a gap after his mother died",
+    "His brother was the leader",
+    "He wanted to work for the police",
+    "He was bored at university"
+   ],
+   "why": "Mẹ mất, băng nhóm trở thành chỗ dựa mới của anh."
+  },
+  {
+   "q": "What does he do now?",
+   "options": [
+    "He helps young people leave crime",
+    "He is still the leader of a gang",
+    "He is a prison guard",
+    "He sells cars"
+   ],
+   "why": "Anh điều hành một nhóm giúp người trẻ từ bỏ phạm tội."
+  },
+  {
+   "q": "What does he say about arresting gang leaders?",
+   "options": [
+    "It can lead to more violence",
+    "It solves the problem",
+    "It never happens",
+    "It makes gangs friendlier"
+   ],
+   "why": "Mất thủ lĩnh, cả nhóm tranh giành và các băng khác tấn công."
+  }
+ ]
 }

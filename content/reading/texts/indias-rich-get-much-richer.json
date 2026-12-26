@@ -176,5 +176,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the report say about India’s richest people?",
+   "options": [
+    "They will become much richer",
+    "They are leaving India",
+    "They will lose their money",
+    "They don’t buy anything"
+   ],
+   "why": "Báo cáo dự đoán tài sản của họ tăng gấp bốn vào năm 2018."
+  },
+  {
+   "q": "Why don’t companies sell more luxury sports cars in India?",
+   "options": [
+    "The roads and traffic are bad",
+    "People there don’t like foreign cars",
+    "The cars are too slow",
+    "Rich people can’t drive"
+   ],
+   "why": "Lãnh đạo Lamborghini nói đường sá Ấn Độ không phù hợp."
+  },
+  {
+   "q": "How are wedding invitations of the rich changing?",
+   "options": [
+    "They come with designer gifts",
+    "They are sent only by email",
+    "They come with dried fruit now",
+    "They are no longer sent"
+   ],
+   "why": "Trước kia là đĩa bạc, trái cây khô, nay là đồng hồ Rolex, túi hiệu."
+  }
+ ]
 }

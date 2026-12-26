@@ -1,0 +1,125 @@
+{
+ "slug": "learning-to-swim",
+ "title": "Learning to swim",
+ "topic": "sport",
+ "levels": {
+  "a1": {
+   "words": 89,
+   "paras": [
+    "Mr Hai is sixty-five. He cannot swim. He is afraid of water.",
+    "His granddaughter, Vy, is six. She has a swimming lesson every Tuesday. Mr Hai sits on a chair and watches her.",
+    "“Come in, Grandpa!” says Vy. “The water is warm.”",
+    "One Tuesday, Mr Hai buys blue swimming shorts. He goes into the water. He holds the wall. His legs are shaking.",
+    "“Kick your legs!” says Vy.",
+    "He kicks and kicks. After two months, he can swim ten metres. Vy is his teacher, and she is very proud."
+   ],
+   "vocab": [
+    {
+     "key": "afraid:adj:1",
+     "form": "afraid"
+    },
+    {
+     "key": "granddaughter:n:1",
+     "form": "granddaughter"
+    },
+    {
+     "key": "swimming:n:1",
+     "form": "swimming"
+    },
+    {
+     "key": "lesson:n:1",
+     "form": "lesson"
+    },
+    {
+     "key": "chair:n:1",
+     "form": "chair"
+    },
+    {
+     "key": "buy:v:1",
+     "form": "buys"
+    },
+    {
+     "key": "shorts:n:1",
+     "form": "shorts"
+    },
+    {
+     "key": "wall:n:1",
+     "form": "wall"
+    },
+    {
+     "key": "leg:n:1",
+     "form": "legs"
+    },
+    {
+     "key": "metre:n:1",
+     "form": "metres"
+    }
+   ]
+  },
+  "a2": {
+   "words": 211,
+   "paras": [
+    "Mr Hai grew up near a river, but he never learned to swim. When he was a boy, he fell into the water, and after that he was always afraid.",
+    "When he was sixty-five, he started to take his granddaughter, Vy, to her swimming lessons. Every Tuesday, he sat on a plastic chair and watched her. She was only six, but she jumped into the water like a frog.",
+    "“Why don’t you come in?” she asked him one day. He told her that he was too old. “My teacher says nobody is too old,” Vy answered. “She says some people are just too dry.”",
+    "The next week, Mr Hai bought a pair of blue swimming shorts. In the first lesson, he only stood in the water and held the wall. In the second lesson, he put his face in the water for three seconds. It felt like three hours.",
+    "He practised every week. Sometimes he swallowed water, and once he lost his swimming cap. But he didn’t stop. After two months, he swam ten metres without help, and everyone at the pool clapped.",
+    "Now he and Vy swim together. She is much faster, but she always waits for him at the end. “Good job, Grandpa,” she says. “Next year, the river!”"
+   ],
+   "vocab": [
+    {
+     "key": "granddaughter:n:1",
+     "form": "granddaughter"
+    },
+    {
+     "key": "nobody:n:1",
+     "form": "nobody"
+    },
+    {
+     "key": "swallow:v:1",
+     "form": "swallowed"
+    },
+    {
+     "key": "lost:adj:1",
+     "form": "lost"
+    },
+    {
+     "key": "metre:n:1",
+     "form": "metres"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "Why doesn’t Mr Hai swim at first?",
+   "options": [
+    "He is afraid of water",
+    "He has no time",
+    "The water is dirty",
+    "He doesn’t like his granddaughter’s teacher"
+   ],
+   "why": "Ông Hải sợ nước nên trước giờ chưa biết bơi."
+  },
+  {
+   "q": "Who asks Mr Hai to come into the water?",
+   "options": [
+    "His granddaughter",
+    "His son",
+    "A doctor",
+    "His neighbour"
+   ],
+   "why": "Cháu gái Vy rủ ông xuống nước."
+  },
+  {
+   "q": "What can Mr Hai do after two months?",
+   "options": [
+    "Swim ten metres",
+    "Swim across the river",
+    "Jump like a frog",
+    "Win a race"
+   ],
+   "why": "Sau hai tháng ông bơi được mười mét."
+  }
+ ]
+}

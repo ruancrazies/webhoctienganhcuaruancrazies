@@ -121,5 +121,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why was Louise Haggerty unhappy?",
+   "options": [
+    "People pushed and she couldn’t buy a TV",
+    "Her new TV was broken when she got home",
+    "The shop was closed",
+    "She lost her friend"
+   ],
+   "why": "Nhiều người chen hàng nên bà không mua được chiếc TV giảm giá."
+  },
+  {
+   "q": "Why did police go to some stores?",
+   "options": [
+    "There were fights and large crowds",
+    "Somebody had stolen all the TVs at night",
+    "Someone stole a car",
+    "They wanted to buy TVs"
+   ],
+   "why": "Khách hàng đánh nhau và quá đông khiến nhân viên lo lắng."
+  },
+  {
+   "q": "What did James Alled do with his second TV?",
+   "options": [
+    "He tried to sell it to someone in the queue",
+    "He gave it to his grandson for Christmas",
+    "He took it back to the shop",
+    "He swapped it for a tablet"
+   ],
+   "why": "Anh mua hai chiếc và rao bán lại ngay cho người đứng sau."
+  }
+ ]
 }

@@ -160,5 +160,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why are the waiters angry?",
+   "options": [
+    "The company keeps part of their tips",
+    "They have to pay for their food",
+    "They must work without a break",
+    "Customers never give tips"
+   ],
+   "why": "PizzaExpress giữ lại 8% tiền boa trả bằng thẻ."
+  },
+  {
+   "q": "Why are tips so important for them?",
+   "options": [
+    "Their normal pay is low",
+    "They are very rich",
+    "Tips are the law",
+    "They give them to the cook"
+   ],
+   "why": "Lương cơ bản chỉ ở mức tối thiểu."
+  },
+  {
+   "q": "What do many customers do when they hear about the fee?",
+   "options": [
+    "They leave their tip in cash",
+    "They leave without paying",
+    "They eat more pizza",
+    "They ask for a job"
+   ],
+   "why": "Trả tiền mặt thì không bị trừ phí."
+  }
+ ]
 }

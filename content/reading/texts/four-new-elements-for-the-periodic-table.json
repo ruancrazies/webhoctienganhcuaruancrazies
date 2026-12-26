@@ -169,5 +169,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the scientists do?",
+   "options": [
+    "They discovered four new elements",
+    "They found four new planets",
+    "They built a new kind of computer",
+    "They changed the name of gold"
+   ],
+   "why": "Bốn nguyên tố 113, 115, 117, 118 được xác nhận."
+  },
+  {
+   "q": "What is special for Japan?",
+   "options": [
+    "It is the first Asian country to name an element",
+    "It has the largest science laboratory in Asia",
+    "It will sell the new elements",
+    "It wrote the first periodic table"
+   ],
+   "why": "Nhóm RIKEN tìm ra nguyên tố 113 nên được đặt tên."
+  },
+  {
+   "q": "How do scientists make these elements?",
+   "options": [
+    "They crash lighter nuclei into one another",
+    "They dig very deep holes into the ground",
+    "They heat sea water",
+    "They mix two gases in a bottle"
+   ],
+   "why": "Họ cho các hạt nhân nhẹ hơn va vào nhau rồi tìm dấu vết phân rã."
+  }
+ ]
 }

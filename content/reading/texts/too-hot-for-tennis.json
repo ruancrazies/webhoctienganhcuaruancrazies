@@ -148,5 +148,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What happened to Frank Dancevic during his match?",
+   "options": [
+    "He collapsed in the heat",
+    "He broke his arm",
+    "He won easily",
+    "He forgot his racket"
+   ],
+   "why": "Anh ngã gục và còn thấy ảo giác chú chó Snoopy."
+  },
+  {
+   "q": "What did the organizers say?",
+   "options": [
+    "It was hot, but play could continue",
+    "All matches must stop until the evening",
+    "The players were too old",
+    "The weather was cold"
+   ],
+   "why": "Họ nói độ ẩm thấp nên vẫn thi đấu được."
+  },
+  {
+   "q": "What did Roger Federer think?",
+   "options": [
+    "The weather was the same for both players",
+    "Nobody should play in summer",
+    "The tournament should move to Europe",
+    "Dancevic was lucky"
+   ],
+   "why": "Anh cho rằng đây là chuyện tinh thần, tập đủ thì chịu được."
+  }
+ ]
 }

@@ -174,5 +174,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does Oxfam say about the richest 100 people?",
+   "options": [
+    "Their money could end extreme poverty",
+    "They already pay more tax than they should",
+    "They give all their money away",
+    "They have become poorer"
+   ],
+   "why": "Số tiền họ kiếm trong năm 2012 đủ chấm dứt nghèo cùng cực bốn lần."
+  },
+  {
+   "q": "What does Oxfam want world leaders to do?",
+   "options": [
+    "Reduce inequality",
+    "Give money to billionaires",
+    "Close all charities",
+    "Stop trade with Brazil"
+   ],
+   "why": "Tổ chức kêu gọi đưa bất bình đẳng về mức năm 1990."
+  },
+  {
+   "q": "Why does the report mention Brazil?",
+   "options": [
+    "It grew and reduced inequality at the same time",
+    "It has more billionaires than any other country",
+    "It is the most unequal country",
+    "It has no poor people"
+   ],
+   "why": "Brazil là ví dụ để các nước học theo."
+  }
+ ]
 }

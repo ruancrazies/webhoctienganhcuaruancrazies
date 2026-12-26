@@ -168,5 +168,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What was the writer’s problem in Mexico?",
+   "options": [
+    "Understanding numbers in Spanish",
+    "Finding a job",
+    "Writing in English",
+    "Talking to the police about a fire"
+   ],
+   "why": "Người viết giỏi tiếng Tây Ban Nha nhưng hay nghe nhầm số."
+  },
+  {
+   "q": "Why was the editor in Washington angry?",
+   "options": [
+    "The number of dead people in the stories went down",
+    "The stories were too long for the front page of the paper",
+    "The writer was always late",
+    "The writer had called his grandmother"
+   ],
+   "why": "83 người chết thành 38, mà số người chết thì không thể giảm."
+  },
+  {
+   "q": "What happened when the writer called the wrong number in Veracruz?",
+   "options": [
+    "The writer talked to the gunman",
+    "Nobody answered, so he tried again the next day",
+    "A grandmother woke up",
+    "The consul said hello"
+   ],
+   "why": "Gọi nhầm số lại gặp đúng tay súng, nhờ đó người viết nổi tiếng trong nghề."
+  }
+ ]
 }

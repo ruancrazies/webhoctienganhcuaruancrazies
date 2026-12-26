@@ -177,5 +177,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What was the result of the referendum?",
+   "options": [
+    "Scotland decided to stay in the UK",
+    "Scotland became independent",
+    "Scotland will vote again next week",
+    "England left the UK"
+   ],
+   "why": "55% cử tri chọn ở lại Vương quốc Anh."
+  },
+  {
+   "q": "How did David Cameron feel about the result?",
+   "options": [
+    "Very happy",
+    "Very sad",
+    "Angry",
+    "Not interested"
+   ],
+   "why": "Ông nói rất vui, nếu liên hiệp tan vỡ ông sẽ đau lòng."
+  },
+  {
+   "q": "What did the party leaders promise?",
+   "options": [
+    "More powers for Scotland",
+    "No changes at all",
+    "A new prime minister",
+    "Lower prices"
+   ],
+   "why": "Các lãnh đạo hứa trao thêm quyền cho nghị viện Scotland."
+  }
+ ]
 }

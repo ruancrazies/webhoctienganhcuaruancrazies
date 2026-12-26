@@ -177,5 +177,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How was the mood on the beach?",
+   "options": [
+    "Friendly and like a party",
+    "Angry and very dangerous",
+    "Quiet and sad",
+    "Boring"
+   ],
+   "why": "Hàng nghìn cổ động viên nhảy múa, chụp ảnh, nói chuyện bóng đá."
+  },
+  {
+   "q": "What was one problem during the tournament?",
+   "options": [
+    "The traffic was very bad",
+    "There were no goals",
+    "The sea was too cold",
+    "Nobody came to Rio"
+   ],
+   "why": "Tắc đường nặng hơn bình thường ở hầu hết các thành phố."
+  },
+  {
+   "q": "How was Manaus different from São Paulo?",
+   "options": [
+    "People there were more excited about the World Cup",
+    "People there had more money to buy expensive tickets",
+    "It had no visitors",
+    "It was a bigger city"
+   ],
+   "why": "Manaus trang trí rực rỡ, còn São Paulo gần như không thấy không khí World Cup."
+  }
+ ]
 }

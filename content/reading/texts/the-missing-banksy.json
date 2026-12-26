@@ -187,5 +187,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What happened to the artwork Slave Labour?",
+   "options": [
+    "It was taken from the wall of a London shop",
+    "It was painted over by Banksy a few weeks later",
+    "It was burned",
+    "It was given to a museum"
+   ],
+   "why": "Bức vẽ biến mất khỏi tường cửa hàng Poundland rồi được đem đấu giá."
+  },
+  {
+   "q": "Why were people in Haringey happy?",
+   "options": [
+    "The sale of the artwork was stopped",
+    "The artwork was sold for a lot of money",
+    "Banksy visited them",
+    "The shop closed"
+   ],
+   "why": "Chiến dịch của họ khiến nhà đấu giá rút bức tranh lại."
+  },
+  {
+   "q": "What does Stephan Keszler think?",
+   "options": [
+    "The owner of a wall can sell what is on it",
+    "Banksy should go to prison for his work",
+    "Street art is worth nothing",
+    "Only Banksy can sell his work"
+   ],
+   "why": "Ông cho rằng Banksy vẽ không xin phép nên chủ tường có quyền bán."
+  }
+ ]
 }

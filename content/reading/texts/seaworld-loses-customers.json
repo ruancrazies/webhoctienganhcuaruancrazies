@@ -161,5 +161,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do fewer people go to SeaWorld?",
+   "options": [
+    "A film said that it treats its orcas badly",
+    "The tickets are now more expensive than ever",
+    "The parks are being repaired",
+    "The whales have been set free"
+   ],
+   "why": "Phim tài liệu Blackfish làm hỏng danh tiếng công ty."
+  },
+  {
+   "q": "What did SeaWorld do to bring customers back?",
+   "options": [
+    "It lowered prices and spent money on marketing",
+    "It closed all its parks for a year and repaired them",
+    "It bought more orcas",
+    "It made its own film about sharks"
+   ],
+   "why": "Công ty giảm giá vé và chi 10 triệu đô quảng bá."
+  },
+  {
+   "q": "What does PETA want SeaWorld to do?",
+   "options": [
+    "Close its parks and build places by the coast for the animals",
+    "Build bigger shows and buy more orcas from other countries",
+    "Sell the orcas to other parks",
+    "Make the tickets free"
+   ],
+   "why": "PETA muốn đóng công viên và lập khu bảo tồn ven biển."
+  }
+ ]
 }

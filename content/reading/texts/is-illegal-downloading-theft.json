@@ -160,5 +160,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does Philip Pullman compare illegal downloading to?",
+   "options": [
+    "Stealing a wallet",
+    "Borrowing a book",
+    "Watching TV",
+    "Losing a phone"
+   ],
+   "why": "Ông nói nó giống thò tay vào túi người khác lấy ví."
+  },
+  {
+   "q": "What does Pullman say about writers and musicians?",
+   "options": [
+    "They work for years with little money",
+    "They are all rich",
+    "They don’t need copyright",
+    "They should give their work away"
+   ],
+   "why": "Họ sống nghèo nhiều năm, rồi cơ hội kiếm tiền lại bị lấy mất."
+  },
+  {
+   "q": "What does Cathy Casserly think about copyright?",
+   "options": [
+    "It is old and stops people from sharing",
+    "It is perfect and should never be changed",
+    "It should be stricter",
+    "It only protects readers"
+   ],
+   "why": "Bà cho rằng luật bản quyền đã cũ và cản trở việc chia sẻ, sáng tạo lại."
+  }
+ ]
 }

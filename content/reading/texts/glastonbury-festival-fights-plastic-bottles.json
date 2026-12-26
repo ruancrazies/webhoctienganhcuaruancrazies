@@ -182,5 +182,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the festival want people to do?",
+   "options": [
+    "Bring reusable bottles and fill them there",
+    "Buy as much bottled water as they can",
+    "Buy more bottled water",
+    "Bring their own food"
+   ],
+   "why": "Ban tổ chức đặt 400 vòi nước uống để mọi người tự đổ đầy bình."
+  },
+  {
+   "q": "What does Lucy Smith say about water in the UK?",
+   "options": [
+    "The water from the tap is very good",
+    "There isn’t enough of it for everybody",
+    "It is too expensive",
+    "It tastes like plastic"
+   ],
+   "why": "Cô nói chất lượng nước máy ở Anh rất tốt."
+  },
+  {
+   "q": "How should people travel to the festival?",
+   "options": [
+    "By public transport or in shared cars",
+    "By plane, because it is the fastest way",
+    "Alone in their own cars",
+    "Only on foot"
+   ],
+   "why": "Festival khuyên đi phương tiện công cộng hoặc chung xe."
+  }
+ ]
 }

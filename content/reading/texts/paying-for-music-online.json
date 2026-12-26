@@ -140,5 +140,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What do the numbers show about music in 2013?",
+   "options": [
+    "More people paid for streaming",
+    "People stopped listening to music",
+    "All music became free",
+    "Nobody bought CDs any more"
+   ],
+   "why": "Doanh thu từ streaming và thuê bao tăng hơn 50%."
+  },
+  {
+   "q": "Why do people like subscription services?",
+   "options": [
+    "They can try new music cheaply without buying it",
+    "They get a free CD in the post every single month",
+    "They can meet the singers",
+    "They don’t need a phone or computer"
+   ],
+   "why": "Rẻ, dễ dùng, hợp pháp và nghe thử được nhạc mới."
+  },
+  {
+   "q": "What happened to vinyl records in the US and the UK?",
+   "options": [
+    "Sales went up",
+    "They were banned",
+    "Sales stopped",
+    "They became free"
+   ],
+   "why": "Đĩa than bán chạy trở lại ở cả hai nước."
+  }
+ ]
 }

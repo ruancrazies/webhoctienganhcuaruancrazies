@@ -1,0 +1,116 @@
+{
+ "slug": "a-day-at-the-market",
+ "title": "A day at the market",
+ "topic": "money",
+ "levels": {
+  "a1": {
+   "words": 83,
+   "paras": [
+    "It is Sunday morning. Nam and his grandmother go to the market.",
+    "Grandmother has a list. She wants eggs, tomatoes and a fish.",
+    "“How much are the tomatoes?” she asks.",
+    "“Two dollars a bag,” the woman says.",
+    "“That’s too much,” says Grandmother. “One dollar?”",
+    "The woman smiles. “OK. One dollar and fifty cents.”",
+    "Nam carries the bags. They are heavy, but he is strong.",
+    "They have three dollars now. Grandmother buys two ice creams. One is for Nam and one is for her!"
+   ],
+   "vocab": [
+    {
+     "key": "morning:n:1",
+     "form": "morning"
+    },
+    {
+     "key": "wants:v:1",
+     "form": "wants"
+    },
+    {
+     "key": "egg:n:1",
+     "form": "eggs"
+    },
+    {
+     "key": "tomato:n:1",
+     "form": "tomatoes"
+    },
+    {
+     "key": "ask:v:1",
+     "form": "asks"
+    },
+    {
+     "key": "dollar:n:1",
+     "form": "dollars"
+    },
+    {
+     "key": "woman:n:1",
+     "form": "woman"
+    },
+    {
+     "key": "heavy:adj:1",
+     "form": "heavy"
+    },
+    {
+     "key": "strong:adj:1",
+     "form": "strong"
+    },
+    {
+     "key": "have:v:1",
+     "form": "have"
+    }
+   ]
+  },
+  "a2": {
+   "words": 176,
+   "paras": [
+    "Every Sunday morning, Nam goes to the market with his grandmother. She is seventy years old, and she knows all the sellers by name.",
+    "Last Sunday, she had a short list: eggs, tomatoes and a fish. Nam had a shorter list. He only wanted an ice cream.",
+    "First, they stopped to buy tomatoes. They cost two dollars a bag. “That’s too expensive,” Grandmother said. “I’ll give you one dollar.” The seller laughed, and in the end they agreed on one dollar and fifty cents.",
+    "“Why don’t you just pay the first price?” Nam asked.",
+    "“Because this is a conversation, not only a price,” his grandmother answered. “I ask about her children, and she asks about you. In the supermarket, nobody talks to me.”",
+    "Then they bought ten eggs and a big fish. Nam carried the bags because they were heavy.",
+    "At the end, there were three dollars left. Nam looked at the ice cream shop but he didn’t say anything. His grandmother saw his face and laughed. “All right,” she said. “But I want one, too!”"
+   ],
+   "vocab": [
+    {
+     "key": "cents:n:1",
+     "form": "cents"
+    },
+    {
+     "key": "nobody:n:1",
+     "form": "nobody"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "Who does Nam go to the market with?",
+   "options": [
+    "His grandmother",
+    "His teacher",
+    "His father",
+    "His friends"
+   ],
+   "why": "Nam đi chợ với bà vào sáng Chủ nhật."
+  },
+  {
+   "q": "How much do they pay for the tomatoes?",
+   "options": [
+    "One dollar and fifty cents",
+    "One dollar",
+    "Two dollars",
+    "Three dollars"
+   ],
+   "why": "Người bán đòi hai đô, bà trả một đô, cuối cùng là một đô rưỡi."
+  },
+  {
+   "q": "What does Nam carry?",
+   "options": [
+    "The bags",
+    "The fish seller’s box",
+    "A chair",
+    "Nothing"
+   ],
+   "why": "Túi nặng nên Nam xách giúp bà."
+  }
+ ]
+}

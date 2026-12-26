@@ -174,5 +174,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is happening to McDonald’s in the US?",
+   "options": [
+    "It is losing customers",
+    "It is closing all its restaurants",
+    "It is more popular than ever",
+    "It has stopped selling burgers"
+   ],
+   "why": "Doanh số ở Mỹ giảm liên tục suốt 12 tháng."
+  },
+  {
+   "q": "Why do many people prefer Chipotle?",
+   "options": [
+    "They think that its food is healthier",
+    "They like it because it is open all night",
+    "It is free for students",
+    "It sells toys"
+   ],
+   "why": "Chipotle dùng thịt không kháng sinh và nguyên liệu địa phương."
+  },
+  {
+   "q": "Why are the queues at McDonald’s longer now?",
+   "options": [
+    "The menu is bigger and more complicated",
+    "There are fewer tables and chairs than before",
+    "The workers are on holiday",
+    "Customers pay by phone"
+   ],
+   "why": "Món phức tạp như McWrap mất 60 giây để làm."
+  }
+ ]
 }

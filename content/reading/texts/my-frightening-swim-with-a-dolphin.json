@@ -167,5 +167,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did Dusty attack the writer?",
+   "options": [
+    "She was protecting her place and the person she was with",
+    "She was hungry and the writer had some fish in a bag",
+    "The writer hit her",
+    "The tourists were too loud"
+   ],
+   "why": "Cá heo này rất coi trọng lãnh thổ khi đang ở cùng ai đó."
+  },
+  {
+   "q": "What happened to the writer?",
+   "options": [
+    "The writer had several broken bones",
+    "The writer was only a little cold",
+    "The writer lost a leg",
+    "The writer was pulled out to sea"
+   ],
+   "why": "Người viết gãy xương sườn, nứt đốt sống và tổn thương phổi."
+  },
+  {
+   "q": "What does the writer want people to understand?",
+   "options": [
+    "Dolphins are wild animals and can be dangerous",
+    "Dolphins should live in pools because the sea is dangerous",
+    "Nobody should ever swim in the sea",
+    "Dusty should be killed"
+   ],
+   "why": "Cá heo trông như đang cười nhưng vẫn là thú hoang khó đoán."
+  }
+ ]
 }

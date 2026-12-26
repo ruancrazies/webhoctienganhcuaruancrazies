@@ -256,5 +256,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does an ethical hacker do?",
+   "options": [
+    "Tests how safe a company’s computers are",
+    "Steals money from big international banks",
+    "Repairs race cars",
+    "Teaches children to use computers"
+   ],
+   "why": "Công ty thuê họ tấn công thử để tìm lỗ hổng."
+  },
+  {
+   "q": "What is difficult about being a bomb-disposal diver?",
+   "options": [
+    "You are away from home for a long time",
+    "You need a university degree in English",
+    "The pay is very low",
+    "You always work in a big team"
+   ],
+   "why": "Mỗi năm phải xa nhà ít nhất sáu tháng."
+  },
+  {
+   "q": "What do you need to be a good private butler?",
+   "options": [
+    "To enjoy looking after people",
+    "To have a pilot’s licence",
+    "A university degree",
+    "Experience as a diver"
+   ],
+   "why": "Không cần bằng cấp, quan trọng là thích chăm sóc người khác."
+  }
+ ]
 }

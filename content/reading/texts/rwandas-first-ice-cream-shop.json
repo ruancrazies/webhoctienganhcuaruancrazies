@@ -197,5 +197,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do people come to the shop in Butare?",
+   "options": [
+    "To try something that is new to them",
+    "To buy cheap musical instruments",
+    "To watch films",
+    "To learn to cook"
+   ],
+   "why": "Phần lớn khách chưa từng ăn kem bao giờ."
+  },
+  {
+   "q": "How has the shop changed Louise Ingabire’s life?",
+   "options": [
+    "She has a job and can help her family",
+    "She has moved to New York and opened a shop",
+    "She has become a film star",
+    "She has gone back to school"
+   ],
+   "why": "Trước đây cô thất nghiệp ở nhà, nay kiếm được tiền và có mục tiêu."
+  },
+  {
+   "q": "What do the women do in their free time?",
+   "options": [
+    "They play in a drumming group",
+    "They run a farm",
+    "They teach at the university",
+    "They sell coffee in Burundi"
+   ],
+   "why": "Họ tập với Ingoma Nshya, nhóm trống nữ đầu tiên của Rwanda."
+  }
+ ]
 }

@@ -164,5 +164,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Who will suffer most from climate change?",
+   "options": [
+    "Poorer countries",
+    "Northern Europe",
+    "Countries without a coast",
+    "The richest cities"
+   ],
+   "why": "Báo cáo nói nước nghèo bị ảnh hưởng nặng nhất."
+  },
+  {
+   "q": "What will probably happen to tropical cyclones?",
+   "options": [
+    "They will become stronger",
+    "They will disappear",
+    "They will move to Europe",
+    "They will bring less rain"
+   ],
+   "why": "Số lượng có lẽ không đổi nhưng gió mạnh hơn, mưa to hơn."
+  },
+  {
+   "q": "Why is Oxfam worried?",
+   "options": [
+    "Climate change will hurt food production",
+    "People will stop travelling to poor countries",
+    "The report was too short",
+    "Winters will be colder"
+   ],
+   "why": "Mùa màng bị hại nên nạn đói sẽ nặng hơn."
+  }
+ ]
 }

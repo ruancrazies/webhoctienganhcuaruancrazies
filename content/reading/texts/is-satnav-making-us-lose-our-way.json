@@ -158,5 +158,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does Roger McKinlay worry about?",
+   "options": [
+    "We are losing our natural ability to find the way",
+    "Phones are too expensive for many people today",
+    "There are too many maps",
+    "Taxi drivers drive too fast"
+   ],
+   "why": "Dựa vào GPS quá nhiều thì khả năng tự tìm đường mất dần."
+  },
+  {
+   "q": "What did the study of taxi drivers show?",
+   "options": [
+    "Retired drivers did worse than working drivers",
+    "Retired drivers did better than all the others",
+    "All drivers did the same",
+    "Drivers can’t read maps"
+   ],
+   "why": "Ngừng dùng kỹ năng thì kỹ năng giảm đi."
+  },
+  {
+   "q": "What should schools do, according to McKinlay?",
+   "options": [
+    "Teach map reading",
+    "Give every child a smartphone",
+    "Buy driverless cars",
+    "Stop school trips"
+   ],
+   "why": "Ông muốn trường dạy định hướng và đọc bản đồ."
+  }
+ ]
 }

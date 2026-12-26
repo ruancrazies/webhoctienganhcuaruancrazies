@@ -150,5 +150,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What will happen to the trees in the project?",
+   "options": [
+    "They will become paper for the books",
+    "They will be sold to Japan",
+    "They will stay there forever",
+    "They will be used to build a library"
+   ],
+   "why": "1.000 cây trồng năm 2014 sẽ thành giấy in sách vào năm 2114."
+  },
+  {
+   "q": "Why did David Mitchell feel free when he wrote his book?",
+   "options": [
+    "He will never know what people think about it",
+    "He was paid a lot of money before he started",
+    "He had no computer",
+    "He could write in Norwegian"
+   ],
+   "why": "Lúc sách được đọc thì ông không còn sống để nghe khen chê."
+  },
+  {
+   "q": "What does the project give Mitchell?",
+   "options": [
+    "Hope for the future",
+    "A new house in Oslo",
+    "Fear of the future",
+    "A job in a forest"
+   ],
+   "why": "Ông tin 100 năm nữa vẫn còn cây, còn sách và còn người đọc."
+  }
+ ]
 }

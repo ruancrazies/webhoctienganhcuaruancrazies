@@ -158,5 +158,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why will four Swedish prisons close?",
+   "options": [
+    "There are fewer prisoners",
+    "The buildings are too old",
+    "The guards are on strike",
+    "There is no money for food"
+   ],
+   "why": "Số tù nhân giảm bất thường nên bốn nhà tù đóng cửa."
+  },
+  {
+   "q": "What do Swedish prisons try to do?",
+   "options": [
+    "Help prisoners change their lives",
+    "Keep people in prison as long as possible",
+    "Send prisoners to other countries",
+    "Put children in the same prisons as adults"
+   ],
+   "why": "Thụy Điển tin vào việc giúp tù nhân làm lại cuộc đời."
+  },
+  {
+   "q": "What happens after prisoners leave?",
+   "options": [
+    "They can get support and treatment",
+    "They must leave the country",
+    "They have to pay for their time in prison",
+    "They are not allowed to work"
+   ],
+   "why": "Có dịch vụ quản chế và khoảng 4.500 tình nguyện viên giúp họ."
+  }
+ ]
 }

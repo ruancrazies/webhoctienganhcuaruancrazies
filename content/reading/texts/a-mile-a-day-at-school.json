@@ -157,5 +157,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What do the pupils at St Ninian’s do every day?",
+   "options": [
+    "They walk or run a mile",
+    "They swim for an hour",
+    "They cycle to school",
+    "They play football before lessons"
+   ],
+   "why": "Mỗi ngày cả trường đi bộ hoặc chạy một dặm."
+  },
+  {
+   "q": "What have the teachers noticed?",
+   "options": [
+    "The children behave and concentrate better",
+    "The children are too tired to learn",
+    "The children don’t like going outside",
+    "The lessons have become shorter"
+   ],
+   "why": "Thể lực, hành vi và sự tập trung của các em đều tốt lên."
+  },
+  {
+   "q": "When do the children not go outside?",
+   "options": [
+    "When there is ice or very heavy rain",
+    "When their teacher feels tired or cold",
+    "On Mondays",
+    "When they have a test"
+   ],
+   "why": "Chỉ băng hoặc mưa rất to mới làm các em nghỉ chạy."
+  }
+ ]
 }

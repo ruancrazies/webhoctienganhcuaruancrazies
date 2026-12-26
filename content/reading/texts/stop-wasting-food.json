@@ -177,5 +177,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What could happen if we wasted 25% less food?",
+   "options": [
+    "There would be enough food for all hungry people",
+    "Food would become more expensive in all countries",
+    "Shops would close",
+    "Farmers would grow more bread"
+   ],
+   "why": "Chỉ cần giảm 25% là đủ nuôi tất cả người đang đói."
+  },
+  {
+   "q": "Why is food lost in developing countries?",
+   "options": [
+    "Equipment and transport are poor",
+    "People buy too much",
+    "Shops want perfect fruit",
+    "People don’t like vegetables"
+   ],
+   "why": "\"Food loss\" do thiết bị, vận chuyển kém; người dân gần như không vứt đồ ăn."
+  },
+  {
+   "q": "What does the text say about the UK?",
+   "options": [
+    "It has reduced its food waste",
+    "It wastes no food",
+    "It wastes more every year",
+    "It has no campaign against waste"
+   ],
+   "why": "Nhờ chiến dịch, lượng thức ăn hộ gia đình bỏ đi giảm 21%."
+  }
+ ]
 }

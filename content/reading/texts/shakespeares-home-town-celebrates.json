@@ -167,5 +167,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is 2016 important for Stratford?",
+   "options": [
+    "It is 400 years since Shakespeare died",
+    "Shakespeare’s house was finished",
+    "A new play was found",
+    "The Globe moved there"
+   ],
+   "why": "Shakespeare mất năm 1616 tại chính Stratford."
+  },
+  {
+   "q": "What does Paul Edmondson believe?",
+   "options": [
+    "Stratford was important to Shakespeare all his life",
+    "Shakespeare hated Stratford and never went back there",
+    "Shakespeare never lived in Stratford",
+    "London made Shakespeare a writer"
+   ],
+   "why": "Ông cho rằng Shakespeare mua nhà, đọc, nghĩ và viết ở Stratford."
+  },
+  {
+   "q": "Why do we still have Shakespeare’s plays?",
+   "options": [
+    "His friends collected them in a book",
+    "He kept them in a bank",
+    "The Queen learned them by heart",
+    "They were written on stone"
+   ],
+   "why": "Bạn bè và diễn viên gom lại thành First Folio năm 1623."
+  }
+ ]
 }

@@ -168,5 +168,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Pope Benedict decide to do?",
+   "options": [
+    "To leave his job",
+    "To write a new book",
+    "To move to Mexico",
+    "To choose the next Pope himself"
+   ],
+   "why": "Ông tuyên bố từ chức, hiệu lực từ 28/2/2013."
+  },
+  {
+   "q": "What reason did he give?",
+   "options": [
+    "He no longer had enough strength",
+    "He wanted to travel",
+    "He had a fight with the cardinals",
+    "He was too young"
+   ],
+   "why": "Ông nói sức khỏe thể chất và tinh thần đều giảm dần."
+  },
+  {
+   "q": "How did the cardinals react?",
+   "options": [
+    "They were surprised and silent",
+    "They laughed and clapped loudly",
+    "They sang a song",
+    "They shouted at him"
+   ],
+   "why": "Họ nhìn nhau rồi rời phòng trong im lặng tuyệt đối."
+  }
+ ]
 }

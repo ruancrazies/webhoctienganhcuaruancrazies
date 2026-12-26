@@ -179,5 +179,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Where does Clay Cockrell talk to his clients?",
+   "options": [
+    "While they walk in a park",
+    "In a room at a hospital",
+    "On the phone",
+    "In a bank"
+   ],
+   "why": "Ông trị liệu bằng cách vừa đi bộ vừa nói chuyện."
+  },
+  {
+   "q": "What is a problem for many very rich people?",
+   "options": [
+    "They don’t know if their friends only like their money",
+    "They have too many real friends and too little free time",
+    "They can’t find a job",
+    "They don’t know how to spend money"
+   ],
+   "why": "Họ khó tin tưởng tình bạn nên cô đơn."
+  },
+  {
+   "q": "What mistake do many of his clients make?",
+   "options": [
+    "They let money be the most important thing",
+    "They give all their money away",
+    "They talk too much about poor people",
+    "They walk too fast"
+   ],
+   "why": "Ông nhắc rằng tiền không phải tất cả."
+  }
+ ]
 }

@@ -169,5 +169,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Which animals are scientists worried about most here?",
+   "options": [
+    "Small ones that help people, such as bees",
+    "Only big animals, such as pandas and tigers",
+    "Pets",
+    "Farm animals"
+   ],
+   "why": "Loài nhỏ, phổ biến mới ảnh hưởng trực tiếp tới con người."
+  },
+  {
+   "q": "Why do we need bees and other insects?",
+   "options": [
+    "A lot of our food depends on them",
+    "They are beautiful and colourful",
+    "They keep us warm",
+    "They eat pandas’ food"
+   ],
+   "why": "Ba phần tư sản lượng lương thực thế giới phụ thuộc vào chúng."
+  },
+  {
+   "q": "Who is to blame for the falling numbers?",
+   "options": [
+    "Humans",
+    "Larger animals",
+    "Bats",
+    "The moon"
+   ],
+   "why": "Con người phá môi trường sống và gây biến đổi khí hậu."
+  }
+ ]
 }

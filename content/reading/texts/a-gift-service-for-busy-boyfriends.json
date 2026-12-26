@@ -156,5 +156,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does Dan Sullivan’s company do?",
+   "options": [
+    "It chooses and sends presents for men to give their partners",
+    "It finds girlfriends for men who are too busy to look for one",
+    "It books tables in restaurants",
+    "It repairs motorcycles"
+   ],
+   "why": "Mỗi tháng công ty gửi một món quà để khách tặng bạn gái hoặc vợ."
+  },
+  {
+   "q": "What mistake did he make in the beginning?",
+   "options": [
+    "His own name was on the receipts",
+    "He sent the gifts to the wrong city",
+    "He forgot to send the gifts",
+    "He bought gifts that were too expensive"
+   ],
+   "why": "Hóa đơn ghi tên Dan Sullivan nên có cô bạn gái đã phát hiện ra."
+  },
+  {
+   "q": "What happened when he gave flowers to girls in the street?",
+   "options": [
+    "The boyfriends didn’t like it",
+    "The girls threw them away",
+    "The police stopped him",
+    "He got many new clients at once"
+   ],
+   "why": "Các anh bạn trai không thích, nên sau đó anh đưa hoa cho họ."
+  }
+ ]
 }

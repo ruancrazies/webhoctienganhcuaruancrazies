@@ -3,6 +3,51 @@
  "title": "Ramadan where the sun never sets",
  "topic": "culture",
  "levels": {
+  "easy": {
+   "words": 496,
+   "paras": [
+    "In summer, the sun shines for more than 20 hours a day in the Arctic parts of Canada. Many people like this because the winter is very dark. But it is difficult for the Muslims who live in the town of Iqaluit. During the month of Ramadan, Muslims do not usually eat or drink from sunrise to sunset. This is called fasting.",
+    "Abdul Karim is 29 years old. He moved to Iqaluit from Ottawa in 2011. He is one of the few people who follow the Arctic sun when they fast. This year, he eats at about 1.30am, before the sun comes up. He eats again at about 11pm, when the sun goes down. “The only reason to stop would be if it hurts my health,” he says.",
+    "Most Muslims in Iqaluit do something different. They use the same times as Muslims in Ottawa, a city about 1,300 miles to the south. Muslim teachers say that people in the far north can use the times of Mecca or of the nearest Muslim city. They still fast for about 18 hours a day. “The days are long, but it’s more manageable,” says Atif Jilani, who came to Iqaluit from Toronto.",
+    "There are about 100 Muslims in Iqaluit. Many of them eat together every night in the new mosque. They eat dates and goat or lamb curry. When they eat, the sun is still shining through the windows.",
+    "In other northern towns, many Muslims use the times of Edmonton, a city in Alberta. But some people use the times of Mecca. One of them is Awan, who has two children. His 12-year-old son started to fast a short time ago. With the times of Mecca, they fast for about 15 hours, not 18. Awan thinks that this is easier for his son.",
+    "Inuvik is a small town 125 miles north of the Arctic Circle. About 100 Muslims live there. In summer, there are 24 hours of sun every day. “There’s no sunrise or sunset,” says Ahmad Alkhalaf.",
+    "Alkhalaf moved to Inuvik from Toronto in 2001. His first Ramadan there was in December. At that time of year, it was dark all day and all night. So people used the times of Edmonton then, too.",
+    "He says that it can be strange to follow the clock and not the sky. Muslims usually eat the evening meal, iftar, when it gets dark. In Inuvik, they eat it when the sun is up.",
+    "Most people in Inuvik are Inuit. The Muslims there have mixed their food with the local food. They eat dates and curries, but they make the curry with reindeer and not with beef.",
+    "The date of Ramadan changes every year because it follows the moon. One day, Ramadan will be in winter. Then, the sun in Iqaluit will rise and set in a few hours, and the fast will be very short. Karim says that he will follow those hours, too. “Oh yes, definitely,” he says and laughs."
+   ],
+   "vocab": [
+    {
+     "key": "sunrise:n:1",
+     "form": "sunrise"
+    },
+    {
+     "key": "sunset:n:1",
+     "form": "sunset"
+    },
+    {
+     "key": "mile:n:1",
+     "form": "miles"
+    },
+    {
+     "key": "goat:n:1",
+     "form": "goat"
+    },
+    {
+     "key": "lamb:n:1",
+     "form": "lamb"
+    },
+    {
+     "key": "northern:adj:1",
+     "form": "northern"
+    },
+    {
+     "key": "definitely:adv:1",
+     "form": "definitely"
+    }
+   ]
+  },
   "medium": {
    "words": 726,
    "paras": [
@@ -93,5 +138,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is Ramadan in summer difficult in the Arctic?",
+   "options": [
+    "The sun shines for most of the day and night",
+    "It is too cold there to cook a meal outside",
+    "There is no food in the shops",
+    "There are no Muslims there"
+   ],
+   "why": "Nhịn ăn từ lúc mặt trời mọc tới lúc lặn, mà mặt trời gần như không lặn."
+  },
+  {
+   "q": "What do most Muslims in Iqaluit do?",
+   "options": [
+    "They use the times of a city further south",
+    "They don’t fast at all while they live there",
+    "They move to Mecca",
+    "They only fast in winter"
+   ],
+   "why": "Họ theo giờ của Ottawa, thành phố ở phía nam."
+  },
+  {
+   "q": "How is the food in Inuvik special?",
+   "options": [
+    "People make curry with reindeer meat",
+    "People eat only fish and cold vegetables",
+    "People don’t eat dates",
+    "All the food is cold"
+   ],
+   "why": "Người Hồi giáo ở đây trộn món của mình với đồ địa phương."
+  }
+ ]
 }

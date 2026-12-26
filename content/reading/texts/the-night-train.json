@@ -1,0 +1,107 @@
+{
+ "slug": "the-night-train",
+ "title": "The night train",
+ "topic": "world",
+ "levels": {
+  "a1": {
+   "words": 89,
+   "paras": [
+    "Kim and her brother Dan are on a night train. They are going to their aunt’s house.",
+    "There are four beds in the room. Kim has the top bed. Dan has the bed under her.",
+    "They eat noodles and look out of the window. It is dark. They can see small lights.",
+    "“I can’t sleep,” says Dan. “The train is noisy.”",
+    "“Listen,” says Kim. “It is singing.”",
+    "Dan listens. Ta-dum, ta-dum, ta-dum. He closes his eyes.",
+    "In the morning, the sun is up, and they can see the sea."
+   ],
+   "vocab": [
+    {
+     "key": "brother:n:1",
+     "form": "brother"
+    },
+    {
+     "key": "night:n:1",
+     "form": "night"
+    },
+    {
+     "key": "dark:adj:1",
+     "form": "dark"
+    },
+    {
+     "key": "small:adj:1",
+     "form": "small"
+    },
+    {
+     "key": "noisy:adj:1",
+     "form": "noisy"
+    },
+    {
+     "key": "eyes:n:1",
+     "form": "eyes"
+    },
+    {
+     "key": "morning:n:1",
+     "form": "morning"
+    }
+   ]
+  },
+  "a2": {
+   "words": 216,
+   "paras": [
+    "When Kim was twelve, she travelled on a night train for the first time. She was going to her aunt’s house by the sea with her little brother, Dan. The trip took eleven hours.",
+    "Their room had four small beds. Kim chose the top one because it felt like a secret house. Dan, who was seven, slept under her. An old woman had the bed on the other side, and she gave them oranges.",
+    "At first, everything was exciting. They ate hot noodles from paper cups and watched the lights of the villages. But at ten o’clock, the lights went out, and Dan started to worry. “What if we sleep too long?” he asked. “What if the train doesn’t stop?”",
+    "“The train always stops,” the old woman said. “I have taken it for forty years. Listen to the wheels. They are telling you to sleep.”",
+    "Dan listened. Ta-dum, ta-dum. Five minutes later, he was asleep. Kim stayed awake a little longer and looked at the moon.",
+    "When they woke up, there was a blue line behind the trees. It was the sea. Their aunt was waiting at the station with a big smile and two hats.",
+    "Kim is a grown woman now, and she often travels by plane. It is faster, but nobody gives her oranges."
+   ],
+   "vocab": [
+    {
+     "key": "village:n:1",
+     "form": "villages"
+    },
+    {
+     "key": "asleep:adj:1",
+     "form": "asleep"
+    },
+    {
+     "key": "nobody:n:1",
+     "form": "nobody"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "Where are Kim and Dan going?",
+   "options": [
+    "To their aunt’s house",
+    "To school",
+    "To the airport",
+    "To a hotel in the mountains"
+   ],
+   "why": "Hai chị em đi thăm cô (dì) ở gần biển."
+  },
+  {
+   "q": "Which bed does Kim have?",
+   "options": [
+    "The top bed",
+    "The bed under Dan",
+    "The bed near the door",
+    "She has no bed"
+   ],
+   "why": "Kim nằm giường trên cùng, Dan nằm dưới."
+  },
+  {
+   "q": "What do they see in the morning?",
+   "options": [
+    "The sea",
+    "A big city",
+    "Snow",
+    "The moon"
+   ],
+   "why": "Sáng ra nhìn qua cửa sổ thấy biển."
+  }
+ ]
+}

@@ -207,5 +207,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What has happened to wolves in Poland?",
+   "options": [
+    "There are many more of them now",
+    "They have all left for the Netherlands",
+    "They live only in zoos",
+    "They have become pets"
+   ],
+   "why": "Số sói tăng gấp đôi trong 15 năm, lên khoảng 1.500 con."
+  },
+  {
+   "q": "Why are wolves good for the forest?",
+   "options": [
+    "They reduce the number of animals that eat young trees",
+    "They keep tourists away, so the young trees can grow",
+    "They keep tourists away",
+    "They eat birds"
+   ],
+   "why": "Ít thú ăn cỏ hơn thì cây mới lớn cao được cho chim làm tổ."
+  },
+  {
+   "q": "Why aren’t Polish wolves completely safe?",
+   "options": [
+    "They go to countries where people still hunt them",
+    "The forests are too small and there is no food for them",
+    "They are afraid of sheep",
+    "There are too many scientists"
+   ],
+   "why": "Bầy sói đi sang các nước láng giềng, nơi vẫn cho săn sói."
+  }
+ ]
 }

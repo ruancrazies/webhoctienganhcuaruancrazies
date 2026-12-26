@@ -192,5 +192,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Donald Trump hope to become at that time?",
+   "options": [
+    "The Republican candidate for president",
+    "The Democratic candidate for president",
+    "A TV journalist",
+    "The mayor of New York"
+   ],
+   "why": "Ông tranh suất ứng viên của đảng Cộng hòa cho bầu cử 2016."
+  },
+  {
+   "q": "What does Trump want at the border with Mexico?",
+   "options": [
+    "A tall wall",
+    "A new road",
+    "A big market",
+    "A train station"
+   ],
+   "why": "Ông muốn xây tường và bắt Mexico trả tiền."
+  },
+  {
+   "q": "Why do his supporters like him?",
+   "options": [
+    "He says what they are thinking",
+    "He is always polite",
+    "He is a war hero",
+    "He never talks about politics"
+   ],
+   "why": "Họ thấy có người dám nói điều chính trị gia khác không nói."
+  }
+ ]
 }

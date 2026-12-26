@@ -169,5 +169,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is noise from ships a problem for killer whales?",
+   "options": [
+    "It makes it harder for them to find food",
+    "It makes them grow too fast in summer",
+    "It makes the water warmer",
+    "It makes them swim to the ships"
+   ],
+   "why": "Chúng dùng tiếng vang để tìm cá hồi, ồn quá thì không nghe được."
+  },
+  {
+   "q": "How did the researchers do their study?",
+   "options": [
+    "They measured the sound of ships with underwater microphones",
+    "They followed the whales in a small boat for several years",
+    "They asked ship captains",
+    "They kept whales in a pool"
+   ],
+   "why": "Họ đặt micrô dưới nước và ghi âm khoảng 1.600 lượt tàu."
+  },
+  {
+   "q": "What is one way to make ships quieter?",
+   "options": [
+    "They can go more slowly",
+    "They can travel at night",
+    "They can carry more people",
+    "They can use bigger engines"
+   ],
+   "why": "Giảm tốc sáu hải lý có thể giảm một nửa tiếng ồn."
+  }
+ ]
 }

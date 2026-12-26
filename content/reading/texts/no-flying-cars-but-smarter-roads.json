@@ -185,5 +185,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the study say about people born in the 1990s?",
+   "options": [
+    "They use cars less than older people did",
+    "They drive more than their parents",
+    "They all have driverless cars",
+    "They never use apps"
+   ],
+   "why": "Họ đi ô tô ít chuyến hơn và ít dặm hơn thế hệ trước."
+  },
+  {
+   "q": "Why could fully automated cars make roads safer?",
+   "options": [
+    "There would be no accidents caused by people’s mistakes",
+    "The roads would be empty because nobody would travel any more",
+    "The cars would be smaller",
+    "Only the police would drive"
+   ],
+   "why": "Không còn lỗi của con người gây tai nạn."
+  },
+  {
+   "q": "What could reduce the need to travel?",
+   "options": [
+    "Meeting and working online",
+    "Building more roads and bridges",
+    "Buying older cars",
+    "Longer traffic lights"
+   ],
+   "why": "Họp và làm việc trực tuyến giúp bớt những chuyến đi."
+  }
+ ]
 }

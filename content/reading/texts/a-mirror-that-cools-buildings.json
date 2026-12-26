@@ -180,5 +180,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Where does the mirror send the heat?",
+   "options": [
+    "Into space",
+    "Into the ground",
+    "Into the sea",
+    "Into the next building"
+   ],
+   "why": "Tấm gương tỏa nhiệt xuyên qua khí quyển ra vũ trụ."
+  },
+  {
+   "q": "What could the mirror replace?",
+   "options": [
+    "Air conditioning",
+    "Windows",
+    "Hot-water boilers",
+    "Solar panels"
+   ],
+   "why": "Có gương này, các tòa nhà có thể không cần điều hòa nữa."
+  },
+  {
+   "q": "What was special about the mirror in sunlight?",
+   "options": [
+    "It was cooler than the air around it",
+    "It was as hot as a normal black roof",
+    "It changed colour",
+    "It became very heavy"
+   ],
+   "why": "Ngoài nắng, gương mát hơn không khí 5 độ, còn mái đen nóng hơn 60 độ."
+  }
+ ]
 }

@@ -180,5 +180,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is William Walker against the new law?",
+   "options": [
+    "People will smoke outside and make more noise",
+    "He makes most of his money by selling cigarettes",
+    "He doesn’t like music",
+    "He wants to close his bar"
+   ],
+   "why": "Khách ra ngoài hút sẽ làm căng thẳng về tiếng ồn tăng thêm."
+  },
+  {
+   "q": "Why is Geoff Douville happy about the ban?",
+   "options": [
+    "New customers who don’t like smoke can come",
+    "He can close the bar and open a restaurant",
+    "He no longer has to pay tax",
+    "His neighbours will move away"
+   ],
+   "why": "Những người ngại ám mùi khói giờ có thể tới quán."
+  },
+  {
+   "q": "What does LaToya Cantrell say about noise?",
+   "options": [
+    "Bar owners should make sure their customers are respectful",
+    "Neighbours should buy new windows and stop complaining",
+    "The police should close all bars",
+    "Noise is not important"
+   ],
+   "why": "Bà cho rằng chủ quán phải nhắc khách giữ ý khi ra ngoài."
+  }
+ ]
 }

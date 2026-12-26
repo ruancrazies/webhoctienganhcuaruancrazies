@@ -175,5 +175,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is one reason why students choose MOOCs?",
+   "options": [
+    "They are free",
+    "They are easier than school",
+    "They always lead to a job",
+    "They have small classes"
+   ],
+   "why": "MOOC miễn phí và không cần thi đầu vào."
+  },
+  {
+   "q": "What happened on Dr Brabon’s course?",
+   "options": [
+    "Very few students finished it",
+    "Every student got a degree",
+    "Nobody enrolled",
+    "The students asked for more exams"
+   ],
+   "why": "1.000 người đăng ký nhưng chỉ 31 người học hết."
+  },
+  {
+   "q": "What is difficult for students on MOOCs?",
+   "options": [
+    "They get very little individual support",
+    "They have to travel a lot",
+    "They must pay high fees",
+    "They can’t talk to other students"
+   ],
+   "why": "Học viên hầu như không được hỗ trợ riêng."
+  }
+ ]
 }

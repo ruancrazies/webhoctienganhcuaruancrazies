@@ -168,5 +168,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Who provides the free wi-fi?",
+   "options": [
+    "An artist called Kcho",
+    "Google",
+    "The city’s hotels",
+    "An American university"
+   ],
+   "why": "Nghệ sĩ Kcho trả tiền để cung cấp wi-fi miễn phí."
+  },
+  {
+   "q": "Why is this service so special in Cuba?",
+   "options": [
+    "Few people have open access to the internet",
+    "Cubans are not interested in the internet",
+    "It is the fastest in the world",
+    "It only works for foreigners"
+   ],
+   "why": "Rất ít người Cuba được truy cập internet tự do."
+  },
+  {
+   "q": "When is the connection fastest?",
+   "options": [
+    "In the middle of the night",
+    "At lunchtime, when people eat",
+    "After school",
+    "At weekends"
+   ],
+   "why": "Ban đêm không ai dùng nên mạng rất nhanh."
+  }
+ ]
 }

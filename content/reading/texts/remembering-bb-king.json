@@ -177,5 +177,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What kind of music was BB King famous for?",
+   "options": [
+    "The blues",
+    "Classical music",
+    "Opera",
+    "Heavy metal"
+   ],
+   "why": "Ông là nghệ sĩ blues có ảnh hưởng lớn suốt 65 năm."
+  },
+  {
+   "q": "Where does the name “BB” come from?",
+   "options": [
+    "From “Blues Boy”",
+    "From his mother’s name",
+    "From the name of a guitar",
+    "From “Big Band”"
+   ],
+   "why": "Biệt danh \"Beale Street Blues Boy\" được rút ngắn dần thành \"BB\"."
+  },
+  {
+   "q": "How did rock fans get to know him?",
+   "options": [
+    "Young rock musicians talked about him",
+    "He played the guitar in a rock band",
+    "He acted in a film",
+    "He stopped playing the blues"
+   ],
+   "why": "Eric Clapton, Mike Bloomfield ngưỡng mộ và giới thiệu ông."
+  }
+ ]
 }

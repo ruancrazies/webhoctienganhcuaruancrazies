@@ -178,5 +178,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What would Dianne Feinstein’s bill do?",
+   "options": [
+    "Let the NSA continue to collect phone records",
+    "Close the NSA and open a new agency",
+    "Make phone calls free",
+    "Stop all spying"
+   ],
+   "why": "Dự luật cho NSA tiếp tục thu thập dữ liệu điện thoại nhưng minh bạch hơn."
+  },
+  {
+   "q": "How is Patrick Leahy’s bill different?",
+   "options": [
+    "It would stop the collection of phone records in the US",
+    "It would give the NSA more power to collect phone records",
+    "It would be secret",
+    "It is only about foreigners"
+   ],
+   "why": "Đạo luật USA Freedom muốn chấm dứt việc thu thập này."
+  },
+  {
+   "q": "What does Ron Wyden think?",
+   "options": [
+    "Americans don’t want to lose their freedom",
+    "The NSA is perfect and should not change",
+    "Spying on Americans is necessary",
+    "The bill is too short"
+   ],
+   "why": "Ông nói người Mỹ chưa bao giờ đồng ý đánh đổi tự do để trông có vẻ an toàn hơn."
+  }
+ ]
 }

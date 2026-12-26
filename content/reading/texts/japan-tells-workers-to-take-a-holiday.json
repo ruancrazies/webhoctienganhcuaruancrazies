@@ -179,5 +179,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the Japanese government want?",
+   "options": [
+    "Workers should take some of their paid holiday",
+    "Workers should stay longer in the office",
+    "Companies should close for a month",
+    "People should travel to France"
+   ],
+   "why": "Chính phủ muốn bắt buộc nghỉ ít nhất năm ngày phép mỗi năm."
+  },
+  {
+   "q": "Why don’t workers take their holidays?",
+   "options": [
+    "They are afraid of what their colleagues will think",
+    "They have no holidays because the law doesn’t allow it",
+    "They don’t like travelling",
+    "They have too many children"
+   ],
+   "why": "Họ sợ bị coi là không chăm chỉ, không trung thành."
+  },
+  {
+   "q": "What is one effect of the long hours?",
+   "options": [
+    "More people become ill from stress",
+    "More babies are born in the cities",
+    "Companies earn less",
+    "People eat dinner earlier"
+   ],
+   "why": "Làm quá sức gây bệnh, thậm chí tử vong, và làm tỉ lệ sinh thấp."
+  }
+ ]
 }

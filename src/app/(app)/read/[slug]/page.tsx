@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Icon } from "@/components/Icon";
-import { READ_LEVELS, READ_LEVEL_INFO, READ_TOPICS, availableLevel, readMinutes } from "@/core/reading";
+import { READ_LEVELS, READ_LEVEL_INFO, READ_TOPICS, availableLevel, isStarter, readMinutes } from "@/core/reading";
 import { fmtNumber } from "@/lib/format";
 import { requireUser } from "@/server/auth/session";
 import { catalogEntry } from "@/server/readingLibrary";
@@ -50,13 +50,19 @@ export default async function ArticlePage({ params, searchParams }: Props) {
         level={a.level}
         paras={a.paras}
         vocab={a.vocab}
+        checks={a.checks}
         cloze={a.cloze}
         alreadyDone={a.done.includes(a.level)}
         next={a.next && nextLevel ? { title: a.next.title, topic: a.next.topic, minutes: readMinutes(a.next.words[nextLevel]!), href: `/read/${a.next.slug}?level=${nextLevel}` } : null}
       />
-      <p className="muted small">
-        Nguồn: OneStopEnglish corpus (Vajjala &amp; Lucic, 2018), <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. Tiêu đề do web đặt, đã sửa lỗi ký tự.
-      </p>
+      {isStarter(a.level) ? (
+        <p className="muted small">Bài và câu hỏi do web tự soạn.</p>
+      ) : (
+        <p className="muted small">
+          Nguồn: OneStopEnglish corpus (Vajjala &amp; Lucic, 2018), <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>.{" "}
+          {a.entry.own?.includes(a.level) ? "Bản này do web viết lại từ bản Vừa, dùng cùng giấy phép." : "Tiêu đề do web đặt, đã sửa lỗi ký tự."} Câu hỏi do web soạn.
+        </p>
+      )}
     </main>
   );
 }

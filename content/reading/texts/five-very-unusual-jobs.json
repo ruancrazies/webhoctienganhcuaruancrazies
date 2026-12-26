@@ -230,5 +230,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is the worst part of the eel ecologist’s job?",
+   "options": [
+    "Seeing how humans damage the environment",
+    "Touching the eels with cold, wet hands",
+    "Working outside",
+    "The low salary"
+   ],
+   "why": "Anh thấy lươn dễ thương, điều tệ nhất là con người phá hoại môi trường."
+  },
+  {
+   "q": "How does the biogas engineer help girls?",
+   "options": [
+    "They can go to school because they don’t need to collect firewood",
+    "He pays for their school books and drives them to school every day",
+    "He teaches them English",
+    "He builds new schools"
+   ],
+   "why": "Có khí đốt rồi thì các em không phải đi nhặt củi."
+  },
+  {
+   "q": "What does the TV presenter dislike?",
+   "options": [
+    "The unusual working hours",
+    "Speaking to customers",
+    "The products",
+    "Live television"
+   ],
+   "why": "Anh phải làm cuối tuần, khuya và có khi từ năm giờ sáng."
+  }
+ ]
 }

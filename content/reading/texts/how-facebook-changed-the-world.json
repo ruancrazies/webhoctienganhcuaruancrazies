@@ -224,5 +224,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does “to unfriend” mean?",
+   "options": [
+    "To end contact with someone on Facebook",
+    "To meet a new friend on the internet for the first time",
+    "To write an angry letter",
+    "To forget a name"
+   ],
+   "why": "Đây là từ mới, chỉ việc xóa bạn trên Facebook."
+  },
+  {
+   "q": "What does Robin Dunbar fear?",
+   "options": [
+    "People may not learn how to get on with each other",
+    "People will have too many real friends and too little time",
+    "Facebook will become too expensive",
+    "Schools will close"
+   ],
+   "why": "Vì cắt đứt tình bạn quá dễ, người ta có thể không học cách hòa hợp nữa."
+  },
+  {
+   "q": "Why do companies like Facebook?",
+   "options": [
+    "They can learn a lot about their customers",
+    "Nobody can complain about them there",
+    "It is run by their workers",
+    "It makes their products cheaper"
+   ],
+   "why": "Dữ liệu cho họ biết khách là ai, thích gì, nghĩ gì."
+  }
+ ]
 }

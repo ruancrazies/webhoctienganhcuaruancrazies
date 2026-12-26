@@ -173,5 +173,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the guide say about allergy tests from shops and the internet?",
+   "options": [
+    "Most of them don’t work",
+    "They are the best tests",
+    "They are only for children",
+    "They are free"
+   ],
+   "why": "Nhiều xét nghiệm báo dị ứng dù người đó không hề bị."
+  },
+  {
+   "q": "Why can it be dangerous when people say they have an allergy, but it isn’t true?",
+   "options": [
+    "Restaurants may become less careful",
+    "Doctors become richer and richer",
+    "Food becomes more expensive",
+    "Waiters lose their jobs"
+   ],
+   "why": "Nghe quá nhiều, nhà hàng có thể lơ là với người dị ứng thật."
+  },
+  {
+   "q": "What problem does Paul Seddon see?",
+   "options": [
+    "Children have very limited diets for no good reason",
+    "Children eat too much fast food and too many sweets",
+    "Parents never test their children",
+    "Children don’t like doctors"
+   ],
+   "why": "Cha mẹ tin kết quả sai nên bắt con kiêng nhiều món."
+  }
+ ]
 }

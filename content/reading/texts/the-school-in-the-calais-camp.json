@@ -193,5 +193,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What do most students want to learn at the school?",
+   "options": [
+    "French",
+    "Cooking",
+    "Football",
+    "Computer science"
+   ],
+   "why": "Lớp tiếng Pháp đông nhất vì họ muốn sống ở Pháp."
+  },
+  {
+   "q": "Who teaches the classes?",
+   "options": [
+    "Volunteers",
+    "The police",
+    "Soldiers",
+    "Teachers from Sudan"
+   ],
+   "why": "Nhiều giáo viên địa phương dành kỳ nghỉ hè để dạy."
+  },
+  {
+   "q": "Why does Zimarco want to change the name “the jungle”?",
+   "options": [
+    "It makes people sound like animals",
+    "It is too hard for people to spell",
+    "There are no trees",
+    "It is a French word"
+   ],
+   "why": "Anh nói: \"Chúng tôi không phải động vật.\""
+  }
+ ]
 }

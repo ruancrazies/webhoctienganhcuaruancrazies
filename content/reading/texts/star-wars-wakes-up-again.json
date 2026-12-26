@@ -192,5 +192,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Disney do in 2012?",
+   "options": [
+    "It bought Lucasfilm",
+    "It stopped making films",
+    "It sold Marvel",
+    "It made the first Star Wars film"
+   ],
+   "why": "Disney mua Lucasfilm từ George Lucas với giá 4 tỉ đô."
+  },
+  {
+   "q": "What will one of the new films be about?",
+   "options": [
+    "Han Solo",
+    "George Lucas",
+    "The life of Harrison Ford",
+    "A trip to Mars"
+   ],
+   "why": "Phần ngoại truyện thứ hai kể về Han Solo."
+  },
+  {
+   "q": "What does Michael Rosser say about the prequels?",
+   "options": [
+    "They were disappointing but made a lot of money",
+    "They were the best films but made very little money",
+    "Nobody saw them",
+    "They were never finished"
+   ],
+   "why": "Phim 1999–2005 bị chê nhưng vẫn thu hàng tỉ đô."
+  }
+ ]
 }

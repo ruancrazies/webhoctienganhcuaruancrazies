@@ -171,5 +171,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What do people do in the challenge?",
+   "options": [
+    "Throw ice-cold water over their heads and name other people",
+    "Swim across a cold lake in winter with a group of friends",
+    "Walk on ice for a day",
+    "Drink ice water quickly"
+   ],
+   "why": "Họ dội nước đá lên đầu rồi gọi tên ba người làm tiếp."
+  },
+  {
+   "q": "Why do some people criticize the challenge?",
+   "options": [
+    "It wastes water",
+    "It is only for famous people",
+    "It costs too much to take part",
+    "It is too boring"
+   ],
+   "why": "Nó diễn ra đúng lúc thế giới bàn về khủng hoảng nước."
+  },
+  {
+   "q": "What is good for the charities, besides the money?",
+   "options": [
+    "More people know about the disease",
+    "They get free ice",
+    "Doctors have found a cure",
+    "They have moved to bigger offices"
+   ],
+   "why": "Lượng người vào trang web của hội trong một ngày bằng cả năm trước."
+  }
+ ]
 }

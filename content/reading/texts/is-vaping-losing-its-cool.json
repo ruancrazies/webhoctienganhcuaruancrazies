@@ -156,5 +156,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What do the new numbers suggest?",
+   "options": [
+    "The use of e-cigarettes has stopped rising",
+    "Almost everyone in the UK is vaping now",
+    "E-cigarettes are banned",
+    "Children vape more than adults"
+   ],
+   "why": "Tỉ lệ người dùng ngừng tăng rồi giảm nhẹ."
+  },
+  {
+   "q": "Who uses e-cigarettes most?",
+   "options": [
+    "Smokers and ex-smokers",
+    "People who have never smoked",
+    "Children",
+    "Doctors"
+   ],
+   "why": "Phần lớn người dùng là người đang hút hoặc mới bỏ thuốc."
+  },
+  {
+   "q": "What does Robert West think about e-cigarettes?",
+   "options": [
+    "They can help people stop smoking",
+    "They are worse than cigarettes",
+    "They should be banned everywhere",
+    "They should be free for children"
+   ],
+   "why": "Ông nói nên coi chúng như công cụ giúp bỏ thuốc."
+  }
+ ]
 }

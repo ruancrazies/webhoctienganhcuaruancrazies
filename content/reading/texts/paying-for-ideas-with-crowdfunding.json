@@ -185,5 +185,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How does Patrick Hunt’s light get its power?",
+   "options": [
+    "From a heavy bag that slowly falls",
+    "From the sun during the day",
+    "From kerosene",
+    "From the wind"
+   ],
+   "why": "Túi đá nặng rơi từ từ, trọng lực tạo ra điện."
+  },
+  {
+   "q": "Why did Hunt use crowdfunding?",
+   "options": [
+    "Banks and investors didn’t want to take a risk",
+    "He didn’t need much money for his invention",
+    "He wanted to be famous",
+    "Banks were closed"
+   ],
+   "why": "Xin vốn theo cách thường vừa chậm vừa khó, không ai muốn liều."
+  },
+  {
+   "q": "What does Danae Ringelmann think is most important?",
+   "options": [
+    "How you make your idea happen",
+    "Keeping your idea secret",
+    "Having a rich family",
+    "Studying business for years"
+   ],
+   "why": "Bà nói ý tưởng thì đầy, quan trọng là biến nó thành sự thật."
+  }
+ ]
 }

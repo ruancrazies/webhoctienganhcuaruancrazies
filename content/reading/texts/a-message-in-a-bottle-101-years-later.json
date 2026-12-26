@@ -119,5 +119,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Who wrote the message in the bottle?",
+   "options": [
+    "Angela Erdmann’s grandfather",
+    "A fisherman from Denmark",
+    "A museum worker",
+    "Angela’s father"
+   ],
+   "why": "Ông của bà, Richard Platz, thả chai xuống biển năm 1913."
+  },
+  {
+   "q": "Why did he put two stamps in the bottle?",
+   "options": [
+    "So the finder didn’t have to pay for postage",
+    "Because he collected stamps from many countries",
+    "To show where he lived",
+    "To make the bottle heavier"
+   ],
+   "why": "Tem để người nhặt được gửi bưu thiếp về mà không mất tiền."
+  },
+  {
+   "q": "What does Angela think about throwing bottles into the sea today?",
+   "options": [
+    "People shouldn’t do it",
+    "Everyone should try it once",
+    "Only children should do it",
+    "It is the best way to find family"
+   ],
+   "why": "Bà nói biển đã quá nhiều chai lọ và rác."
+  }
+ ]
 }

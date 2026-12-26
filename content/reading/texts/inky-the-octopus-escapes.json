@@ -133,5 +133,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How did Inky probably get to the sea?",
+   "options": [
+    "Through a drainpipe",
+    "In a fisherman’s boat",
+    "Through the front door",
+    "In a visitor’s bag"
+   ],
+   "why": "Inky bò qua sàn rồi chui vào ống thoát nước dài 50 mét."
+  },
+  {
+   "q": "Why can an octopus fit into small spaces?",
+   "options": [
+    "It has no bones",
+    "It is always very small",
+    "It can become water",
+    "It is very old"
+   ],
+   "why": "Bạch tuộc không có xương nên lách được qua khe rất nhỏ."
+  },
+  {
+   "q": "What does Rob Yarrell think about Inky?",
+   "options": [
+    "He was curious and intelligent",
+    "He was unhappy and lonely",
+    "He was lazy",
+    "He was dangerous"
+   ],
+   "why": "Ông nói Inky không buồn, chỉ tò mò muốn biết bên ngoài có gì."
+  }
+ ]
 }

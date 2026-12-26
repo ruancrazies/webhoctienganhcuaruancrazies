@@ -1,0 +1,459 @@
+@a-day-at-the-market
+? Who does Nam go to the market with?
+* His grandmother
+- His teacher
+- His father
+- His friends
+= Nam đi chợ với bà vào sáng Chủ nhật.
+? How much do they pay for the tomatoes?
+* One dollar and fifty cents
+- One dollar
+- Two dollars
+- Three dollars
+= Người bán đòi hai đô, bà trả một đô, cuối cùng là một đô rưỡi.
+? What does Nam carry?
+* The bags
+- The fish seller’s box
+- A chair
+- Nothing
+= Túi nặng nên Nam xách giúp bà.
+
+@a-game-of-chess
+? How many pieces does each player have?
+* 16
+- 8
+- 32
+- 64
+= Mỗi người có 16 quân, còn bàn cờ có 64 ô.
+? Which piece is the most important?
+* The king
+- The queen
+- The first piece
+- The smallest piece
+= Hậu mạnh nhất nhưng vua mới quan trọng nhất.
+? What does the text say about computers?
+* They play chess very well
+- They can’t play chess
+- They always lose
+- They don’t know the rules
+= Máy tính chơi cờ rất giỏi, cả hai bản bài đọc đều nhắc tới.
+
+@a-letter-to-my-future-self
+? How old is the writer when she writes the letter?
+* Twelve
+- Ten
+- Twenty-two
+- Thirty-two
+= Người viết 12 tuổi và gửi thư cho mình mười năm sau.
+? What does she ask about in the letter?
+* The guitar and the cat
+- The weather
+- A football team
+- A new phone
+= Cô hỏi còn chơi đàn không và con mèo thế nào.
+? Who is the letter for?
+* Herself in ten years
+- Her favourite teacher
+- Her mother
+- A singer
+= Đây là bức thư gửi cho chính mình trong tương lai.
+
+@a-message-from-the-sea
+? What does the dog find?
+* A bottle with a message
+- A ball from the school
+- A photo
+- A boat
+= Max tìm thấy cái chai có mảnh giấy bên trong.
+? What does Sara’s message say?
+* Please write to me
+- Please send me money
+- Please come to my school
+- Please find my cat
+= Sara nhờ người nhặt được chai viết thư cho mình.
+? What does Ben do after he reads the message?
+* He writes a letter
+- He throws the bottle away
+- He calls the police
+- He swims to the island
+= Ben viết thư cho Sara và vài tuần sau có thư trả lời.
+
+@a-small-kitchen
+? What does Hoa make?
+* Cakes
+- Clothes
+- Photos
+- Noodles
+= Hoa làm bánh trong căn bếp nhỏ.
+? How do people learn about her cakes at first?
+* She puts photos online
+- She calls everyone
+- She has a big shop
+- She is on TV
+= Hoa chụp ảnh bánh và đăng lên mạng.
+? How does Lan help Hoa?
+* She answers the customers
+- She eats the cakes
+- She buys an oven
+- She paints the kitchen
+= Lan lo trả lời khách, còn Hoa làm bánh.
+
+@a-song-in-english
+? What does Minh use to learn English?
+* A song
+- A film
+- A game
+- A newspaper
+= Minh học từ mới qua một bài hát tiếng Anh.
+? Where does Minh sing?
+* In the shower
+- In a park
+- On a stage
+- In a shop
+= Minh hát trong phòng tắm khiến em gái phải đóng cửa hoặc kêu lên.
+? What happens after about a week?
+* He knows all the words of the song
+- He forgets most of the words again
+- He buys a guitar
+- He stops learning English
+= Sau khoảng một tuần, Minh thuộc hết lời bài hát.
+
+@annas-new-school
+? Why is this day special for Anna?
+* It is her first day at a new school
+- It is her birthday and she has a party
+- It is the last day of school
+- She gets a new bag
+= Hôm nay là ngày đầu Anna học ở trường mới.
+? What do Anna and Mai both like?
+* Drawing
+- Singing
+- Swimming
+- Cooking
+= Cả hai đều thích vẽ nên nhanh chóng làm bạn.
+? What do the girls share at lunch?
+* An apple
+- Rice and fish
+- A cake
+- A book
+= Hai bạn chia nhau quả táo.
+
+@bees-are-small-but-important
+? Why do bees visit flowers?
+* To get food
+- To sleep
+- To hide from bears
+- To meet people
+= Ong tìm thức ăn ở hoa.
+? How do bees help plants?
+* They help them make fruit
+- They give them water
+- They clean the leaves
+- They keep them warm
+= Ong bay từ hoa này sang hoa khác giúp cây ra quả.
+? What should you do when a bee comes near you?
+* Don’t hit it
+- Run and shout
+- Hit it quickly
+- Give it honey
+= Ong thường không tấn công, đừng đập nó.
+
+@five-colours-on-your-plate
+? What does the text tell us to do?
+* Eat fruit and vegetables of different colours
+- Eat only green food and nothing else
+- Buy new plates
+- Stop eating lunch
+= Mỗi màu rau quả tốt cho cơ thể theo một cách.
+? What colour is spinach?
+* Green
+- Orange
+- Red
+- Yellow
+= Rau chân vịt màu xanh lá.
+? Which foods in the text are orange?
+* Carrots
+- Bananas
+- Peas
+- Chips
+= Cà rốt được nêu làm ví dụ cho màu cam.
+
+@how-elephants-say-hello
+? What is a trunk?
+* An elephant’s nose
+- An elephant’s ear
+- A big tree
+- A baby elephant
+= Vòi chính là mũi của voi.
+? Who is usually the leader of an elephant family?
+* An old female
+- A young male
+- The biggest male
+- A baby
+= Con đầu đàn thường là con cái lớn tuổi.
+? How do elephants say hello?
+* They touch each other’s faces
+- They run away from each other
+- They close their eyes
+- They jump
+= Voi dùng vòi chạm mặt nhau để chào.
+
+@learning-to-swim
+? Why doesn’t Mr Hai swim at first?
+* He is afraid of water
+- He has no time
+- The water is dirty
+- He doesn’t like his granddaughter’s teacher
+= Ông Hải sợ nước nên trước giờ chưa biết bơi.
+? Who asks Mr Hai to come into the water?
+* His granddaughter
+- His son
+- A doctor
+- His neighbour
+= Cháu gái Vy rủ ông xuống nước.
+? What can Mr Hai do after two months?
+* Swim ten metres
+- Swim across the river
+- Jump like a frog
+- Win a race
+= Sau hai tháng ông bơi được mười mét.
+
+@lost-in-the-city
+? What does Linh want to see?
+* Big Ben
+- A bank
+- A zoo
+- A football match
+= Linh muốn đi xem tháp đồng hồ Big Ben.
+? What is the problem with her phone?
+* The battery is dead
+- She lost it
+- It fell into the river
+- It is too old
+= Điện thoại hết pin nên không xem được bản đồ.
+? Who helps Linh?
+* An old man with a dog
+- A young police officer
+- A bus driver
+- Her teacher
+= Ông cụ dắt chó chỉ đường cho Linh.
+
+@my-grandfathers-bicycle
+? What colour is the old bicycle?
+* Green
+- Red
+- Black
+- Blue
+= Chiếc xe đạp cũ màu xanh lá.
+? Who wants to give the grandfather a new bicycle?
+* The writer’s father
+- The writer’s friend
+- The grandmother
+- A shop
+= Bố của người kể muốn mua xe mới cho ông.
+? Why does the grandfather keep the old bicycle?
+* It is special to him
+- It is very fast
+- He can’t buy another one
+- It is new
+= Chiếc xe gắn với nhiều kỷ niệm nên ông không muốn đổi.
+
+@my-robot-cleaner
+? What is Bobo?
+* A robot that cleans the floor
+- A small black cat that likes the floor
+- A little sister
+- A toy car
+= Bobo là tên em gái đặt cho robot hút bụi.
+? How does the cat feel about Bobo at first?
+* She doesn’t like it
+- She loves it
+- She doesn’t see it
+- She wants to eat it
+= Lúc đầu mèo nhảy lên ghế để tránh robot.
+? What surprising thing does the cat do?
+* She rides on the robot
+- She breaks the robot
+- She cleans the floor
+- She sleeps in a bag
+= Cuối cùng mèo ngồi lên lưng robot đi khắp nhà.
+
+@rain-or-sun
+? What is this text about?
+* The weather
+- Food
+- Animals in the zoo
+- Clothes
+= Cả bài nói về thời tiết.
+? What can fall from the clouds, according to the text?
+* Rain
+- Leaves
+- Stones
+- Salt
+= Bài nói về mưa; lá rụng là từ cây vào mùa thu.
+? What does the text tell us about tomorrow or this afternoon?
+* It may rain, but it is not certain
+- It will always be sunny
+- It will never rain
+- It is always the same as today
+= Thời tiết có thể thay đổi: "you may need it", "you could be lucky".
+
+@tea-around-the-world
+? What do most people in Britain put in their tea?
+* Milk
+- Mint
+- Salt
+- Fruit
+= Người Anh thường cho sữa vào trà.
+? What do people in Morocco put in their tea?
+* Mint and sugar
+- Milk and honey
+- Ice
+- Nothing
+= Trà Ma-rốc có bạc hà và rất nhiều đường.
+? What does the text say about iced tea in Vietnam?
+* It is cheap
+- It is very expensive
+- It is only for tourists
+- It takes hours to make
+= Trà đá ở Việt Nam rất rẻ.
+
+@the-first-phone-call
+? Who made the first phone call?
+* Alexander Graham Bell
+- Thomas Watson
+- Bell’s mother
+- A doctor in London
+= Bell nói vào máy, Watson ở phòng khác nghe thấy.
+? When was the first phone call?
+* In 1876
+- In 1776
+- In 1973
+- In 2006
+= Cuộc gọi diễn ra ngày 10/3/1876.
+? What did people do before there were phones?
+* They wrote letters
+- They sent emails
+- They used the radio
+- They never talked
+= Trước khi có điện thoại, người ta viết thư.
+
+@the-football-match
+? Where is Tom at the beginning of the match?
+* Next to the coach
+- In front of the goal
+- At home
+- In hospital
+= Tom số 12, ngồi dự bị cạnh huấn luyện viên.
+? Why can Tom play in the end?
+* Another player hurts his leg
+- He asks his mother for help
+- The match is over
+- He is the best player
+= Một bạn bị đau chân nên Tom vào thay.
+? What does Tom do in the last minutes?
+* He scores a goal
+- He falls asleep
+- He breaks the ball
+- He goes home
+= Tom sút mạnh và ghi bàn.
+
+@the-library-on-a-boat
+? How do the books come to Rosa’s village?
+* By boat
+- By car
+- By plane
+- By train
+= Làng không có đường bộ nên sách tới bằng thuyền.
+? How many books can each child take?
+* Three
+- One
+- Ten
+- Two hundred
+= Mỗi em được mượn ba cuốn.
+? What does Rosa like to read about?
+* Space
+- Cars
+- Food
+- Sport
+= Rosa thích sách về vũ trụ.
+
+@the-night-train
+? Where are Kim and Dan going?
+* To their aunt’s house
+- To school
+- To the airport
+- To a hotel in the mountains
+= Hai chị em đi thăm cô (dì) ở gần biển.
+? Which bed does Kim have?
+* The top bed
+- The bed under Dan
+- The bed near the door
+- She has no bed
+= Kim nằm giường trên cùng, Dan nằm dưới.
+? What do they see in the morning?
+* The sea
+- A big city
+- Snow
+- The moon
+= Sáng ra nhìn qua cửa sổ thấy biển.
+
+@the-sun-and-the-moon
+? Where does the light of the moon come from?
+* From the sun
+- From the Earth
+- From the stars
+- From inside the moon
+= Mặt trăng không tự phát sáng, nó phản chiếu ánh mặt trời.
+? What happened in 1969?
+* People walked on the moon
+- People walked on the sun
+- The moon became smaller
+- A new star was found
+= Năm 1969 con người lần đầu đi trên mặt trăng.
+? Why does the sun look small to us?
+* It is very far away
+- It is smaller than the moon
+- It is cold
+- It is behind the moon
+= Mặt trời lớn hơn mặt trăng rất nhiều nhưng ở rất xa.
+
+@water-is-everywhere
+? What covers most of the Earth?
+* Water
+- Sand
+- Trees
+- Cities
+= Phần lớn bề mặt Trái đất là nước.
+? What do clouds come from?
+* Water that goes up into the air
+- Smoke from cars and factories
+- Dust from the desert
+- Leaves from trees
+= Nước nóng lên, bay vào không khí rồi tạo thành mây.
+? Where does the water in the rivers go?
+* To the sea
+- To the moon
+- Into bottles
+- Nowhere
+= Mưa chảy vào sông, sông chảy ra biển.
+
+@why-do-we-sleep
+? What does our brain do when we sleep?
+* It helps us remember things
+- It stops working until the morning
+- It becomes smaller
+- It makes us hungry
+= Khi ngủ, não vẫn làm việc và giúp ta ghi nhớ.
+? Who sleeps the most?
+* Babies
+- Adults
+- Teachers
+- Drivers
+= Nhiều em bé ngủ từ 14 tiếng một ngày.
+? What helps you sleep well?
+* Going to bed at the same time every day
+- Drinking a cup of coffee late in the evening
+- Using your phone in bed
+- Watching TV all night
+= Bài khuyên ngủ đúng giờ, tránh cà phê tối và điện thoại.

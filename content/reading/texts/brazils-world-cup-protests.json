@@ -198,5 +198,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What were many people angry about?",
+   "options": [
+    "Money was spent on sport while public services were poor",
+    "Brazil lost an important football match against another country",
+    "The World Cup moved to another country",
+    "Tickets were only for tourists"
+   ],
+   "why": "Người dân giận vì chi nhiều cho World Cup trong khi dịch vụ công kém."
+  },
+  {
+   "q": "What were most of the demonstrations like?",
+   "options": [
+    "Peaceful",
+    "Very violent",
+    "Small and secret",
+    "Only for students"
+   ],
+   "why": "Phần lớn cuộc biểu tình diễn ra ôn hòa."
+  },
+  {
+   "q": "Why was it called the “20-cent revolution”?",
+   "options": [
+    "Because bus prices had gone up",
+    "Because football tickets cost 20 cents",
+    "Because each person paid 20 cents",
+    "Because it lasted 20 days"
+   ],
+   "why": "Tên này xuất phát từ việc tăng giá vé xe buýt."
+  }
+ ]
 }

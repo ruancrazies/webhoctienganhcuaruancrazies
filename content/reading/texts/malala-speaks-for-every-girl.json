@@ -170,5 +170,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did the Taliban attack Malala?",
+   "options": [
+    "She spoke up for girls’ education",
+    "She was a politician’s daughter",
+    "She worked in a hospital",
+    "She refused to go to school"
+   ],
+   "why": "Họ muốn bịt miệng cô vì cô đòi quyền đi học cho con gái."
+  },
+  {
+   "q": "Where was she on her 16th birthday?",
+   "options": [
+    "At the United Nations",
+    "In hospital",
+    "On a school bus",
+    "At home in Pakistan"
+   ],
+   "why": "Cô phát biểu tại Liên Hợp Quốc đúng ngày sinh nhật."
+  },
+  {
+   "q": "What does she say about the man who shot her?",
+   "options": [
+    "She does not hate him",
+    "She wants to shoot him",
+    "She has forgotten him",
+    "She wants to meet his family"
+   ],
+   "why": "Cô nói dù có súng trong tay cũng không bắn anh ta."
+  }
+ ]
 }

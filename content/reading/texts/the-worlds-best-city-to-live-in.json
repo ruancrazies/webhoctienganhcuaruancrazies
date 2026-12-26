@@ -153,5 +153,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Which city is the best to live in, according to the study?",
+   "options": [
+    "Vienna",
+    "Paris",
+    "New York",
+    "London"
+   ],
+   "why": "Vienna đứng đầu nghiên cứu chất lượng sống của Mercer."
+  },
+  {
+   "q": "Why did Paris fall in the list?",
+   "options": [
+    "Because of terrorist attacks",
+    "Because of its bad weather",
+    "Because of high rents",
+    "Because of its food"
+   ],
+   "why": "Paris tụt mười bậc chủ yếu vì các vụ khủng bố."
+  },
+  {
+   "q": "What does Helena Hartlauer like about her city?",
+   "options": [
+    "It is safe and not very expensive",
+    "It has many beaches",
+    "It is very quiet and has no students",
+    "It has no public transport"
+   ],
+   "why": "Cô nói thuê nhà rẻ, an toàn, giao thông công cộng tốt."
+  }
+ ]
 }

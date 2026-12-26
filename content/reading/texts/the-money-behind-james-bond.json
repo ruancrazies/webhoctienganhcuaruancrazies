@@ -178,5 +178,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What was special about Skyfall?",
+   "options": [
+    "It earned more money than the other Bond films",
+    "It was the first Bond film with colour pictures",
+    "It had no famous actors",
+    "It was made in one week"
+   ],
+   "why": "Skyfall thu 1,1 tỉ đô, phá mọi kỷ lục ở rạp Anh."
+  },
+  {
+   "q": "Why does Charles Gant think Spectre will be successful?",
+   "options": [
+    "The same people who made Skyfall are making it",
+    "It is very short and the tickets are cheap",
+    "It will be free",
+    "It has a new Bond"
+   ],
+   "why": "Đạo diễn Sam Mendes, Daniel Craig và nhóm biên kịch đều trở lại."
+  },
+  {
+   "q": "How did the Goldeneye video game help Bond?",
+   "options": [
+    "It made younger people interested",
+    "It paid for the next three films",
+    "It taught actors to fight",
+    "It replaced the films"
+   ],
+   "why": "Trò chơi tạo ra lớp người hâm mộ mới, trẻ hơn."
+  }
+ ]
 }

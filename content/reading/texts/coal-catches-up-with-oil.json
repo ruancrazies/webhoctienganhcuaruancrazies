@@ -176,5 +176,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is the US using less coal?",
+   "options": [
+    "It uses more shale gas",
+    "It has no coal left",
+    "It uses less energy",
+    "Coal is illegal there"
+   ],
+   "why": "Ở Mỹ khí đá phiến đã phổ biến hơn than."
+  },
+  {
+   "q": "Why has coal become more attractive in Europe?",
+   "options": [
+    "It has become cheaper",
+    "It has become cleaner",
+    "It is easier to store",
+    "It smells better"
+   ],
+   "why": "Mỹ dùng ít than nên giá than thế giới giảm."
+  },
+  {
+   "q": "Why is more coal bad news?",
+   "options": [
+    "It has the highest carbon emissions",
+    "It is very difficult to find now",
+    "It makes oil cheaper",
+    "It takes jobs from miners"
+   ],
+   "why": "Than thải nhiều carbon nhất nên làm biến đổi khí hậu nặng hơn."
+  }
+ ]
 }

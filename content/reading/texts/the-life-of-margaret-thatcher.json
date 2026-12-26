@@ -187,5 +187,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What was special about Margaret Thatcher?",
+   "options": [
+    "She was Britain’s first woman prime minister",
+    "She was the youngest British queen",
+    "She was the leader of the Labour Party",
+    "She was a famous actor"
+   ],
+   "why": "Bà làm thủ tướng 11 năm, là phụ nữ đầu tiên giữ chức này."
+  },
+  {
+   "q": "What did people think about her?",
+   "options": [
+    "Some admired her and some hated her",
+    "Everybody loved her",
+    "Nobody knew her outside Britain",
+    "People thought she was weak"
+   ],
+   "why": "Cải cách của bà gây tranh cãi mạnh, người mến kẻ ghét."
+  },
+  {
+   "q": "Why did she stop being prime minister?",
+   "options": [
+    "Members of her own party no longer supported her",
+    "She lost an election against the Labour Party",
+    "She wanted to write a book",
+    "She moved to the US"
+   ],
+   "why": "Năm 1990 chính đảng của bà quay lưng."
+  }
+ ]
 }

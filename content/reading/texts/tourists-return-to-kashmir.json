@@ -166,5 +166,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What has changed in Srinagar?",
+   "options": [
+    "Many tourists now visit the city",
+    "It has become part of Russia",
+    "The gardens have closed",
+    "All the mosques have moved"
+   ],
+   "why": "Năm 2010 còn bạo lực, nay phố đầy khách du lịch."
+  },
+  {
+   "q": "Why did few British people visit?",
+   "options": [
+    "Their government said that it was too dangerous",
+    "The flights and hotels there were too expensive",
+    "They don’t like mountains",
+    "The hotels were full"
+   ],
+   "why": "Khuyến cáo của chính phủ Anh còn khiến bảo hiểm mất hiệu lực."
+  },
+  {
+   "q": "Why does Omar Abdullah want more tourists?",
+   "options": [
+    "To help the economy",
+    "To build an army",
+    "To change the religion of the area",
+    "To open schools for tourists"
+   ],
+   "why": "Kinh tế Kashmir yếu sau hơn hai mươi năm xung đột."
+  }
+ ]
 }

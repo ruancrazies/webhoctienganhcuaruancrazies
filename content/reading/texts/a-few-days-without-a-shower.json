@@ -165,5 +165,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What can happen when we shower too often?",
+   "options": [
+    "We lose good bacteria from our skin",
+    "We become more tired during the day",
+    "Our hair grows faster",
+    "We drink more water"
+   ],
+   "why": "Tắm quá nhiều làm mất vi khuẩn có lợi trên da."
+  },
+  {
+   "q": "Why is showering less good for the environment?",
+   "options": [
+    "It saves clean water",
+    "It makes the air warmer",
+    "It helps farmers grow soap plants",
+    "It uses more oil"
+   ],
+   "why": "Mỗi lần tắm trung bình tốn 65 lít nước sạch."
+  },
+  {
+   "q": "What does the writer still think is very important?",
+   "options": [
+    "Washing your hands with soap",
+    "Using a good shampoo every day",
+    "Having hot showers",
+    "Never using deodorant"
+   ],
+   "why": "Rửa tay bằng xà phòng vẫn rất cần để ngăn bệnh lây lan."
+  }
+ ]
 }

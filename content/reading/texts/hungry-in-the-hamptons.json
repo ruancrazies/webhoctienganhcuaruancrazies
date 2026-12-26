@@ -193,5 +193,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do many people need the food pantry in winter?",
+   "options": [
+    "They have no work after the summer",
+    "The shops are closed until the spring",
+    "The roads are full of snow",
+    "They don’t like cooking"
+   ],
+   "why": "Việc làm chỉ có vào mùa hè, mùa đông thì không."
+  },
+  {
+   "q": "Who owns most of the expensive houses?",
+   "options": [
+    "Rich people who only come in summer",
+    "Farmers and fishermen",
+    "The workers from Latin America",
+    "The food pantry"
+   ],
+   "why": "Hơn nửa số nhà là nhà nghỉ, để trống gần cả năm."
+  },
+  {
+   "q": "How do summer visitors feel when they hear about the food pantries?",
+   "options": [
+    "Shocked",
+    "Bored",
+    "Proud",
+    "Hungry"
+   ],
+   "why": "Họ chỉ biết mặt hào nhoáng của Hamptons nên rất sốc."
+  }
+ ]
 }

@@ -183,5 +183,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is teff?",
+   "options": [
+    "A very healthy grain without gluten",
+    "A kind of coffee that grows in Ethiopia",
+    "A meat dish",
+    "A sweet fruit"
+   ],
+   "why": "Teff là loại hạt giàu canxi, sắt, đạm và không có gluten."
+  },
+  {
+   "q": "What do Ethiopians make with teff?",
+   "options": [
+    "A flatbread called injera",
+    "A strong drink with honey",
+    "Fishing nets",
+    "Clothes"
+   ],
+   "why": "Bột teff dùng làm bánh injera, món cơ bản của Ethiopia."
+  },
+  {
+   "q": "What problem has the popularity of teff caused?",
+   "options": [
+    "Poor people can’t afford it any more",
+    "Farmers have stopped growing it",
+    "Rich people don’t like it",
+    "It makes children ill"
+   ],
+   "why": "Nhu cầu tăng đẩy giá lên quá tầm người nghèo nhất."
+  }
+ ]
 }

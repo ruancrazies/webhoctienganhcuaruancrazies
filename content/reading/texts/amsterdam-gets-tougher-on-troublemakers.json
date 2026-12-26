@@ -161,5 +161,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Who will be moved to the containers?",
+   "options": [
+    "People who harass others again and again",
+    "Tourists who buy drugs",
+    "Students who can’t pay rent",
+    "Neighbours who play loud music once"
+   ],
+   "why": "Đối tượng là người bạo lực, quấy rối người khác nhiều lần."
+  },
+  {
+   "q": "Why does the city want to use containers?",
+   "options": [
+    "To show that bad behaviour doesn’t bring a better home",
+    "Because containers are more beautiful than normal houses",
+    "Because there are no houses left",
+    "To keep all the families together"
+   ],
+   "why": "Thành phố muốn cho thấy sống phá phách thì không được nhà tốt hơn."
+  },
+  {
+   "q": "What mistake from the past does the city want to avoid?",
+   "options": [
+    "Putting many antisocial families in one place",
+    "Building too few schools for young families",
+    "Closing the coffee shops",
+    "Asking doctors to help"
+   ],
+   "why": "Thế kỷ 19 các \"làng\" như vậy đã thành khu ổ chuột, nên nay họ ở tách nhau."
+  }
+ ]
 }

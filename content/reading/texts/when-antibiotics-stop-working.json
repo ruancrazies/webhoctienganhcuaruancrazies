@@ -172,5 +172,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is the main problem in the text?",
+   "options": [
+    "Some bacteria can survive antibiotics",
+    "Antibiotics are too cheap",
+    "People don’t want to go to hospital",
+    "There are no bacteria left"
+   ],
+   "why": "Vi khuẩn kháng thuốc ngày càng nhiều."
+  },
+  {
+   "q": "What is one reason for the problem?",
+   "options": [
+    "We use antibiotics too often",
+    "We wash our hands too much",
+    "Doctors don’t use computers",
+    "People live in cold countries"
+   ],
+   "why": "Bệnh viện, phòng khám và cả trang trại đều lạm dụng kháng sinh."
+  },
+  {
+   "q": "Why do companies make few new antibiotics?",
+   "options": [
+    "They don’t make much money with them",
+    "They are very easy and cheap to make",
+    "The law doesn’t allow it",
+    "Nobody needs them"
+   ],
+   "why": "Phát triển thì đắt, dùng ngắn ngày và nhanh mất tác dụng."
+  }
+ ]
 }

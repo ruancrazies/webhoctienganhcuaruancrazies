@@ -167,5 +167,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why were Cathal Redmond’s first underwater photos bad?",
+   "options": [
+    "He didn’t have enough time underwater",
+    "There were no fish in that part of the sea",
+    "His camera was broken",
+    "The water was too cold"
+   ],
+   "why": "Anh phải nín thở nên không đủ thời gian chụp."
+  },
+  {
+   "q": "How long can you breathe with the Express Dive?",
+   "options": [
+    "About two minutes",
+    "About ten seconds",
+    "About half an hour",
+    "About two hours"
+   ],
+   "why": "Thiết bị chứa đủ khí cho khoảng hai phút lặn."
+  },
+  {
+   "q": "What does Redmond dislike about scuba diving?",
+   "options": [
+    "You need heavy equipment and a lot of planning",
+    "You can’t see any fish because the water is dark",
+    "It is only allowed in Greece",
+    "It hurts your ears"
+   ],
+   "why": "Lặn bình khí cần 20–50kg đồ và phải lên kế hoạch kỹ."
+  }
+ ]
 }

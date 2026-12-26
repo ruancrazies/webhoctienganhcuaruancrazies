@@ -165,5 +165,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is Sudan so special?",
+   "options": [
+    "He is the last male of his kind",
+    "He is the biggest animal in Kenya",
+    "He is the youngest rhino in the world",
+    "He can draw pictures"
+   ],
+   "why": "Sudan là con đực cuối cùng của loài tê giác trắng phương Bắc."
+  },
+  {
+   "q": "Why do armed men stay with him?",
+   "options": [
+    "To protect him from hunters",
+    "To stop him attacking visitors",
+    "To teach him to walk",
+    "To take him to a zoo"
+   ],
+   "why": "Kẻ săn trộm giết tê giác để lấy sừng."
+  },
+  {
+   "q": "Why do people want rhino horn?",
+   "options": [
+    "For traditional medicine",
+    "To make knives and weapons",
+    "To build houses",
+    "To feed animals"
+   ],
+   "why": "Ở một số nước sừng tê giác được dùng làm thuốc cổ truyền."
+  }
+ ]
 }

@@ -18,7 +18,7 @@ export default async function ReadPage({ searchParams }: { searchParams: Promise
       <Library rows={rows} initialLevel={level} today={today} leads={leads} />
       <p className="muted small">
         Nguồn: <a href="https://github.com/nishkalavallabhi/OneStopEnglishCorpus" target="_blank" rel="noreferrer">OneStopEnglish corpus</a> (Vajjala &amp; Lucic, 2018),
-        giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. Tiêu đề do web đặt, đã sửa lỗi ký tự.
+        giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. Tiêu đề và câu hỏi do web soạn, đã sửa lỗi ký tự. Các bài mức Vỡ lòng và Cơ bản do web tự viết.
       </p>
     </main>
   );

@@ -174,5 +174,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does Amazon want to do?",
+   "options": [
+    "Deliver packages with drones",
+    "Sell small drones to children",
+    "Build passenger planes",
+    "Close its shops"
+   ],
+   "why": "Amazon nói sẽ sẵn sàng khi có luật cho phép."
+  },
+  {
+   "q": "What can happen if a drone loses radio contact?",
+   "options": [
+    "It can crash",
+    "It becomes faster",
+    "It goes back to the shop",
+    "It turns into a camera"
+   ],
+   "why": "Drone cứ bay tiếp rồi rơi xuống đất."
+  },
+  {
+   "q": "Why is it harder to deliver in a city?",
+   "options": [
+    "There are many things that the drone can hit",
+    "People in cities don’t buy things on the internet",
+    "There are no houses",
+    "The packages are heavier"
+   ],
+   "why": "Thành phố nhiều vật cản, tín hiệu GPS cũng có thể bị chặn."
+  }
+ ]
 }

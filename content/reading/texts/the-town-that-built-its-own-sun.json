@@ -185,5 +185,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What was the problem in Rjukan?",
+   "options": [
+    "The town had no direct sun for half the year",
+    "It rained almost every day in the summer",
+    "There was too much sun",
+    "It had no electricity"
+   ],
+   "why": "Núi cao che nắng từ cuối tháng Chín tới giữa tháng Ba."
+  },
+  {
+   "q": "How did the town solve it?",
+   "options": [
+    "With big mirrors on the mountain",
+    "With more street lights",
+    "By moving the town",
+    "By cutting the top off the mountain"
+   ],
+   "why": "Ba tấm gương xoay theo mặt trời và hắt nắng xuống quảng trường."
+  },
+  {
+   "q": "Why were some people against the idea at first?",
+   "options": [
+    "They wanted the money for other things",
+    "They liked the dark and the cold winters",
+    "They were afraid of the light",
+    "They didn’t like artists"
+   ],
+   "why": "Họ muốn tiền dùng cho chăm sóc người già, trường học, đường sá."
+  }
+ ]
 }

@@ -145,5 +145,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does Dr Paul Kelley want schools to do?",
+   "options": [
+    "Start later for older students",
+    "Start at 7am for everyone",
+    "Close in winter",
+    "Give more homework"
+   ],
+   "why": "Đồng hồ sinh học của tuổi 16–18 muộn hơn nhiều."
+  },
+  {
+   "q": "Why doesn’t it help to tell teenagers to go to bed earlier?",
+   "options": [
+    "Their body’s rhythm is controlled by light",
+    "They never listen to what adults tell them",
+    "They have too much homework",
+    "Their beds are uncomfortable"
+   ],
+   "why": "Mắt nhận ánh sáng và báo cho vùng não điều khiển giấc ngủ."
+  },
+  {
+   "q": "What could happen if people started work at different times?",
+   "options": [
+    "There would be fewer accidents and less traffic",
+    "People would be ill more often and work less",
+    "Shops would have no customers",
+    "Children would sleep less"
+   ],
+   "why": "Tài xế tỉnh táo hơn và có thể không còn giờ cao điểm."
+  }
+ ]
 }

@@ -157,5 +157,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why couldn’t Harriet get a new passport?",
+   "options": [
+    "Her name is not approved in Iceland",
+    "She is too young to have a passport",
+    "She was born in France",
+    "Her father lost her papers"
+   ],
+   "why": "Cơ quan đăng ký không công nhận tên Harriet."
+  },
+  {
+   "q": "Why does the committee reject some names?",
+   "options": [
+    "To protect the Icelandic language",
+    "Because they are too short",
+    "Because too many people use them",
+    "To make money"
+   ],
+   "why": "Tên phải hợp chữ cái và ngữ pháp tiếng Iceland."
+  },
+  {
+   "q": "What do Harriet’s parents think about an Icelandic middle name?",
+   "options": [
+    "It is a silly idea now",
+    "It is a beautiful idea",
+    "It is too expensive",
+    "It is illegal"
+   ],
+   "why": "Ông bố nói giờ đã muộn và chuyện này quá ngớ ngẩn."
+  }
+ ]
 }

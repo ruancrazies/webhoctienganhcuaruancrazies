@@ -184,5 +184,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why does Kiruna have to move?",
+   "options": [
+    "The mine under it makes the ground dangerous",
+    "The sea is rising and the town is flooded",
+    "The winters are too cold",
+    "There is no work there"
+   ],
+   "why": "Mỏ quặng sắt khiến đất nứt và sụp dần."
+  },
+  {
+   "q": "What will happen to the red wooden church?",
+   "options": [
+    "It will be moved to the new town",
+    "It will be destroyed with the mine",
+    "It will become a hotel",
+    "It will stay where it is"
+   ],
+   "why": "Nhà thờ được tháo ra rồi dựng lại ở khu mới."
+  },
+  {
+   "q": "What are many people in Kiruna worried about?",
+   "options": [
+    "How they will pay for a new home",
+    "How they will learn Swedish",
+    "Where they will ski",
+    "What the new name will be"
+   ],
+   "why": "Tiền đền bù có thể không đủ mua nhà mới."
+  }
+ ]
 }

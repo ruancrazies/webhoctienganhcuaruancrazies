@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { memo, useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent, type MouseEvent } from "react";
 import { Icon } from "@/components/Icon";
-import { isHeading, normalizeForm, paraText, tokenize, type ReadCloze, type ReadLevel, type ReadTopic } from "@/core/reading";
+import { isHeading, normalizeForm, paraText, tokenize, type ReadCheck, type ReadCloze, type ReadLevel, type ReadTopic } from "@/core/reading";
 import { apiGet, apiPost, errorMessage } from "@/lib/api";
 import { STATE_LABEL, posLabel } from "@/lib/format";
 import { sfx, speak } from "@/lib/sound";
@@ -16,6 +16,7 @@ type Props = {
   level: ReadLevel;
   paras: string[];
   vocab: (ReadWord & { form: string })[];
+  checks: ReadCheck[];
   cloze: ReadCloze[];
   alreadyDone: boolean;
   next: { title: string; topic: ReadTopic; minutes: number; href: string } | null;
@@ -107,6 +108,13 @@ function Sense({ word, onLearned }: { word: ReadWord; onLearned: (id: number) =>
         <p><b lang="en">{word.en}</b> <span className="muted small">{posLabel(word.pos)}, {word.cefr}</span></p>
         <p className="rd-vi">{word.vi}</p>
         {word.viAlt.length > 0 ? <p className="muted small">Nghĩa khác: {word.viAlt.join("; ")}</p> : null}
+        {word.example ? (
+          <p className="ex rd-ex">
+            <em lang="en">{word.example.en}</em>
+            {word.example.vi ? <span>{word.example.vi}</span> : null}
+            {word.example.article ? <span>Trong bài <Link href={`/read/${word.example.article.slug}`} lang="en">{word.example.article.title}</Link></span> : null}
+          </p>
+        ) : null}
         {err ? <p className="error" role="alert">{err}</p> : null}
       </div>
       {word.state === "learned" || word.state === "mastered" ? (
@@ -122,12 +130,13 @@ function Sense({ word, onLearned }: { word: ReadWord; onLearned: (id: number) =>
 
 type Lookup = { form: string; words: ReadWord[] | null; error?: string };
 
-export function Reader({ slug, level, paras, vocab, cloze: initialCloze, alreadyDone, next }: Props) {
+export function Reader({ slug, level, paras, vocab, checks: initialChecks, cloze: initialCloze, alreadyDone, next }: Props) {
   const texts = useMemo(() => paras.map(paraText), [paras]);
   const speech = useSpeech(texts);
   const size = useSyncExternalStore(onSize, readSize, () => DEFAULT_SIZE);
   const { article, bar } = useProgress();
-  const [cloze] = useState(initialCloze); // đề được bốc ở server mỗi lần tải: giữ nguyên bộ đầu tiên
+  const [checks] = useState(initialChecks); // đề được trộn ở server mỗi lần tải: giữ nguyên bộ đầu tiên
+  const [cloze] = useState(initialCloze);
   const [learned, setLearned] = useState<ReadonlySet<number>>(() => new Set());
   const [marked, setMarked] = useState<ReadonlySet<string>>(() => new Set());
   const [look, setLook] = useState<Lookup | null>(null);
@@ -147,7 +156,7 @@ export function Reader({ slug, level, paras, vocab, cloze: initialCloze, already
     setLook({ form, words: hit ?? null });
     if (hit) return;
     try {
-      const r = await apiGet<ReadLookupResponse>(`/api/read/word?w=${encodeURIComponent(form)}`);
+      const r = await apiGet<ReadLookupResponse>(`/api/read/word?w=${encodeURIComponent(form)}&in=${slug}`);
       cache.current.set(form, r.words);
       if (id === reqId.current) setLook({ form, words: r.words });
     } catch (e) {
@@ -246,7 +255,7 @@ export function Reader({ slug, level, paras, vocab, cloze: initialCloze, already
         )}
       </article>
 
-      <Finish slug={slug} level={level} cloze={cloze} alreadyDone={alreadyDone} next={next} />
+      <Finish slug={slug} level={level} checks={checks} cloze={cloze} alreadyDone={alreadyDone} next={next} />
 
       <div role="status" className={look ? "rd-dock" : "sr-only"}>
         {look ? (
@@ -273,17 +282,32 @@ export function Reader({ slug, level, paras, vocab, cloze: initialCloze, already
   );
 }
 
-/** Cuối bài: vài câu điền từ lấy từ chính bài, rồi đánh dấu đã đọc và sang bài kế tiếp. Không tính XP. */
-function Finish({ slug, level, cloze, alreadyDone, next }: Pick<Props, "slug" | "level" | "cloze" | "alreadyDone" | "next">) {
-  const [picked, setPicked] = useState<Record<number, string>>({});
+/** Các nút chọn đáp án của một câu; chấm xong thì thay bằng kết quả. */
+function Choices({ n, options, picked, onPick }: { n: number; options: string[]; picked?: string; onPick: (o: string) => void }) {
+  return (
+    <div className="scope" role="group" aria-label={`Lựa chọn cho câu ${n}`} lang="en">
+      {options.map((o) => (
+        <button key={o} type="button" className="pill" aria-pressed={picked === o} onClick={() => onPick(o)}>{o}</button>
+      ))}
+    </div>
+  );
+}
+
+/** Cuối bài: câu hỏi đọc hiểu, vài câu điền từ lấy từ chính bài, rồi đánh dấu đã đọc và sang bài kế tiếp. Không tính XP. */
+function Finish({ slug, level, checks, cloze: allCloze, alreadyDone, next }: Pick<Props, "slug" | "level" | "checks" | "cloze" | "alreadyDone" | "next">) {
+  const [picked, setPicked] = useState<Record<string, string>>({});
   const [graded, setGraded] = useState(false);
   const [saved, setSaved] = useState(alreadyDone);
   const [saving, setSaving] = useState(false);
   const [err, setErr] = useState<string | null>(null);
 
-  const hasQuiz = cloze.length >= 3;
-  const right = cloze.filter((c, i) => picked[i] === c.answer).length;
-  const left = cloze.length - Object.keys(picked).length;
+  const cloze = allCloze.length >= 3 ? allCloze : [];
+  const answers: Record<string, string> = Object.fromEntries([...checks.map((c, i) => [`q${i}`, c.answer]), ...cloze.map((c, i) => [`c${i}`, c.answer])]);
+  const total = Object.keys(answers).length;
+  const hasQuiz = total > 0;
+  const right = Object.keys(answers).filter((k) => picked[k] === answers[k]).length;
+  const left = total - Object.keys(picked).length;
+  const pick = (k: string) => (o: string) => setPicked((p) => ({ ...p, [k]: o }));
 
   const save = async () => {
     setSaving(true);
@@ -299,31 +323,51 @@ function Finish({ slug, level, cloze, alreadyDone, next }: Pick<Props, "slug" | 
   };
   const grade = () => {
     setGraded(true);
-    sfx(right === cloze.length ? "done" : "tap");
+    sfx(right === total ? "done" : "tap");
     if (!saved) void save();
   };
 
+  const rowClass = (k: string) => (graded ? `rv${picked[k] === answers[k] ? " right" : ""}` : "rv rd-open");
+  const verdict = (k: string) =>
+    picked[k] === answers[k] ? <span className="ok">Đúng</span> : <>Bạn chọn <span className="no" lang="en">{picked[k]}</span></>;
+
   return (
-    <section className="stack rd-finish" aria-labelledby="rd-fin-h">
-      <h2 id="rd-fin-h">{hasQuiz ? "Điền từ còn thiếu" : "Đọc xong rồi?"}</h2>
-      {hasQuiz ? (
+    <section className="stack rd-finish" aria-label="Bài tập cuối bài">
+      {checks.length > 0 ? (
         <>
+          <h2>Bạn hiểu bài tới đâu?</h2>
+          <ol className="rd-quiz">
+            {checks.map((c, i) => {
+              const k = `q${i}`;
+              return (
+                <li key={k} className={rowClass(k)}>
+                  <p lang="en" className="rd-en rd-q">{c.q}</p>
+                  {graded ? (
+                    <>
+                      <p lang="en"><b className="ok">{c.answer}</b></p>
+                      <p className="small">{verdict(k)}</p>
+                      <p>{c.why}</p>
+                    </>
+                  ) : (
+                    <Choices n={i + 1} options={c.options} picked={picked[k]} onPick={pick(k)} />
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+        </>
+      ) : null}
+      {cloze.length > 0 ? (
+        <>
+          <h2>Điền từ còn thiếu</h2>
           <p className="muted">{cloze.length} câu lấy từ bài vừa đọc.</p>
           <ol className="rd-quiz">
             {cloze.map((c, i) => {
-              const ok = picked[i] === c.answer;
+              const k = `c${i}`;
               return (
-                <li key={i} className={graded ? `rv${ok ? " right" : ""}` : "rv rd-open"}>
-                  <p lang="en" className="rd-en">{c.before}<span className="blank">{graded ? <b className="ok">{c.answer}</b> : picked[i] ?? <span className="sr-only">chỗ trống</span>}</span>{c.after}</p>
-                  {graded ? (
-                    <p className="small">{ok ? <span className="ok">Đúng</span> : picked[i] ? <>Bạn chọn <span className="no" lang="en">{picked[i]}</span></> : "Bạn chưa chọn"}</p>
-                  ) : (
-                    <div className="scope" role="group" aria-label={`Lựa chọn cho câu ${i + 1}`} lang="en">
-                      {c.options.map((o) => (
-                        <button key={o} type="button" className="pill" aria-pressed={picked[i] === o} onClick={() => setPicked((p) => ({ ...p, [i]: o }))}>{o}</button>
-                      ))}
-                    </div>
-                  )}
+                <li key={k} className={rowClass(k)}>
+                  <p lang="en" className="rd-en">{c.before}<span className="blank">{graded ? <b className="ok">{c.answer}</b> : picked[k] ?? <span className="sr-only">chỗ trống</span>}</span>{c.after}</p>
+                  {graded ? <p className="small">{verdict(k)}</p> : <Choices n={checks.length + i + 1} options={c.options} picked={picked[k]} onPick={pick(k)} />}
                 </li>
               );
             })}
@@ -332,8 +376,8 @@ function Finish({ slug, level, cloze, alreadyDone, next }: Pick<Props, "slug" | 
       ) : null}
 
       <div role="status" className="stack">
-        {graded ? <p className="rd-score">Đúng {right}/{cloze.length} câu</p> : null}
-        {saved && (graded || !hasQuiz || alreadyDone) ? <p className="gate gate-ok">Bài này đã được đánh dấu đã đọc.</p> : null}
+        {graded ? <p className="rd-score">Đúng {right}/{total} câu</p> : null}
+        {saved ? <p className="gate gate-ok">Bài này đã được đánh dấu đã đọc.</p> : null}
       </div>
       {err ? <p className="err" role="alert">Chưa lưu được bài đã đọc: {err}</p> : null}
       <div className="row">

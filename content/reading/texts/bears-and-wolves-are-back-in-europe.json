@@ -175,5 +175,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the study say about large predators in Europe?",
+   "options": [
+    "Their numbers are stable or rising",
+    "They will disappear soon",
+    "They only live in zoos",
+    "They live only in nature reserves"
+   ],
+   "why": "Số gấu, sói, linh miêu ở châu Âu ổn định hoặc tăng."
+  },
+  {
+   "q": "What is “land-sharing”?",
+   "options": [
+    "People and wild animals live in the same areas",
+    "Farmers share their land and machines with each other",
+    "Animals are kept behind long fences",
+    "Countries sell land to each other"
+   ],
+   "why": "Con người và thú dữ cùng sống trên một vùng, không rào tách riêng."
+  },
+  {
+   "q": "What helped the animals most, according to Chapron?",
+   "options": [
+    "A strong European law",
+    "Warmer winters",
+    "Money from tourists",
+    "Fewer people in the cities"
+   ],
+   "why": "Ông cho rằng quan trọng nhất là Chỉ thị Môi trường sống của EU."
+  }
+ ]
 }

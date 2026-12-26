@@ -168,5 +168,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What do the numbers show?",
+   "options": [
+    "Male managers get much bigger bonuses than women",
+    "Women now get much bigger bonuses than men",
+    "Nobody gets bonuses now",
+    "Bonuses are the same for everyone"
+   ],
+   "why": "Tiền thưởng của nam gấp đôi nữ trong cùng công việc."
+  },
+  {
+   "q": "What does Ann Francke think should be more important?",
+   "options": [
+    "The good work that people do",
+    "The hours people spend in the office",
+    "The age of the workers",
+    "The size of the company"
+   ],
+   "why": "Bà nói kết quả công việc quan trọng hơn thời gian ngồi văn phòng."
+  },
+  {
+   "q": "What does “Think, Act, Report” ask companies to do?",
+   "options": [
+    "Improve the way they pay and promote women",
+    "Stop paying bonuses to all their managers",
+    "Employ only women",
+    "Close the office earlier"
+   ],
+   "why": "Chương trình khuyến khích tuyển, thăng chức và trả lương phụ nữ công bằng hơn."
+  }
+ ]
 }

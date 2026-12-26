@@ -179,5 +179,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Kenton Cool do?",
+   "options": [
+    "He climbed three mountains in one trip",
+    "He climbed Everest three times in a week",
+    "He flew over Everest",
+    "He built a road to Everest"
+   ],
+   "why": "Ông lên đỉnh Nuptse, Everest và Lhotse chỉ trong vài ngày."
+  },
+  {
+   "q": "What made the climbs a little easier for him?",
+   "options": [
+    "There were ropes on all three mountains",
+    "There was no snow on the mountains that year",
+    "He used a helicopter",
+    "He climbed only by day"
+   ],
+   "why": "Lần đầu từ cuối những năm 1990 cả ba núi đều có dây cố định."
+  },
+  {
+   "q": "What problem does Alton Byers talk about?",
+   "options": [
+    "Rubbish and dirty water in the area",
+    "Too few tourists come to the mountains",
+    "Too much rain in the cities",
+    "Climbers who don’t pay"
+   ],
+   "why": "Du lịch để lại rác, chất thải và gây thiếu nước sạch."
+  }
+ ]
 }

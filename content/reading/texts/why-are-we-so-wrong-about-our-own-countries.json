@@ -155,5 +155,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the survey show?",
+   "options": [
+    "People are often wrong about facts in their own country",
+    "People know everything about their country",
+    "People only make mistakes about other countries",
+    "All countries are the same"
+   ],
+   "why": "Dân ở cả 33 nước đều đoán sai nhiều con số quan trọng."
+  },
+  {
+   "q": "Why did people in India guess too high about internet access?",
+   "options": [
+    "The people who did the survey were online themselves",
+    "They wanted to win a prize, so they guessed very quickly",
+    "They didn’t have the internet",
+    "They didn’t understand the word"
+   ],
+   "why": "Họ suy từ hoàn cảnh của mình ra cả nước."
+  },
+  {
+   "q": "What should people worry about more, according to the text?",
+   "options": [
+    "How many people are overweight",
+    "How many people live in cities",
+    "How many people are religious",
+    "How many people have phones"
+   ],
+   "why": "Hầu hết các nước đánh giá thấp tỉ lệ người thừa cân."
+  }
+ ]
 }

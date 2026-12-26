@@ -170,5 +170,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is happening to Facebook in the US and the UK?",
+   "options": [
+    "It is losing users",
+    "It is growing very fast",
+    "It has been banned",
+    "It has become expensive"
+   ],
+   "why": "Facebook mất hàng triệu người dùng mỗi tháng ở các thị trường lớn."
+  },
+  {
+   "q": "Why has growth stopped there, according to Ian Maude?",
+   "options": [
+    "Most people who want Facebook already have it",
+    "The internet is too slow for the website to work",
+    "People have no smartphones",
+    "The company closed its offices"
+   ],
+   "why": "Ai muốn dùng Facebook thì đã dùng rồi."
+  },
+  {
+   "q": "Where is Facebook still growing?",
+   "options": [
+    "In Brazil and India",
+    "In Germany and France",
+    "In Japan and Canada",
+    "Nowhere"
+   ],
+   "why": "Số người dùng ở Brazil và Ấn Độ vẫn tăng."
+  }
+ ]
 }

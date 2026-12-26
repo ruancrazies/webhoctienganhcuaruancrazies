@@ -174,5 +174,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the ancient man look like?",
+   "options": [
+    "He had blue eyes and dark skin",
+    "He had brown eyes and light skin",
+    "He had red hair and green eyes",
+    "He looked like people in Spain today"
+   ],
+   "why": "Ông có mắt xanh, da sẫm và tóc đen hoặc nâu."
+  },
+  {
+   "q": "Where did the scientists get his DNA?",
+   "options": [
+    "From a tooth",
+    "From his clothes",
+    "From a painting",
+    "From his food"
+   ],
+   "why": "DNA lấy từ răng của bộ xương tìm thấy trong hang."
+  },
+  {
+   "q": "Which modern people are closest to him?",
+   "options": [
+    "People in northern Europe",
+    "People in the Middle East",
+    "People in Africa",
+    "People in southern Spain"
+   ],
+   "why": "Gần nhất là người Thụy Điển và Phần Lan."
+  }
+ ]
 }

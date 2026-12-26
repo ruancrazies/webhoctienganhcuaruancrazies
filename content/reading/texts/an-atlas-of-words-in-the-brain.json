@@ -180,5 +180,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the brain atlas show?",
+   "options": [
+    "Where the meanings of words are represented",
+    "How fast people can read a long story",
+    "Which languages are the hardest",
+    "Why people forget names"
+   ],
+   "why": "Bản đồ cho thấy nghĩa của từ nằm ở vùng nào của não."
+  },
+  {
+   "q": "What did the people in the experiment do in the scanner?",
+   "options": [
+    "They listened to stories",
+    "They wrote a list of words",
+    "They learned a new language",
+    "They slept"
+   ],
+   "why": "Bảy người nằm trong máy quét và nghe truyện khoảng hai giờ."
+  },
+  {
+   "q": "Who could this technology help one day?",
+   "options": [
+    "People who can’t talk because of an illness",
+    "People who are afraid of going to the doctor",
+    "Children who don’t like books",
+    "Actors who forget their words"
+   ],
+   "why": "Nó có thể giúp người không nói được giao tiếp qua máy tính."
+  }
+ ]
 }

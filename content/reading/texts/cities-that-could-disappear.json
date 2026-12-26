@@ -184,5 +184,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is Jakarta sinking?",
+   "options": [
+    "So much water has been pumped out of the ground",
+    "The new buildings are too tall and too heavy to stand",
+    "There are too many volcanoes",
+    "People have cut down the trees"
+   ],
+   "why": "Bơm quá nhiều nước ngầm khiến đất khô và lún."
+  },
+  {
+   "q": "What is different about Miami’s politicians?",
+   "options": [
+    "They don’t accept that there is a serious problem",
+    "They have already built the best sea wall in the world",
+    "They want everyone to leave",
+    "They asked Venice for help"
+   ],
+   "why": "Trong khi các thành phố khác lo đối phó, chính trị gia Miami không thừa nhận vấn đề."
+  },
+  {
+   "q": "What is the main problem in Rancho Mirage, California?",
+   "options": [
+    "People use too much water",
+    "The sea is rising very fast",
+    "It snows too much",
+    "There are no jobs"
+   ],
+   "why": "Quá đông người và dùng quá nhiều nước gây hạn hán."
+  }
+ ]
 }

@@ -173,5 +173,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did Dong Nguyen remove Flappy Bird?",
+   "options": [
+    "Its success ruined his simple life",
+    "Nobody downloaded it",
+    "He sold it to a bigger company",
+    "It didn’t work on phones"
+   ],
+   "why": "Anh kiếm rất nhiều tiền nhưng không sống yên được nữa."
+  },
+  {
+   "q": "Why was the first labradoodle created?",
+   "options": [
+    "For a blind woman whose husband was allergic to dog hair",
+    "For a rich man who wanted a very small dog for his children",
+    "For a dog show",
+    "For the police"
+   ],
+   "why": "Wally Conron tạo ra giống chó này để dẫn đường cho bà."
+  },
+  {
+   "q": "What happened to the idea of the office cubicle?",
+   "options": [
+    "Companies used it to give workers less space",
+    "Workers used it to sleep during their lunch breaks",
+    "It was used only in schools",
+    "It became too expensive"
+   ],
+   "why": "Ý định ban đầu là cho thêm không gian riêng tư, kết quả lại ngược lại."
+  }
+ ]
 }

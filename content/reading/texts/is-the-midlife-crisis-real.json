@@ -146,5 +146,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the scientists find about apes?",
+   "options": [
+    "They are less happy in middle age",
+    "They are happiest in middle age",
+    "They don’t have feelings",
+    "They live longer than humans"
+   ],
+   "why": "Tinh tinh và đười ươi kém vui nhất ở tuổi trung niên, giống người."
+  },
+  {
+   "q": "How did they collect the information?",
+   "options": [
+    "People who worked with the apes answered questions",
+    "They put hidden cameras in the forest at night",
+    "They asked visitors at the zoo",
+    "They tested the apes’ blood"
+   ],
+   "why": "Người chăm sóc điền bảng hỏi về tâm trạng của từng con."
+  },
+  {
+   "q": "What does Alexandra Freund think?",
+   "options": [
+    "There is no evidence for the midlife crisis",
+    "Apes are much happier than most people",
+    "All men have a midlife crisis",
+    "The study is the best she has read"
+   ],
+   "why": "Bà hoài nghi, cho rằng không có bằng chứng về khủng hoảng tuổi trung niên."
+  }
+ ]
 }

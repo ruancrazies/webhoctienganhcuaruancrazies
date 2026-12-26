@@ -152,5 +152,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What will the mayor of Elmas pay for?",
+   "options": [
+    "English lessons and flights for people without a job",
+    "New houses in the town for families with many children",
+    "University courses in Rome",
+    "Holidays for families"
+   ],
+   "why": "Mười người thất nghiệp được trả tiền học tiếng Anh và bay đi tìm việc."
+  },
+  {
+   "q": "Why does he want to help people leave?",
+   "options": [
+    "There is very little work in the town",
+    "The town is too full and too noisy",
+    "He wants their houses",
+    "He doesn’t like young people"
+   ],
+   "why": "Thất nghiệp ở Sardinia cao, nhất là với người trẻ."
+  },
+  {
+   "q": "What does Consuelo Melis think?",
+   "options": [
+    "The money should be used to keep people there",
+    "The mayor should leave the town with them too",
+    "The idea is perfect",
+    "English is too difficult"
+   ],
+   "why": "Cô thắc mắc sao không dùng tiền đó giữ mọi người ở lại."
+  }
+ ]
 }

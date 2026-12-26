@@ -170,5 +170,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Sir Alex Ferguson announce?",
+   "options": [
+    "He will stop being manager of Manchester United",
+    "He will be the manager of another team next season",
+    "He will buy the club",
+    "He will play in the next match"
+   ],
+   "why": "Ông nghỉ huấn luyện sau 27 năm."
+  },
+  {
+   "q": "What will he do next?",
+   "options": [
+    "Become a director of the club",
+    "Move to Moscow",
+    "Train young players in Africa",
+    "Write for a newspaper"
+   ],
+   "why": "Ông ở lại câu lạc bộ với vai trò giám đốc và đại sứ."
+  },
+  {
+   "q": "What does he think about the team’s future?",
+   "options": [
+    "It will be very good",
+    "It will be difficult",
+    "It depends on the weather",
+    "The team needs a new stadium"
+   ],
+   "why": "Ông tin đội mạnh, nhiều cầu thủ trẻ giỏi nên sẽ tiếp tục thành công."
+  }
+ ]
 }

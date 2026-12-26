@@ -160,5 +160,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do Swabey and Brooks want to be referees?",
+   "options": [
+    "They love it and want to reach the top",
+    "They earn a lot of money for every match",
+    "They want to be players",
+    "They like to be criticized"
+   ],
+   "why": "Tiền công trận cấp 5 chỉ 95 bảng nên họ không làm vì tiền."
+  },
+  {
+   "q": "Why did John Brooks cancel a match?",
+   "options": [
+    "The ground was frozen",
+    "The players were late",
+    "He was ill",
+    "There was no ball"
+   ],
+   "why": "Mặt sân đóng băng nên anh đưa ra quyết định khó nhưng đúng."
+  },
+  {
+   "q": "What do young referees have today that Mike Riley didn’t have?",
+   "options": [
+    "A coach and a sports psychologist",
+    "Free tickets for all the big matches",
+    "A second job",
+    "Books about cooking"
+   ],
+   "why": "Riley ngày trước phải tự mua sách để học."
+  }
+ ]
 }

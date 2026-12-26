@@ -193,5 +193,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is a pop-up park?",
+   "options": [
+    "A small park made in a car park",
+    "A park on the roof of a train",
+    "A park under the ground",
+    "A park for electric cars"
+   ],
+   "why": "Chỉ cần chỗ đỗ xe trống, ít tiền và vài chậu cây."
+  },
+  {
+   "q": "How does the walkway in West Ham make electricity?",
+   "options": [
+    "From people’s footsteps",
+    "From passing trains",
+    "From the rain",
+    "From old bikes"
+   ],
+   "why": "Các viên gạch lót đàn hồi biến bước chân thành điện."
+  },
+  {
+   "q": "What does the company in Tokyo keep under the ground?",
+   "options": [
+    "Bicycles",
+    "Trees",
+    "Cars",
+    "Rubbish"
+   ],
+   "why": "Bãi giữ xe ngầm chứa được 204 chiếc xe đạp."
+  }
+ ]
 }

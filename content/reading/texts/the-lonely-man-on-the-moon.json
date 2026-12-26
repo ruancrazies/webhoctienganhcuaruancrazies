@@ -156,5 +156,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the girl in the advert do?",
+   "options": [
+    "She sends the old man a present",
+    "She flies to the moon in a rocket",
+    "She buys a wooden house",
+    "She writes a song"
+   ],
+   "why": "Lily buộc kính viễn vọng vào bóng bay gửi lên mặt trăng."
+  },
+  {
+   "q": "What is the message of the advert?",
+   "options": [
+    "Show people that they are loved",
+    "Buy more toys for your children",
+    "Learn about space",
+    "Stay at home at Christmas"
+   ],
+   "why": "Thông điệp là hãy cho ai đó biết họ được yêu thương dịp Giáng sinh."
+  },
+  {
+   "q": "Who gets money from some of the products?",
+   "options": [
+    "A charity for old people",
+    "A school for artists",
+    "A space museum",
+    "The singer"
+   ],
+   "why": "Lợi nhuận từ ba sản phẩm được tặng cho Age UK."
+  }
+ ]
 }

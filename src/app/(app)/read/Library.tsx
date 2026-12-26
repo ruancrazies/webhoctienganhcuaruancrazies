@@ -20,8 +20,10 @@ export function Library({ rows, initialLevel, today, leads }: Props) {
 
   const list = useMemo(() => {
     const needle = q.trim().toLowerCase();
-    return rows.filter((r) => (topic === "all" || r.topic === topic) && (!unread || r.done.length === 0) && (!needle || r.title.toLowerCase().includes(needle)));
-  }, [rows, topic, unread, q]);
+    const hits = rows.filter((r) => (topic === "all" || r.topic === topic) && (!unread || r.done.length === 0) && (!needle || r.title.toLowerCase().includes(needle)));
+    // Bài có đúng mức đang chọn đứng trước, bài chỉ có mức khác xếp sau.
+    return [...hits.filter((r) => r.words[level] !== undefined), ...hits.filter((r) => r.words[level] === undefined)];
+  }, [rows, topic, unread, q, level]);
 
   /** Đổi bộ lọc thì quay về đầu danh sách. */
   const reset = <T,>(set: (v: T) => void) => (v: T) => {
@@ -30,6 +32,7 @@ export function Library({ rows, initialLevel, today, leads }: Props) {
   };
   const pickLevel = (l: ReadLevel) => {
     setLevel(l);
+    setShown(PAGE);
     window.history.replaceState(null, "", `/read?level=${l}`); // quay lại từ bài đọc vẫn đúng mức đang chọn
   };
   const readCount = rows.filter((r) => r.done.length > 0).length;
@@ -53,7 +56,7 @@ export function Library({ rows, initialLevel, today, leads }: Props) {
           <div className="row">
             <Link href={`/read/${today.slug}?level=${todayLevel}`} className="btn"><Icon name="book" />Đọc bài này</Link>
             <span className="muted">
-              {readMinutes(today.words[todayLevel]!)} phút{todayLevel !== level ? `, chỉ có từ mức ${READ_LEVEL_INFO[todayLevel].label.toLowerCase()}` : ""}
+              {readMinutes(today.words[todayLevel]!)} phút{todayLevel !== level ? `, bản ${READ_LEVEL_INFO[todayLevel].label.toLowerCase()}` : ""}
             </span>
           </div>
         </div>
@@ -100,7 +103,7 @@ export function Library({ rows, initialLevel, today, leads }: Props) {
                       <span className="rd-label-meta">
                         <span>{READ_TOPICS[r.topic]}</span>
                         <span>{readMinutes(r.words[l]!)} phút</span>
-                        {l !== level ? <span>Chỉ có từ mức {READ_LEVEL_INFO[l].label.toLowerCase()}</span> : null}
+                        {l !== level ? <span>Bản {READ_LEVEL_INFO[l].label.toLowerCase()} {READ_LEVEL_INFO[l].cefr}</span> : null}
                       </span>
                     </span>
                     {r.done.length > 0 ? <span className="chip chip-good rd-read"><Icon name="check" size={14} />Đã đọc</span> : null}

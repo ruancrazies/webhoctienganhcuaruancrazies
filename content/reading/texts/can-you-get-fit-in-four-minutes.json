@@ -164,5 +164,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is a Tabata session?",
+   "options": [
+    "Short bursts of very hard exercise with short rests",
+    "An hour of slow running without any rests at all",
+    "Four minutes of stretching",
+    "A long walk every morning"
+   ],
+   "why": "20 giây tập hết sức, 10 giây nghỉ, lặp tám lần."
+  },
+  {
+   "q": "What did the experiment show?",
+   "options": [
+    "The Tabata group improved more, with much less training",
+    "Both groups got the same results after the same training time",
+    "The students became ill",
+    "Long training was better"
+   ],
+   "why": "Nhóm Tabata tập 88 phút mỗi tuần mà cải thiện nhiều hơn nhóm tập năm giờ."
+  },
+  {
+   "q": "Why does Tabata want to make DVDs?",
+   "options": [
+    "Some people do the training wrong",
+    "He wants to be a film star",
+    "His students asked for music",
+    "Gyms are too expensive"
+   ],
+   "why": "Ông thấy nhiều người trên YouTube tập sai vì không hiểu phải gắng sức thế nào."
+  }
+ ]
 }

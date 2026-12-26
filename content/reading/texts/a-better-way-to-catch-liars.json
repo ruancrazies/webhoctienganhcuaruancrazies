@@ -195,5 +195,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How does the new method find liars?",
+   "options": [
+    "It measures how much the whole body moves",
+    "It listens to small changes in the person’s voice",
+    "It watches only the eyes",
+    "It checks the person’s blood"
+   ],
+   "why": "Bộ đồ đo chuyển động toàn thân, vì người nói dối cựa quậy nhiều hơn."
+  },
+  {
+   "q": "How good is the polygraph, according to the text?",
+   "options": [
+    "Clearly less reliable than the new method",
+    "Always correct when an expert uses it",
+    "Just as reliable as the new method",
+    "More reliable in Europe"
+   ],
+   "why": "Máy đo nói dối cũ chỉ đúng khoảng 55%, phương pháp mới trên 70%."
+  },
+  {
+   "q": "What is a problem with the all-body suits?",
+   "options": [
+    "They are expensive and can be uncomfortable",
+    "They are too heavy for most police officers",
+    "They only work on men",
+    "They break after one use"
+   ],
+   "why": "Bộ đồ giá khoảng 30.000 bảng và có thể gây khó chịu."
+  }
+ ]
 }

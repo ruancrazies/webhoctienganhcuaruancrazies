@@ -216,5 +216,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What was Nelson Mandela’s place in history?",
+   "options": [
+    "He was South Africa’s first black president",
+    "He was the first president of Africa",
+    "He was the richest man in South Africa",
+    "He was a famous sportsman"
+   ],
+   "why": "Ông là tổng thống da đen đầu tiên của Nam Phi."
+  },
+  {
+   "q": "How long was he in prison?",
+   "options": [
+    "27 years",
+    "5 years",
+    "10 years",
+    "50 years"
+   ],
+   "why": "Ông ở tù 27 năm, trong đó 18 năm trên đảo Robben."
+  },
+  {
+   "q": "What did FW de Klerk do in 1990?",
+   "options": [
+    "He freed Mandela",
+    "He sent Mandela to prison",
+    "He banned the ANC",
+    "He left South Africa"
+   ],
+   "why": "De Klerk bỏ lệnh cấm ANC và trả tự do cho Mandela."
+  }
+ ]
 }

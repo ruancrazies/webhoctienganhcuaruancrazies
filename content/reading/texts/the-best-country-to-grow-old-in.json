@@ -170,5 +170,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Which country is the best for older people?",
+   "options": [
+    "Sweden",
+    "The US",
+    "Afghanistan",
+    "India"
+   ],
+   "why": "Thụy Điển đứng đầu bảng xếp hạng 91 nước."
+  },
+  {
+   "q": "What does the study show about rich countries?",
+   "options": [
+    "They are not always better for older people",
+    "They are always at the top of the whole list",
+    "They have no older people",
+    "They don’t pay pensions"
+   ],
+   "why": "Mỹ giàu nhất mà chỉ đứng thứ tám."
+  },
+  {
+   "q": "What helps people later in life?",
+   "options": [
+    "A good education and health care",
+    "A cold climate and long winters",
+    "A big family house",
+    "Working until 80"
+   ],
+   "why": "Đầu tư lâu dài vào giáo dục và y tế giúp ích cho tuổi già."
+  }
+ ]
 }

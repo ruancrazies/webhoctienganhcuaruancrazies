@@ -182,5 +182,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does SOCO want to do in Virunga?",
+   "options": [
+    "Look for oil",
+    "Build a zoo",
+    "Open a hotel",
+    "Move the gorillas"
+   ],
+   "why": "Công ty Anh muốn thăm dò dầu trong vườn quốc gia."
+  },
+  {
+   "q": "Why is the WWF worried?",
+   "options": [
+    "Oil could bring pollution and conflict",
+    "The park already has too many visitors",
+    "The gorillas are too dangerous",
+    "The oil is too cheap"
+   ],
+   "why": "WWF lo ô nhiễm và xung đột nặng thêm."
+  },
+  {
+   "q": "How could the park earn money without oil?",
+   "options": [
+    "From tourism and hydropower",
+    "By selling some of its animals",
+    "By building factories",
+    "By closing the lakes"
+   ],
+   "why": "Báo cáo nêu du lịch, thủy điện và tín chỉ carbon."
+  }
+ ]
 }

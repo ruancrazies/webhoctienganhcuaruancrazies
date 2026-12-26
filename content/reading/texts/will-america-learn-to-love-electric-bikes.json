@@ -191,5 +191,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How does it feel to ride an electric bike?",
+   "options": [
+    "Like riding with a strong wind behind you",
+    "Like driving a very fast car on a motorway",
+    "Like flying a plane",
+    "Like walking up a hill"
+   ],
+   "why": "Động cơ chỉ hỗ trợ khi bạn đạp."
+  },
+  {
+   "q": "Where are most electric bikes sold?",
+   "options": [
+    "In China",
+    "In the US",
+    "In Mexico",
+    "In Switzerland"
+   ],
+   "why": "Năm 2014 bán gần 32 triệu chiếc, đa số ở Trung Quốc."
+  },
+  {
+   "q": "Why do some shops not like them?",
+   "options": [
+    "They are too heavy",
+    "They are too quiet",
+    "They are too small",
+    "They are only for children"
+   ],
+   "why": "Gắn động cơ và pin làm xe nặng, có chiếc gần 30kg."
+  }
+ ]
 }

@@ -153,5 +153,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do many young adults live with their parents?",
+   "options": [
+    "Rents and house prices are too high",
+    "They are too young to work",
+    "Their parents don’t let them leave",
+    "They don’t like cities"
+   ],
+   "why": "Lương thấp, tiền thuê cao nên khó để dành tiền mua nhà."
+  },
+  {
+   "q": "Why doesn’t Jenna Gavin want to rent a flat?",
+   "options": [
+    "She would spend a lot and have nothing at the end",
+    "She doesn’t have a job and has no money for rent",
+    "She can’t cook",
+    "She wants to live abroad"
+   ],
+   "why": "Cô thấy trả tiền thuê mà cuối cùng chẳng có gì trong tay."
+  },
+  {
+   "q": "What do some children do when they don’t pay rent?",
+   "options": [
+    "They buy food and help in the house",
+    "They pay for their parents’ holidays",
+    "They sleep in the garden",
+    "They look for a bigger house"
+   ],
+   "why": "Họ mua đồ ăn và làm việc nhà."
+  }
+ ]
 }

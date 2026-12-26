@@ -12,10 +12,12 @@ beforeAll(async () => {
 });
 afterAll(() => pg.close());
 
-describe("0022 reading_progress", () => {
+describe("0022 + 0023 reading_progress", () => {
   it("mỗi (bài, mức) một dòng; chặn mức lạ và slug lạ", async () => {
     await add("two-mothers", "easy");
     await add("two-mothers", "hard");
+    await add("my-robot-cleaner", "a1");
+    await add("my-robot-cleaner", "a2");
     await expect(add("two-mothers", "easy")).rejects.toThrow(/duplicate/);
     await expect(add("two-mothers", "expert")).rejects.toThrow(/check/);
     await expect(add("../etc", "easy")).rejects.toThrow(/check/);

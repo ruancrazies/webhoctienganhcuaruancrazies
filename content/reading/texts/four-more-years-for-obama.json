@@ -202,5 +202,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Obama ask for in his speech?",
+   "options": [
+    "That the country should come together",
+    "That Romney should leave politics",
+    "That people should pay no tax",
+    "That there should be a new election"
+   ],
+   "why": "Bài diễn văn kêu gọi cả nước đoàn kết."
+  },
+  {
+   "q": "What do Obama and the Republicans disagree about?",
+   "options": [
+    "Taxes and military spending",
+    "The date of the next election",
+    "The name of the country",
+    "Sports events"
+   ],
+   "why": "Hai bên bất đồng về thuế và chi tiêu quân sự."
+  },
+  {
+   "q": "How did Obama speak after his victory?",
+   "options": [
+    "In an emotional way, as in 2008",
+    "In a very quiet and boring way",
+    "Only for two minutes",
+    "In several languages"
+   ],
+   "why": "Ông trở lại lối nói đầy cảm xúc và chữ \"hy vọng\" như năm 2008."
+  }
+ ]
 }

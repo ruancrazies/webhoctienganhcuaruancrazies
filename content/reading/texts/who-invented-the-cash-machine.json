@@ -157,5 +157,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How much money did James Goodfellow make from his patent?",
+   "options": [
+    "Only £10",
+    "£1 million",
+    "£48 billion",
+    "£100,000"
+   ],
+   "why": "Ông chỉ nhận 10 bảng và tiêu hết trong một tối."
+  },
+  {
+   "q": "Why did his managers want a cash machine?",
+   "options": [
+    "People couldn’t go to the bank during the week",
+    "Banks had too much cash and not enough customers",
+    "They wanted to close the banks",
+    "Customers didn’t like coins"
+   ],
+   "why": "Hầu hết mọi người đi làm các ngày trong tuần, cần rút tiền thứ Bảy."
+  },
+  {
+   "q": "Why was Goodfellow annoyed in 2005?",
+   "options": [
+    "Another man was honoured for the invention",
+    "His machine broke and nobody repaired it",
+    "He lost his PIN",
+    "The Queen forgot his birthday"
+   ],
+   "why": "John Shepherd-Barron được vinh danh là người phát minh."
+  }
+ ]
 }

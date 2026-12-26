@@ -178,5 +178,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the special exemption allow?",
+   "options": [
+    "Indigenous people in Bolivia can chew coca leaves",
+    "Bolivia can sell cocaine to other countries",
+    "Tourists can take coca leaves home",
+    "Bolivia can leave the UN"
+   ],
+   "why": "Người bản địa Bolivia được tiếp tục nhai lá coca."
+  },
+  {
+   "q": "Why does Bolivia defend coca chewing?",
+   "options": [
+    "It is part of the country’s culture",
+    "It brings many tourists to the country",
+    "It is a new medicine",
+    "The UK asked for it"
+   ],
+   "why": "Hiến pháp Bolivia coi coca là di sản văn hóa."
+  },
+  {
+   "q": "What are countries like the UK afraid of?",
+   "options": [
+    "More coca could reach the cocaine trade",
+    "Coca leaves could become too expensive",
+    "Bolivia could start a war",
+    "People could stop drinking coffee"
+   ],
+   "why": "Họ lo có thêm coca chảy vào buôn bán cocaine."
+  }
+ ]
 }

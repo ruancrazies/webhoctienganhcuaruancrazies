@@ -174,5 +174,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is “bit rot”?",
+   "options": [
+    "Old files become useless because we can’t open them",
+    "Computers become slower and slower when the weather is very hot",
+    "Paper documents get wet",
+    "People forget their passwords"
+   ],
+   "why": "Chương trình và máy móc để đọc tệp cũ không còn nữa."
+  },
+  {
+   "q": "What does Vint Cerf tell people to do with important photos?",
+   "options": [
+    "Print them",
+    "Delete them",
+    "Put them on a blog",
+    "Send them to Google"
+   ],
+   "why": "Ông khuyên in ra những tấm ảnh thật sự quý."
+  },
+  {
+   "q": "What are researchers in Pittsburgh making?",
+   "options": [
+    "A computer that can read old files",
+    "A museum for old cassettes and discs",
+    "A new kind of paper",
+    "A library of love letters"
+   ],
+   "why": "Họ tạo một máy tính đọc được các tệp cũ."
+  }
+ ]
 }

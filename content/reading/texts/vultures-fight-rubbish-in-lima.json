@@ -171,5 +171,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How do the vultures help the city?",
+   "options": [
+    "They show where rubbish has been left illegally",
+    "They carry all the rubbish to the landfill site",
+    "They wake people up",
+    "They catch rats"
+   ],
+   "why": "Chim mang máy quay và GPS để tìm bãi rác lậu."
+  },
+  {
+   "q": "Why don’t the vultures get ill from dead animals?",
+   "options": [
+    "Their bodies protect them from bacteria",
+    "They only eat fresh food that they catch",
+    "They take medicine",
+    "They wash their food"
+   ],
+   "why": "Cơ thể kền kền chống được vi-rút và vi khuẩn."
+  },
+  {
+   "q": "Why isn’t all the rubbish collected?",
+   "options": [
+    "Some districts don’t have enough money",
+    "The vultures eat most of it during the night",
+    "There is no rubbish",
+    "People want to keep it"
+   ],
+   "why": "Nhiều người không đóng thuế nên quận thiếu tiền thu gom."
+  }
+ ]
 }

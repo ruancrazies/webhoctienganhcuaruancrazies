@@ -177,5 +177,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is new about the Virtopsy?",
+   "options": [
+    "Doctors don’t have to cut the body",
+    "It works only on living people",
+    "It is done by the family",
+    "It takes many months"
+   ],
+   "why": "Bác sĩ xem thi thể dạng 3D trên màn hình."
+  },
+  {
+   "q": "How could it help the police?",
+   "options": [
+    "It can find evidence that was missed before",
+    "It can catch criminals in the street",
+    "It can read people’s thoughts",
+    "It can replace the police"
+   ],
+   "why": "Nó tìm được vết thương mà cách mổ cũ không thấy."
+  },
+  {
+   "q": "What can’t the Virtopsy do?",
+   "options": [
+    "Show the smell or the colour of the blood",
+    "Find broken bones or a bullet in a body",
+    "Show the inside of the body",
+    "Find a heart attack"
+   ],
+   "why": "Muốn xem màu máu, mùi, độ đặc của dịch thì vẫn phải mổ."
+  }
+ ]
 }

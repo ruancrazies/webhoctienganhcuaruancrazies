@@ -3,6 +3,44 @@
  "title": "A royal baby is born",
  "topic": "culture",
  "levels": {
+  "easy": {
+   "words": 392,
+   "paras": [
+    "The Duchess of Cambridge had a baby boy on Monday, 22 July. The baby is third in line to the British throne. This means that he can be king after his grandfather and his father.",
+    "The baby was born at 4.24pm at St Mary’s Hospital in West London. He weighs 8lbs 6oz. His father, the Duke of Cambridge, was there for the birth. “We could not be happier,” the Duke said.",
+    "Kensington Palace did not tell people about the baby until 8.30pm. The couple wanted some private time with their new son first. The Duke, Prince William, telephoned his family to tell them the good news. He spoke to the Queen, to his father, Prince Charles, and to his younger brother, Prince Harry.",
+    "Now, there are three generations who can become king: Charles, William and the new baby. This is the first time this has happened since 1894.",
+    "The baby will have the title Prince George of Cambridge. There was another Prince George of Cambridge more than 190 years ago.",
+    "Prince Charles is a grandfather for the first time. He said that he and his wife were very, very happy. He said that he was proud and that he wanted to see the baby soon.",
+    "When there is a royal birth, the palace always puts a notice outside Buckingham Palace. The notice for the new baby went up a little before 9pm. It stood on the same easel that they used for Prince William’s birth in 1982.",
+    "An hour later, there were thousands of people outside the palace. Some were from London and some were tourists. They all wanted to be part of the big moment.",
+    "Sharon Surloff, from New York, was there with her mother and her niece. There were so many people that the police gave each person only 20 seconds to take a photo. “It’s just great to be here,” she said.",
+    "Many important people sent their good wishes. The prime minister, David Cameron, said that it was wonderful news and an important moment for the country. He also said that it was a wonderful moment for a warm and loving couple.",
+    "President Barack Obama and his wife, Michelle, sent a message from the White House. They wished the family happiness. The Archbishop of Canterbury wrote about the baby on Twitter. He wished the family love, health and happiness."
+   ],
+   "vocab": [
+    {
+     "key": "throne:n:1",
+     "form": "throne"
+    },
+    {
+     "key": "proud:adj:1",
+     "form": "proud"
+    },
+    {
+     "key": "niece:n:1",
+     "form": "niece"
+    },
+    {
+     "key": "prime:adj:1",
+     "form": "prime"
+    },
+    {
+     "key": "minister:n:1",
+     "form": "minister"
+    }
+   ]
+  },
   "medium": {
    "words": 735,
    "paras": [
@@ -104,5 +142,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did the palace wait before it told people about the birth?",
+   "options": [
+    "The couple wanted some private time",
+    "The baby was ill and needed a doctor",
+    "The Queen was away",
+    "Nobody had chosen a name"
+   ],
+   "why": "Hai vợ chồng muốn có thời gian riêng với con trước."
+  },
+  {
+   "q": "What was special about this for Prince Charles?",
+   "options": [
+    "It was his first grandchild",
+    "He became king",
+    "It was his birthday",
+    "He was born in the same hospital"
+   ],
+   "why": "Đây là lần đầu ông lên chức ông."
+  },
+  {
+   "q": "What did people outside Buckingham Palace want to see?",
+   "options": [
+    "The notice about the birth",
+    "The baby’s bedroom",
+    "A concert",
+    "The prime minister’s car"
+   ],
+   "why": "Đám đông tới xem và chụp ảnh tấm thông báo đặt trên giá."
+  }
+ ]
 }

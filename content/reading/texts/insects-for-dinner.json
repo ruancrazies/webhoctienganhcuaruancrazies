@@ -176,5 +176,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do many experts want people to eat insects?",
+   "options": [
+    "It is better for the environment than eating meat",
+    "Insects are dangerous and eat too many of our plants",
+    "Insects are becoming rare",
+    "Meat has no protein"
+   ],
+   "why": "Nuôi côn trùng thải ít khí và tốn ít thức ăn hơn nhiều."
+  },
+  {
+   "q": "Where do people already eat insects as normal food?",
+   "options": [
+    "In south-east Asia and Africa",
+    "Only in expensive restaurants",
+    "In the UK",
+    "Nowhere"
+   ],
+   "why": "Khoảng hai tỉ người ở đó đã ăn côn trùng hằng ngày."
+  },
+  {
+   "q": "What does René Redzepi say about honey?",
+   "options": [
+    "It also comes from an insect",
+    "It is bad for you and your teeth",
+    "It tastes like fish",
+    "It should be banned"
+   ],
+   "why": "Ông nhắc rằng ta vẫn ăn mật ong, thứ do ong nôn ra."
+  }
+ ]
 }

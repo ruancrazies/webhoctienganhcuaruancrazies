@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { READ_LEVELS, READ_TOPICS, availableLevel, buildCloze, isHeading, lemmaCandidates, levelForCefr, normalizeForm, tokenize, type CatalogEntry, type ReadArticle } from "../../src/core/reading";
+import { READ_LEVELS, READ_TOPICS, availableLevel, buildChecks, buildCloze, isHeading, lemmaCandidates, levelForCefr, normalizeForm, tokenize, type CatalogEntry, type ReadArticle } from "../../src/core/reading";
 import { seeded } from "./helpers";
 
 const DIR = path.join(__dirname, "..", "..", "content", "reading");
@@ -32,7 +32,7 @@ describe("tra từ trong bài", () => {
 
 describe("mức độ", () => {
   it("cấp đang học → mức mặc định", () => {
-    expect([levelForCefr("A1"), levelForCefr("B1"), levelForCefr("B2"), levelForCefr("C1")]).toEqual(["easy", "easy", "medium", "hard"]);
+    expect([levelForCefr("A1"), levelForCefr("A2"), levelForCefr("B1"), levelForCefr("B2"), levelForCefr("C1")]).toEqual(["a1", "a2", "easy", "medium", "hard"]);
   });
   it("thiếu mức thì lấy mức gần nhất", () => {
     expect(availableLevel({ medium: 1, hard: 1 }, "easy")).toBe("medium");
@@ -48,6 +48,19 @@ describe("nội dung content/reading", () => {
       expect(existsSync(path.join(DIR, "texts", `${c.slug}.json`)), c.slug).toBe(true);
       expect(c.topic in READ_TOPICS, c.slug).toBe(true);
       expect(Object.keys(c.words).length, c.slug).toBeGreaterThanOrEqual(2);
+    }
+  });
+
+  it("bài nào cũng có câu hỏi: 4 lựa chọn khác nhau, có giải thích, trộn xong vẫn đúng đáp án", () => {
+    for (const c of catalog) {
+      const qs = article(c.slug).questions;
+      expect(qs.length, c.slug).toBeGreaterThanOrEqual(3);
+      buildChecks(qs, seeded(3)).forEach((k, i) => {
+        expect(new Set(k.options).size, `${c.slug}: ${k.q}`).toBe(4);
+        expect(k.answer).toBe(qs[i].options[0]);
+        expect(k.options).toContain(k.answer);
+        expect(k.why.length, c.slug).toBeGreaterThan(10);
+      });
     }
   });
 

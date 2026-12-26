@@ -169,5 +169,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What will change in Wales?",
+   "options": [
+    "People will be organ donors unless they say no",
+    "Nobody will be allowed to be an organ donor",
+    "Only doctors can be donors",
+    "People will be paid for their organs"
+   ],
+   "why": "Luật mới coi như ai cũng đồng ý nếu không đăng ký từ chối."
+  },
+  {
+   "q": "Why does Wales want this law?",
+   "options": [
+    "There are not enough organs for sick people",
+    "There are too many donors and too few doctors",
+    "Hospitals need more visitors",
+    "England asked for it"
+   ],
+   "why": "Mỗi tuần có khoảng một người chết khi đang chờ ghép."
+  },
+  {
+   "q": "What does the Archbishop of Wales think?",
+   "options": [
+    "Donation should be a gift",
+    "Donation should be against the law",
+    "Everyone should pay for organs",
+    "The law is perfect"
+   ],
+   "why": "Ông nói lấy tạng mà không hỏi rõ thì không còn là món quà yêu thương."
+  }
+ ]
 }

@@ -187,5 +187,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do many poor people in Athens take shisha?",
+   "options": [
+    "It is cheap and easy to get",
+    "Doctors give it to them",
+    "It is safer than other drugs",
+    "It helps them find work"
+   ],
+   "why": "Chỉ khoảng 2 euro nên người nghèo cũng mua được."
+  },
+  {
+   "q": "What can shisha do to people?",
+   "options": [
+    "Make them aggressive and even kill them",
+    "Make them sleep better",
+    "Make them stronger",
+    "Make them forget the crisis safely"
+   ],
+   "why": "Thuốc đốt cháy nội tạng, gây hung hăng và chết người."
+  },
+  {
+   "q": "What is Kethea’s problem?",
+   "options": [
+    "It gets less money when more people need help",
+    "It has too many workers and not enough patients",
+    "Nobody wants its help",
+    "It is not in Greece"
+   ],
+   "why": "Ngân sách bị cắt một phần ba đúng lúc khủng hoảng."
+  }
+ ]
 }

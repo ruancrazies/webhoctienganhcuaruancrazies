@@ -173,5 +173,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did the islanders sail to Sydney?",
+   "options": [
+    "To bring a message about the ocean",
+    "To win a race against other boats",
+    "To sell fish",
+    "To look for new homes"
+   ],
+   "why": "Họ mang thông điệp bảo vệ đại dương tới Đại hội Công viên Thế giới."
+  },
+  {
+   "q": "How does a traditional navigator find the way?",
+   "options": [
+    "With the stars, the moon, the sun and birds",
+    "With a phone and a map from the internet",
+    "By following big ships",
+    "By asking the police"
+   ],
+   "why": "Người dẫn đường truyền thống dựa vào sao, trăng, mặt trời và chim."
+  },
+  {
+   "q": "How did Tua feel about the Congress’s decision?",
+   "options": [
+    "Very pleased",
+    "Angry",
+    "Bored",
+    "Afraid"
+   ],
+   "why": "Ông nói quyết định đó là phần thưởng lớn, là bước đi đúng hướng."
+  }
+ ]
 }

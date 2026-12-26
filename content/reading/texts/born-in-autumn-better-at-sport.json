@@ -150,5 +150,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Which children were the fittest in the study?",
+   "options": [
+    "Those born in November",
+    "Those born in April",
+    "Those born in June",
+    "Those born in August"
+   ],
+   "why": "Trẻ sinh tháng 11 khỏe nhất, tháng 10 gần như vậy."
+  },
+  {
+   "q": "What is the most likely reason, according to the authors?",
+   "options": [
+    "More vitamin D before they were born",
+    "Better food in the school canteen",
+    "Colder weather in winter",
+    "More sports lessons"
+   ],
+   "why": "Cuối thai kỳ rơi vào mùa hè nên các em nhận nhiều vitamin D hơn."
+  },
+  {
+   "q": "What does UK Sport say about adult athletes?",
+   "options": [
+    "Month of birth is not a key factor",
+    "All champions are born in autumn",
+    "They should train only in summer",
+    "They are less fit than teenagers"
+   ],
+   "why": "Tới cấp người lớn thì khác biệt này biến mất."
+  }
+ ]
 }

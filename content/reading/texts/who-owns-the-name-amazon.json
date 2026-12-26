@@ -186,5 +186,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the company Amazon ask for?",
+   "options": [
+    "The internet name “.amazon”",
+    "A big area of land in the rainforest",
+    "A new shop in Brazil",
+    "A map of the river"
+   ],
+   "why": "Công ty muốn đăng ký tên miền cấp cao nhất \".amazon\"."
+  },
+  {
+   "q": "Why are Brazil and Peru against it?",
+   "options": [
+    "It is the name of an important place",
+    "They want to buy the company themselves",
+    "They don’t use the internet",
+    "The name is too long"
+   ],
+   "why": "Họ cho rằng tên địa danh không nên thuộc về một công ty tư nhân."
+  },
+  {
+   "q": "Which other name is a problem for the same reason?",
+   "options": [
+    ".patagonia",
+    ".com",
+    ".song",
+    ".shop"
+   ],
+   "why": "Argentina phản đối vì Patagonia là một vùng của nước này."
+  }
+ ]
 }

@@ -167,5 +167,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do many adults buy these books?",
+   "options": [
+    "To relax",
+    "To learn to paint walls",
+    "To teach their children",
+    "To earn money"
+   ],
+   "why": "Sách được giới thiệu là giúp giảm căng thẳng."
+  },
+  {
+   "q": "Why are colouring books easier than a blank page?",
+   "options": [
+    "You only need to add the colour",
+    "They are cheaper than paper",
+    "The pages are smaller",
+    "You can copy from a friend"
+   ],
+   "why": "Trang giấy trắng làm nhiều người ngại, còn sách tô màu chỉ cần thêm màu."
+  },
+  {
+   "q": "What do people do with their finished pictures?",
+   "options": [
+    "They share them on social media",
+    "They sell them to museums",
+    "They throw them away",
+    "They hide them from their children"
+   ],
+   "why": "Tranh được đăng đầy trên Twitter và Instagram."
+  }
+ ]
 }

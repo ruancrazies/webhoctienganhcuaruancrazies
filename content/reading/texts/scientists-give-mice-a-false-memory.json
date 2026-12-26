@@ -182,5 +182,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the mice remember wrongly?",
+   "options": [
+    "That they got a shock in the first box",
+    "That there was a lot of food in the box",
+    "That they had met other mice",
+    "That the light was dangerous"
+   ],
+   "why": "Cú điện giật ở hộp thứ hai, nhưng chuột lại sợ hộp thứ nhất."
+  },
+  {
+   "q": "Why are false memories a problem in court?",
+   "options": [
+    "Witnesses may say things that are not true",
+    "Judges often forget the names of the people",
+    "Trials take too long",
+    "Lawyers don’t like scientists"
+   ],
+   "why": "Nhân chứng nhớ sai có thể khiến người vô tội bị kết án."
+  },
+  {
+   "q": "What does Chris French say about memory?",
+   "options": [
+    "It doesn’t work like a video camera",
+    "It never makes mistakes",
+    "It is better in mice than in people",
+    "It gets better every year"
+   ],
+   "why": "Ta ghép ký ức từ nhiều mảnh nhỏ chứ không ghi lại mọi chi tiết."
+  }
+ ]
 }

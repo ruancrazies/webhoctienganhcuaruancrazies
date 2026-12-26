@@ -180,5 +180,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the group FemAle do?",
+   "options": [
+    "They made and sold their own beer",
+    "They opened a new wine bar in the city",
+    "They bought Carlsberg",
+    "They stopped drinking beer"
+   ],
+   "why": "Đây là bia đầu tiên ở Thụy Điển do phụ nữ làm ra."
+  },
+  {
+   "q": "Who is the beer for?",
+   "options": [
+    "Anyone who wants to drink it",
+    "Only women who work in Sweden",
+    "Only men",
+    "Only factory workers"
+   ],
+   "why": "Elin Carlsson nói đây không phải \"bia cho nữ\", ai uống cũng được."
+  },
+  {
+   "q": "Why do some women order wine, according to Carlsson?",
+   "options": [
+    "They don’t know much about beer",
+    "Wine is cheaper",
+    "Beer is too cold",
+    "Their friends tell them to"
+   ],
+   "why": "Họ không biết gọi loại bia nào nên nhóm tổ chức buổi nếm thử."
+  }
+ ]
 }

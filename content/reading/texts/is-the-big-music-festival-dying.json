@@ -165,5 +165,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why does Harvey Goldsmith think big festivals are ending?",
+   "options": [
+    "There are not enough big new bands",
+    "The weather in summer is too bad",
+    "People don’t like music now",
+    "The tickets are too cheap"
+   ],
+   "why": "Quá nhiều festival mà thiếu ban nhạc lớn để diễn chính."
+  },
+  {
+   "q": "Why did Elvis never perform in England?",
+   "options": [
+    "His manager was afraid to leave the US",
+    "He didn’t like flying over the sea",
+    "Nobody invited him",
+    "He couldn’t sing in English"
+   ],
+   "why": "Quản lý của Elvis nhập cư trái phép nên không dám rời Mỹ."
+  },
+  {
+   "q": "What does Goldsmith say about Freddie Mercury?",
+   "options": [
+    "He was the best live performer",
+    "He had terrible stage fright",
+    "He never liked festivals",
+    "He was his worst client"
+   ],
+   "why": "Ông gọi Freddie là người biểu diễn trực tiếp hay nhất."
+  }
+ ]
 }

@@ -151,5 +151,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What do families in Lagos get for the rubbish they collect?",
+   "options": [
+    "Points that they can use to get things",
+    "Free bicycles for all their children",
+    "Tickets to Copenhagen",
+    "Clean water"
+   ],
+   "why": "Gom rác được tính điểm, đổi lấy đồ cần dùng."
+  },
+  {
+   "q": "How is the rubbish collected?",
+   "options": [
+    "By bicycle",
+    "By plane",
+    "By boat",
+    "By large trains"
+   ],
+   "why": "Xe đạp của Wecyclers đến tận nơi lấy rác."
+  },
+  {
+   "q": "What does the text say about solutions to climate change?",
+   "options": [
+    "We need many different ones",
+    "Only hi-tech solutions work",
+    "There are no solutions",
+    "Only rich countries have them"
+   ],
+   "why": "Vấn đề đa dạng nên giải pháp cũng phải đa dạng."
+  }
+ ]
 }

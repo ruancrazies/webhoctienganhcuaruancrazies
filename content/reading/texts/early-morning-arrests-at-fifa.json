@@ -177,5 +177,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why were the football officials arrested?",
+   "options": [
+    "They were accused of corruption",
+    "They were fighting in a hotel",
+    "They had stolen the World Cup",
+    "They had no passports"
+   ],
+   "why": "Họ bị cáo buộc nhận hối lộ và gian lận."
+  },
+  {
+   "q": "Where did most of the bribes come from, according to the investigation?",
+   "options": [
+    "TV and marketing contracts",
+    "Ticket sales at small clubs",
+    "Players’ salaries",
+    "Hotel bills"
+   ],
+   "why": "Tiền hối lộ chủ yếu liên quan tới hợp đồng truyền hình và tiếp thị."
+  },
+  {
+   "q": "What did Issa Hayatou say about FIFA?",
+   "options": [
+    "Only a few people behaved badly",
+    "Everyone in FIFA is corrupt",
+    "FIFA should close",
+    "The police made a mistake"
+   ],
+   "why": "Ông nói FIFA không tham nhũng, lỗi là ở một số ít người."
+  }
+ ]
 }

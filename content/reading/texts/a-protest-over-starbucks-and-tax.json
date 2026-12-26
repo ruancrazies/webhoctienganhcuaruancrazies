@@ -177,5 +177,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is UK Uncut angry with Starbucks?",
+   "options": [
+    "They say it doesn’t pay enough tax",
+    "They say its coffee is too expensive",
+    "They say it closed too many cafés",
+    "They say it doesn’t employ women"
+   ],
+   "why": "Nhóm cho rằng Starbucks không đóng đủ thuế."
+  },
+  {
+   "q": "What did the group plan to do in the cafés?",
+   "options": [
+    "Turn them into services such as crèches and refuges",
+    "Buy the cafés and sell their own coffee and sandwiches",
+    "Close the doors with chairs",
+    "Give free sandwiches to workers"
+   ],
+   "why": "Họ muốn biến quán thành nhà trẻ, nơi tạm lánh để nói về việc cắt giảm dịch vụ."
+  },
+  {
+   "q": "What does Starbucks say?",
+   "options": [
+    "It pays the correct level of tax",
+    "It will leave the UK",
+    "It will pay the money back",
+    "It doesn’t understand the question"
+   ],
+   "why": "Starbucks khẳng định đã đóng thuế đúng luật."
+  }
+ ]
 }

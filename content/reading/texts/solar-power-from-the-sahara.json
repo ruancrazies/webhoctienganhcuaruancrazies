@@ -199,5 +199,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is Morocco building near Ouarzazate?",
+   "options": [
+    "A huge solar power plant",
+    "A new capital city for the country",
+    "An airport",
+    "An oil pipeline"
+   ],
+   "why": "Khu phức hợp điện mặt trời tập trung lớn nhất thế giới khi hoàn thành."
+  },
+  {
+   "q": "What is special about the mirror technology?",
+   "options": [
+    "It can make power after the sun goes down",
+    "It is cheaper than normal solar panels",
+    "It works only when it rains",
+    "It makes no use of the sun"
+   ],
+   "why": "Công nghệ đắt hơn nhưng vẫn phát điện khi mặt trời đã lặn."
+  },
+  {
+   "q": "What must happen before Morocco can sell energy to Europe?",
+   "options": [
+    "Connections must be built",
+    "The desert must become bigger",
+    "Europe must stop using wind power",
+    "The mirrors must be painted"
+   ],
+   "why": "Đường truyền tải sang châu Âu vẫn chưa có."
+  }
+ ]
 }

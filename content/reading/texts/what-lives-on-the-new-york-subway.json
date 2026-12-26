@@ -189,5 +189,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did the scientists study?",
+   "options": [
+    "Bacteria in the subway",
+    "Rats in the subway",
+    "Noise in the subway",
+    "People who sleep in the subway"
+   ],
+   "why": "Nhóm của Mason lấy mẫu vi khuẩn khắp các ga trong 18 tháng."
+  },
+  {
+   "q": "Are the bacteria dangerous?",
+   "options": [
+    "Most of them are harmless",
+    "All of them are deadly",
+    "They have made the city ill",
+    "Nobody knows"
+   ],
+   "why": "Nghiên cứu nói người New York không gặp nguy hiểm."
+  },
+  {
+   "q": "How does Mason feel about riding the subway now?",
+   "options": [
+    "More confident than before",
+    "Too afraid to use it again",
+    "Angry",
+    "Bored"
+   ],
+   "why": "Ông nói mình yên tâm đi tàu điện ngầm hơn trước."
+  }
+ ]
 }

@@ -182,5 +182,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What mistake happened in the hospital?",
+   "options": [
+    "Two babies were given to the wrong mothers",
+    "Two mothers were given the wrong medicine",
+    "A baby was lost",
+    "A doctor forgot a name"
+   ],
+   "why": "Hai bé gái sinh cùng ngày bị trao nhầm."
+  },
+  {
+   "q": "How did one mother find out?",
+   "options": [
+    "From a DNA test",
+    "From a letter",
+    "From a photo",
+    "From a neighbour"
+   ],
+   "why": "Xét nghiệm để đòi tiền nuôi con cho thấy bé không phải con cô."
+  },
+  {
+   "q": "What do the two mothers disagree about?",
+   "options": [
+    "If the girls should go back to their biological mothers",
+    "If the girls should change their names and their schools",
+    "Which school is better",
+    "Who should pay the hospital"
+   ],
+   "why": "Một người muốn nhận lại con ruột, người kia không muốn trao."
+  }
+ ]
 }

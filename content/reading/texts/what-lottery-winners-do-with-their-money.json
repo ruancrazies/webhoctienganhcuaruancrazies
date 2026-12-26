@@ -167,5 +167,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What do most winners do about their jobs?",
+   "options": [
+    "They stop working",
+    "They work more",
+    "They change jobs",
+    "They ask for more money"
+   ],
+   "why": "59% nghỉ việc ngay."
+  },
+  {
+   "q": "What do winners spend most of their money on?",
+   "options": [
+    "Houses",
+    "Cars",
+    "Holidays",
+    "Beauty treatments"
+   ],
+   "why": "Bất động sản chiếm phần lớn nhất trong chi tiêu."
+  },
+  {
+   "q": "How do winners help the British economy?",
+   "options": [
+    "Almost all the money they spend stays in the UK",
+    "They pay for hospitals",
+    "They buy only foreign cars",
+    "They work without pay for the government"
+   ],
+   "why": "98% số tiền chi ra ở lại trong nước."
+  }
+ ]
 }

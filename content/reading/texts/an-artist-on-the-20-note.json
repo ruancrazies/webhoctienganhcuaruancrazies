@@ -163,5 +163,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How was Turner chosen for the note?",
+   "options": [
+    "The public voted",
+    "The Queen chose him",
+    "He won a painting competition",
+    "His family asked the bank"
+   ],
+   "why": "Người dân đề cử và bỏ phiếu chọn ông."
+  },
+  {
+   "q": "What is new about this banknote?",
+   "options": [
+    "It is the first British note with an artist on it",
+    "It is the first British note with a woman on it",
+    "It is made of gold",
+    "It can only be used in Margate"
+   ],
+   "why": "Đây là lần đầu một họa sĩ xuất hiện trên tiền giấy Anh."
+  },
+  {
+   "q": "What is Turner famous for painting?",
+   "options": [
+    "The sea",
+    "Animals",
+    "Kings and queens",
+    "Food"
+   ],
+   "why": "Turner nổi tiếng với tranh về biển."
+  }
+ ]
 }

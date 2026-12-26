@@ -185,5 +185,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did Google’s team walk through Iqaluit?",
+   "options": [
+    "They couldn’t use a car with a camera there",
+    "They wanted to take pictures of polar bears",
+    "They had lost their car",
+    "They wanted to get fit"
+   ],
+   "why": "Đường tuyết và băng nên họ đeo máy quay trên lưng và đi bộ."
+  },
+  {
+   "q": "How did local people help?",
+   "options": [
+    "They showed where homes and shops really are",
+    "They cooked traditional food for the whole team",
+    "They carried the camera",
+    "They paid for the project"
+   ],
+   "why": "Người dân sửa vị trí nhà, cửa hàng cho đúng trên bản đồ."
+  },
+  {
+   "q": "Why is it hard to do the same in other northern towns?",
+   "options": [
+    "It is very expensive to travel there",
+    "The people there don’t want any maps",
+    "There are no roads or houses",
+    "It is always dark"
+   ],
+   "why": "Đưa người và thiết bị qua vùng Bắc Cực rộng lớn rất tốn kém."
+  }
+ ]
 }

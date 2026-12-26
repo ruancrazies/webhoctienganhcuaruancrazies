@@ -186,5 +186,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does Kurt Fristrup worry about?",
+   "options": [
+    "People are learning to ignore natural sounds",
+    "Birds are singing too loudly near the cities",
+    "Parks are too quiet",
+    "Earphones are too expensive"
+   ],
+   "why": "Ông gọi đó là \"điếc do học\": ta tự tập bỏ qua âm thanh quanh mình."
+  },
+  {
+   "q": "What did the National Park Service find in all the parks?",
+   "options": [
+    "Noise from human activity",
+    "Too many wild animals",
+    "Dirty water",
+    "Broken microphones"
+   ],
+   "why": "Công viên nào cũng có tiếng máy bay, xe cộ, thuyền máy."
+  },
+  {
+   "q": "What can recordings of natural sounds do?",
+   "options": [
+    "Make people feel less stressed",
+    "Help people learn languages",
+    "Make people sleep badly",
+    "Improve people’s eyesight"
+   ],
+   "why": "Nghe tiếng thác, chim, gió giúp người ta bớt căng thẳng."
+  }
+ ]
 }

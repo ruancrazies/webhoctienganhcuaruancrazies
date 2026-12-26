@@ -193,5 +193,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What started the debate about Anitta?",
+   "options": [
+    "Photos in which her skin looks lighter",
+    "A song about the beaches of Rio de Janeiro",
+    "A fight with her music company",
+    "Her first concert in Europe"
+   ],
+   "why": "Hai bức ảnh trước và sau khi nổi tiếng cho thấy da cô sáng hơn."
+  },
+  {
+   "q": "What does the text say about Brazilian society?",
+   "options": [
+    "Skin colour and inequality are linked",
+    "Everyone earns the same",
+    "Most people are of Asian origin",
+    "Colour is never important"
+   ],
+   "why": "Người da trắng kiếm gấp đôi, cho thấy màu da gắn với bất bình đẳng."
+  },
+  {
+   "q": "What does her former colleague Maycon believe?",
+   "options": [
+    "It is only make-up, hair and clothes",
+    "She did it because of the money",
+    "She was unhappy with her music",
+    "Her skin has really changed"
+   ],
+   "why": "Anh nói cô không trắng hơn, chỉ là trang điểm, tóc và cách ăn mặc."
+  }
+ ]
 }

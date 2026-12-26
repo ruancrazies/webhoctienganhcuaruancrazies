@@ -188,5 +188,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How did the TV programme help Highclere Castle?",
+   "options": [
+    "It brought money for repairs",
+    "It gave the family new servants",
+    "It made the castle bigger",
+    "It closed the castle to visitors"
+   ],
+   "why": "Khách tham quan tăng gấp đôi nên có tiền sửa lâu đài."
+  },
+  {
+   "q": "What is Highclere Castle?",
+   "options": [
+    "The real house used in the programme",
+    "A hotel in London",
+    "A film studio in the US",
+    "A house that the actors bought"
+   ],
+   "why": "Đây là lâu đài thật nơi quay phim."
+  },
+  {
+   "q": "What do many foreign tourists in Britain want to see?",
+   "options": [
+    "Places from films and TV",
+    "Only shops and restaurants",
+    "Football matches",
+    "Banks"
+   ],
+   "why": "Gần nửa du khách nói muốn tới các địa điểm trong phim."
+  }
+ ]
 }

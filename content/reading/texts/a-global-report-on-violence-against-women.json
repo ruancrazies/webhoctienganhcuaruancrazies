@@ -159,5 +159,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Who is usually violent to women, according to the report?",
+   "options": [
+    "Their male partners",
+    "Strangers in the street",
+    "People at work",
+    "Doctors and nurses"
+   ],
+   "why": "Báo cáo nói bạo lực thường đến từ bạn đời nam."
+  },
+  {
+   "q": "What does the report say about rich countries?",
+   "options": [
+    "Many women there experience violence, too",
+    "They have no violence at home",
+    "They don’t collect any data",
+    "They have the highest levels in the world"
+   ],
+   "why": "Ở nước giàu, khoảng một phần ba phụ nữ vẫn bị bạo lực."
+  },
+  {
+   "q": "What does the WHO want doctors and nurses to learn?",
+   "options": [
+    "To recognize the signs of violence",
+    "To ask every woman the same questions",
+    "To call the police every time",
+    "To give women a new vaccine"
+   ],
+   "why": "WHO khuyên dạy nhân viên y tế nhận ra dấu hiệu bạo lực, chứ không hỏi tất cả phụ nữ."
+  }
+ ]
 }

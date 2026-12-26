@@ -186,5 +186,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What was the task in the experiment?",
+   "options": [
+    "To sit alone and think",
+    "To solve a maths problem",
+    "To read a boring book",
+    "To repair a machine"
+   ],
+   "why": "Người tham gia chỉ phải ngồi một mình và suy nghĩ."
+  },
+  {
+   "q": "What surprised the researchers most?",
+   "options": [
+    "Some people gave themselves electric shocks",
+    "Everyone fell asleep after a few minutes",
+    "Older people enjoyed the task",
+    "Nobody finished the experiment"
+   ],
+   "why": "Nhiều người thà tự giật điện còn hơn ngồi không."
+  },
+  {
+   "q": "What does Timothy Wilson think about phones and social media?",
+   "options": [
+    "They are popular because we hate doing nothing",
+    "They are the only reason why we can’t think any more",
+    "They make people more relaxed",
+    "They should be banned in schools"
+   ],
+   "why": "Ông cho rằng điện thoại không phải nguyên nhân, mà ta thích chúng vì ghét ngồi không."
+  }
+ ]
 }

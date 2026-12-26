@@ -177,5 +177,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What caused the explosion over Chelyabinsk?",
+   "options": [
+    "A meteorite",
+    "A plane crash",
+    "A gas pipe",
+    "A bomb"
+   ],
+   "why": "Một thiên thạch khoảng mười tấn vỡ ra trên bầu trời."
+  },
+  {
+   "q": "How were most people hurt?",
+   "options": [
+    "By flying glass",
+    "By fire",
+    "By falling trees",
+    "By cars"
+   ],
+   "why": "Sóng nổ làm vỡ hơn 100.000 mét vuông kính."
+  },
+  {
+   "q": "What did some people do a few hours later?",
+   "options": [
+    "They sold pieces of the meteorite online",
+    "They built a museum for the meteorite",
+    "They left Russia",
+    "They flew into space"
+   ],
+   "why": "Mảnh thiên thạch được rao bán trên mạng rất nhanh."
+  }
+ ]
 }

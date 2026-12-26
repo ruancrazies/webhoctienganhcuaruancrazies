@@ -173,5 +173,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What is unusual about Margaret Allen’s class?",
+   "options": [
+    "They stop for tea and cake",
+    "It is only for children",
+    "It takes place in water",
+    "They never use music"
+   ],
+   "why": "Giữa buổi tập cả lớp nghỉ uống trà."
+  },
+  {
+   "q": "How did she learn to teach fitness?",
+   "options": [
+    "She got ideas from videos",
+    "She went to a sports university",
+    "Her husband taught her",
+    "She was a professional dancer"
+   ],
+   "why": "Bà chưa từng được đào tạo, lấy ý tưởng từ băng hình của BBC."
+  },
+  {
+   "q": "What does Allen do in her free time?",
+   "options": [
+    "She writes poems",
+    "She paints houses",
+    "She plays football",
+    "She travels around the world"
+   ],
+   "why": "Bà bắt đầu làm thơ từ năm 80 tuổi."
+  }
+ ]
 }

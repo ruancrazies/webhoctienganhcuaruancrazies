@@ -137,5 +137,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What are the people on the beaches protesting against?",
+   "options": [
+    "The killing of sharks",
+    "Surfing competitions",
+    "New hotels",
+    "Fishing for turtles"
+   ],
+   "why": "Chính quyền Tây Úc cho bắt và giết cá mập dài hơn ba mét."
+  },
+  {
+   "q": "What is wrong with drumlines, according to critics?",
+   "options": [
+    "They also kill dolphins, turtles and small sharks",
+    "They are too expensive for the people of Australia",
+    "They make a loud noise",
+    "They only work in rivers"
+   ],
+   "why": "Móc câu không phân biệt loài nên giết cả con vật khác."
+  },
+  {
+   "q": "What is a better explanation for the rise in attacks?",
+   "options": [
+    "There are more people in the water",
+    "Sharks have become more intelligent",
+    "The water is dirtier",
+    "There are fewer boats"
+   ],
+   "why": "Dân số bang tăng nhanh nên nhiều người xuống biển hơn."
+  }
+ ]
 }

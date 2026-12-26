@@ -180,5 +180,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What often happens to people who escape poverty?",
+   "options": [
+    "Many of them become poor again",
+    "They move to rich countries",
+    "They never have problems again",
+    "They stop working"
+   ],
+   "why": "Bệnh tật, hạn hán, xung đột khiến nhiều người nghèo trở lại."
+  },
+  {
+   "q": "Who has been helped least, according to the report?",
+   "options": [
+    "People who are poor for many years",
+    "People just below the poverty line",
+    "People in China",
+    "People with good jobs"
+   ],
+   "why": "Tiến bộ ít tới được nhóm nghèo kinh niên."
+  },
+  {
+   "q": "What is one of the report’s three ideas?",
+   "options": [
+    "Better education from early childhood",
+    "Lower taxes for everyone who has a job",
+    "Fewer hospitals",
+    "Bigger armies"
+   ],
+   "why": "Ba ý là trợ giúp xã hội, giáo dục và tăng trưởng tới được người nghèo nhất."
+  }
+ ]
 }

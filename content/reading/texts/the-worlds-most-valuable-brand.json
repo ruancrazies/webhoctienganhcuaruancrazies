@@ -194,5 +194,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Which brand is the most valuable in the report?",
+   "options": [
+    "Apple",
+    "Coca-Cola",
+    "Google",
+    "Nokia"
+   ],
+   "why": "Thương hiệu Apple được định giá gần 119 tỉ đô."
+  },
+  {
+   "q": "Why does the apple in the logo have a bite in it?",
+   "options": [
+    "So that it doesn’t look like a cherry",
+    "Because Steve Jobs was hungry",
+    "Because it looks like a letter",
+    "To show that apples are healthy"
+   ],
+   "why": "Thiếu vết cắn, người ta có thể tưởng là quả anh đào."
+  },
+  {
+   "q": "Why do customers have more control over brands now?",
+   "options": [
+    "They can write comments on social media",
+    "They own the companies and choose the managers",
+    "They design the logos",
+    "They can choose the prices"
+   ],
+   "why": "Khách hàng nhận xét công khai trên mạng xã hội như Twitter."
+  }
+ ]
 }

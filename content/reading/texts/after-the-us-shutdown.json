@@ -173,5 +173,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What happened during the shutdown?",
+   "options": [
+    "Many government employees didn’t work",
+    "All the banks and shops were closed for weeks",
+    "The president left Washington",
+    "People had to pay more tax"
+   ],
+   "why": "Hàng trăm nghìn nhân viên liên bang nghỉ việc trong 16 ngày."
+  },
+  {
+   "q": "Why did the crisis start?",
+   "options": [
+    "Some Republicans were against Obama’s healthcare reforms",
+    "The World Bank asked America to pay back all its money",
+    "There was a big storm",
+    "Obama wanted to stop healthcare"
+   ],
+   "why": "Phe bảo thủ Cộng hòa không đồng ý cải cách y tế của Obama."
+  },
+  {
+   "q": "Who did most people blame for the crisis?",
+   "options": [
+    "The Republicans",
+    "The IMF",
+    "The Democrats",
+    "The media"
+   ],
+   "why": "Đa số người dân đổ lỗi cho đảng Cộng hòa."
+  }
+ ]
 }

@@ -183,5 +183,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is fish important for people with HIV?",
+   "options": [
+    "They need a lot of protein to stay healthy",
+    "It is the only food that they are allowed to eat",
+    "It replaces their medicine",
+    "It is the most expensive food"
+   ],
+   "why": "Người có HIV cần nhiều đạm hơn, thuốc mà không có thức ăn thì rất hại."
+  },
+  {
+   "q": "Where did Pate K Chon get the idea?",
+   "options": [
+    "From a film about a fish farm in Thailand",
+    "From a book that her doctor gave her many years ago",
+    "From a book by John Sheehy",
+    "From the government"
+   ],
+   "why": "Bà xem phim về một trại cá ở Thái Lan."
+  },
+  {
+   "q": "How do the workers use the fish?",
+   "options": [
+    "They eat it and sell it",
+    "They give it to tourists",
+    "They keep it as pets",
+    "They send it to Thailand"
+   ],
+   "why": "Họ ăn một phần, phần còn lại bán ở chợ lấy tiền mua đồ khác."
+  }
+ ]
 }

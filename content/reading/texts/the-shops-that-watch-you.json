@@ -182,5 +182,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why do shops use the new cameras?",
+   "options": [
+    "To learn about customers’ habits",
+    "To make films",
+    "To check the weather",
+    "To help people find their children"
+   ],
+   "why": "Họ muốn biết tuổi, giới tính và thói quen mua sắm."
+  },
+  {
+   "q": "What does Hoxton Analytics look at?",
+   "options": [
+    "People’s shoes",
+    "People’s phones",
+    "People’s eyes",
+    "People’s bags"
+   ],
+   "why": "Hệ thống đoán giới tính từ kiểu và cỡ giày."
+  },
+  {
+   "q": "Who is less worried about this technology?",
+   "options": [
+    "Young people",
+    "People over 55",
+    "Shop workers",
+    "Nobody"
+   ],
+   "why": "Người lớn lên cùng mua sắm trực tuyến ít thấy khó chịu hơn."
+  }
+ ]
 }

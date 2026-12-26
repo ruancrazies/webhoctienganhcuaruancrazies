@@ -131,5 +131,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What does the new survey show?",
+   "options": [
+    "There are more tigers in Nepal than before",
+    "Tigers have disappeared from Nepal",
+    "There are more tigers in Nepal than in India",
+    "Tigers have moved to Tibet"
+   ],
+   "why": "Số hổ hoang dã ở Nepal tăng 63,6% trong năm năm."
+  },
+  {
+   "q": "Why do gangs kill tigers?",
+   "options": [
+    "To sell their skins and bones",
+    "To protect their farms and children",
+    "To eat the meat",
+    "To give them to zoos"
+   ],
+   "why": "Da hổ bán cho người giàu, xương dùng trong y học cổ truyền Trung Quốc."
+  },
+  {
+   "q": "What do the villagers want?",
+   "options": [
+    "Better protection from tigers",
+    "More tourists",
+    "More tigers in the villages",
+    "A new zoo"
+   ],
+   "why": "Hổ tăng thì số vụ tấn công người cũng tăng."
+  }
+ ]
 }

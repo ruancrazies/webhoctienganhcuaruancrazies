@@ -162,5 +162,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did people leave BlackBerry Messenger?",
+   "options": [
+    "There are many other free apps",
+    "It became illegal in many countries",
+    "It was too popular",
+    "It only worked in Canada"
+   ],
+   "why": "WhatsApp, Kik và nhiều ứng dụng khác miễn phí, chạy trên mọi máy."
+  },
+  {
+   "q": "What could BBM not do?",
+   "options": [
+    "Make video calls",
+    "Send messages",
+    "Reach many people at once",
+    "Work on an iPhone"
+   ],
+   "why": "Skype và Viber có gọi thoại, gọi hình, còn BBM thì không."
+  },
+  {
+   "q": "How does Bennett see Facebook?",
+   "options": [
+    "It is for older people",
+    "It is the newest app",
+    "It is too expensive",
+    "It is better than Instagram"
+   ],
+   "why": "Cậu nói \"Instagram là Facebook không có phụ huynh\"."
+  }
+ ]
 }

@@ -152,5 +152,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why is Scarlett Johansson suing the writer?",
+   "options": [
+    "He used her name in his book without permission",
+    "He copied the story of one of her films",
+    "He didn’t give her flowers",
+    "He refused to sell the book"
+   ],
+   "why": "Luật sư nói cuốn tiểu thuyết dùng tên cô trái phép."
+  },
+  {
+   "q": "Who is the woman in the novel?",
+   "options": [
+    "A model who looks like Johansson",
+    "Johansson’s younger sister",
+    "A lawyer from New York",
+    "The writer’s wife"
+   ],
+   "why": "Đó là một người mẫu Pháp giống hệt Johansson."
+  },
+  {
+   "q": "How did Delacourt feel about the legal action?",
+   "options": [
+    "Surprised and sad",
+    "Very happy",
+    "Afraid to leave France",
+    "Not interested"
+   ],
+   "why": "Ông nói mình \"không thốt nên lời\", tưởng cô sẽ gửi hoa cảm ơn."
+  }
+ ]
 }

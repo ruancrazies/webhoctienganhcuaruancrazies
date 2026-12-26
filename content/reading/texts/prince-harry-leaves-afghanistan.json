@@ -174,5 +174,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What was Harry’s job in Afghanistan?",
+   "options": [
+    "He worked in an army helicopter",
+    "He was a journalist for a newspaper",
+    "He was a doctor",
+    "He trained horses"
+   ],
+   "why": "Anh là phi công phụ kiêm xạ thủ trên trực thăng Apache."
+  },
+  {
+   "q": "How does Harry feel about the media?",
+   "options": [
+    "He is angry about what they write",
+    "He enjoys talking to them",
+    "He never reads their stories",
+    "He wants to work for them"
+   ],
+   "why": "Anh vẫn đọc các bài viết về mình và thấy bực."
+  },
+  {
+   "q": "Why does Harry like being in the army?",
+   "options": [
+    "He can be like everyone else",
+    "He can sleep late",
+    "He can wear a crown",
+    "He can be near photographers"
+   ],
+   "why": "Ai cũng mặc đồng phục như nhau nên anh quên mình là hoàng tử."
+  }
+ ]
 }

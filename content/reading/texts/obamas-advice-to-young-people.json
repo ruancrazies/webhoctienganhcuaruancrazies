@@ -195,5 +195,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Obama tell the young people?",
+   "options": [
+    "To believe that they can change things",
+    "To stop using Twitter and the internet",
+    "To move to the United States",
+    "To forget about politics"
+   ],
+   "why": "Ông khuyên họ bỏ thái độ bi quan, tin rằng tiến bộ là có thể."
+  },
+  {
+   "q": "Who should young people talk to, in his opinion?",
+   "options": [
+    "People who have different political ideas",
+    "Only people from their own country and city",
+    "Only their teachers",
+    "People who always agree with them"
+   ],
+   "why": "Nói chuyện với người khác quan điểm giúp ta học cách thỏa hiệp."
+  },
+  {
+   "q": "What was Obama proud of?",
+   "options": [
+    "His healthcare reforms",
+    "His golf skills",
+    "His visits to Germany",
+    "His work as a teacher"
+   ],
+   "why": "Ông tự hào về cải cách y tế và việc xử lý khủng hoảng tài chính."
+  }
+ ]
 }

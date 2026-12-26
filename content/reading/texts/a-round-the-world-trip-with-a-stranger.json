@@ -125,5 +125,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "Why did Jordan Axani look for another Elizabeth Gallagher?",
+   "options": [
+    "He couldn’t change the name on the ticket",
+    "He wanted a new girlfriend with that name",
+    "He was making a film about names",
+    "His sister had the same name"
+   ],
+   "why": "Anh chia tay bạn gái mà vé không đổi tên được."
+  },
+  {
+   "q": "What was their relationship after the trip?",
+   "options": [
+    "They were good friends",
+    "They were in love",
+    "They were business partners",
+    "They never spoke again"
+   ],
+   "why": "Anh nói họ như anh em, không phải tình yêu."
+  },
+  {
+   "q": "What does Axani’s charity want to do?",
+   "options": [
+    "Give trips to people who have suffered",
+    "Teach people how to travel alone",
+    "Help people find old friends",
+    "Sell cheap air tickets"
+   ],
+   "why": "Quỹ muốn tặng chuyến đi cho nạn nhân của bạo hành, ung thư và chiến tranh."
+  }
+ ]
 }

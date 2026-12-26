@@ -1,0 +1,117 @@
+{
+ "slug": "annas-new-school",
+ "title": "Anna’s new school",
+ "topic": "society",
+ "levels": {
+  "a1": {
+   "words": 105,
+   "paras": [
+    "Anna is ten years old. Today is her first day at a new school.",
+    "The school is big and the students are noisy. Anna is shy. She sits near the window.",
+    "A girl sits next to her. “Hello, I’m Mai,” the girl says. “What’s your name?”",
+    "“I’m Anna,” she says.",
+    "Mai has a red bag and a small blue book. She likes drawing. Anna likes drawing, too!",
+    "At lunch, they sit together. Mai has rice and fish. Anna has bread and an apple. They share the apple.",
+    "After school, Anna’s mother asks, “How is your new school?”",
+    "“It’s good,” Anna says. “I have a friend.”"
+   ],
+   "vocab": [
+    {
+     "key": "year:n:1",
+     "form": "years"
+    },
+    {
+     "key": "school:n:1",
+     "form": "school"
+    },
+    {
+     "key": "student:n:1",
+     "form": "students"
+    },
+    {
+     "key": "noisy:adj:1",
+     "form": "noisy"
+    },
+    {
+     "key": "girl:n:1",
+     "form": "girl"
+    },
+    {
+     "key": "small:adj:1",
+     "form": "small"
+    },
+    {
+     "key": "drawing:n:1",
+     "form": "drawing"
+    },
+    {
+     "key": "lunch:n:1",
+     "form": "lunch"
+    },
+    {
+     "key": "rice:n:1",
+     "form": "rice"
+    },
+    {
+     "key": "bread:n:1",
+     "form": "bread"
+    }
+   ]
+  },
+  "a2": {
+   "words": 189,
+   "paras": [
+    "Anna was ten years old when her family moved to a new city. Her father had a new job there, so Anna had to change schools.",
+    "On the first morning, she didn’t want to get up. “Nobody knows me there,” she told her mother. “And you don’t know them,” her mother said. “But that can change in one day.”",
+    "The new school was bigger than her old school, and the students were very noisy. Anna was shy, so she chose a desk near the window and looked outside.",
+    "Then a girl with a red bag sat down next to her. Her name was Mai. She opened a small blue book, and it was full of drawings of birds and cats.",
+    "“Did you draw these?” Anna asked. “They’re beautiful!”",
+    "Mai smiled. “Yes. Do you like drawing, too?”",
+    "Anna took out her own book. It was full of drawings of horses. At lunch, the two girls sat together, shared an apple and talked about animals.",
+    "When Anna came home, her mother asked about her day. “It was better than I thought,” Anna said. “Can Mai come to our house on Saturday?”"
+   ],
+   "vocab": [
+    {
+     "key": "noisy:adj:1",
+     "form": "noisy"
+    },
+    {
+     "key": "drawing:n:1",
+     "form": "drawings"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "Why is this day special for Anna?",
+   "options": [
+    "It is her first day at a new school",
+    "It is her birthday and she has a party",
+    "It is the last day of school",
+    "She gets a new bag"
+   ],
+   "why": "Hôm nay là ngày đầu Anna học ở trường mới."
+  },
+  {
+   "q": "What do Anna and Mai both like?",
+   "options": [
+    "Drawing",
+    "Singing",
+    "Swimming",
+    "Cooking"
+   ],
+   "why": "Cả hai đều thích vẽ nên nhanh chóng làm bạn."
+  },
+  {
+   "q": "What do the girls share at lunch?",
+   "options": [
+    "An apple",
+    "Rice and fish",
+    "A cake",
+    "A book"
+   ],
+   "why": "Hai bạn chia nhau quả táo."
+  }
+ ]
+}

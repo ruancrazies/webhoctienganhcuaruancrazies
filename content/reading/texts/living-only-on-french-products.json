@@ -189,5 +189,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What was Benjamin Carle’s experiment?",
+   "options": [
+    "To live only with things made in France",
+    "To live for a year without any money at all",
+    "To eat only bread and cheese",
+    "To travel around France on foot"
+   ],
+   "why": "Anh sống mười tháng chỉ với hàng Pháp."
+  },
+  {
+   "q": "What shocked him at the beginning?",
+   "options": [
+    "Very few things in his flat were French",
+    "The food in France was terrible and expensive",
+    "His girlfriend was not French",
+    "He couldn’t speak French well"
+   ],
+   "why": "Chỉ 4,5% đồ trong nhà được làm ở Pháp."
+  },
+  {
+   "q": "What did he learn?",
+   "options": [
+    "It isn’t possible to be 100% French with new technology",
+    "French products are always cheaper than products from China",
+    "Everyone should stop buying things",
+    "Phones are easy to make in France"
+   ],
+   "why": "Anh kết luận không thể hoàn toàn 100%, nhất là đồ công nghệ."
+  }
+ ]
 }

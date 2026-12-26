@@ -170,5 +170,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How has the idea of sleep changed?",
+   "options": [
+    "It is now fashionable to sleep well",
+    "People think sleep is for lazy people",
+    "Nobody talks about sleep now",
+    "Sleep has become illegal at work"
+   ],
+   "why": "Trước đây ngủ ít là dấu hiệu bận rộn, quan trọng."
+  },
+  {
+   "q": "How do businesses use this?",
+   "options": [
+    "They sell expensive things for better sleep",
+    "They ask their workers to sleep less at night",
+    "They close at night",
+    "They give everyone a free bed"
+   ],
+   "why": "Khách sạn, nệm cảm biến, mặt nạ ngủ đều có giá cao."
+  },
+  {
+   "q": "Who often sleeps badly?",
+   "options": [
+    "Poor people",
+    "Rich white women",
+    "People who buy sleeping masks",
+    "Hotel guests"
+   ],
+   "why": "Lo an toàn, thiếu ăn, làm ca thất thường khiến người nghèo khó ngủ."
+  }
+ ]
 }

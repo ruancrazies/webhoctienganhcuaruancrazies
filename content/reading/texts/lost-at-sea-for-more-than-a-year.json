@@ -171,5 +171,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "How did José Ivan say he survived?",
+   "options": [
+    "He ate turtles and birds",
+    "He had a lot of food on the boat",
+    "Other ships gave him food",
+    "He found an island with fruit"
+   ],
+   "why": "Trên thuyền không có đồ câu, anh bắt rùa và chim để ăn."
+  },
+  {
+   "q": "What is most dangerous for people lost at sea?",
+   "options": [
+    "Cold and no drinking water",
+    "Loud noises from ships",
+    "Too much sleep",
+    "Small fish"
+   ],
+   "why": "Lạnh và thiếu nước ngọt là hai mối nguy chính."
+  },
+  {
+   "q": "What does Cliff Downing think about the story?",
+   "options": [
+    "He isn’t sure that it is true",
+    "He is sure that it is true",
+    "He has heard it many times",
+    "He thinks it is funny"
+   ],
+   "why": "Ông thấy khó tin vì có vô số nguy hiểm ngoài biển."
+  }
+ ]
 }

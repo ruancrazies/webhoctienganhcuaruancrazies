@@ -166,5 +166,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What will change on cigarette packs in the EU?",
+   "options": [
+    "The health warnings will be bigger",
+    "The price will be lower than before",
+    "The packs will be smaller",
+    "The warnings will disappear"
+   ],
+   "why": "Cảnh báo sẽ phủ khoảng 65% bao thuốc."
+  },
+  {
+   "q": "Which cigarettes will be banned?",
+   "options": [
+    "Menthol cigarettes",
+    "Electronic cigarettes",
+    "Imported cigarettes",
+    "Long cigarettes"
+   ],
+   "why": "EU cấm thuốc lá bạc hà và các vị khác."
+  },
+  {
+   "q": "What did the UK Department of Health want for e-cigarettes?",
+   "options": [
+    "To regulate them like medicines",
+    "To give them to children",
+    "To make them free",
+    "To stop selling them on Sundays"
+   ],
+   "why": "Bộ Y tế Anh thất vọng vì chúng không bị quản lý như thuốc chữa bệnh."
+  }
+ ]
 }

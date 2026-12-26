@@ -1,0 +1,124 @@
+{
+ "slug": "a-game-of-chess",
+ "title": "A game of chess",
+ "topic": "sport",
+ "levels": {
+  "a1": {
+   "words": 95,
+   "paras": [
+    "Chess is a very old game. Two people play it. One person has white pieces, and one person has black pieces.",
+    "There are 64 squares on the board. Each player has 16 pieces. The white player always starts.",
+    "The most important piece is the king. The queen is the strongest piece.",
+    "Do you need to be strong or fast? No. You need to think.",
+    "Some games are very short. Some games take many hours.",
+    "You can play with your grandfather, with a friend or with a computer. But be careful: the computer is very good!"
+   ],
+   "vocab": [
+    {
+     "key": "game:n:1",
+     "form": "game"
+    },
+    {
+     "key": "people:n:1",
+     "form": "people"
+    },
+    {
+     "key": "person:n:1",
+     "form": "person"
+    },
+    {
+     "key": "player:n:1",
+     "form": "player"
+    },
+    {
+     "key": "important:adj:1",
+     "form": "important"
+    },
+    {
+     "key": "piece:n:1",
+     "form": "piece"
+    },
+    {
+     "key": "king:n:1",
+     "form": "king"
+    },
+    {
+     "key": "queen:n:1",
+     "form": "queen"
+    },
+    {
+     "key": "strong:adj:1",
+     "form": "strongest"
+    },
+    {
+     "key": "think:v:1",
+     "form": "think"
+    }
+   ]
+  },
+  "a2": {
+   "words": 196,
+   "paras": [
+    "Is chess a sport? Nobody runs, and nobody gets dirty. But players train for hours every day, and a long game can make them very tired. The International Olympic Committee says that it is a sport.",
+    "Chess is about 1,500 years old. The first form of the game probably came from India. From there, it travelled to Persia and then to Europe, and the rules changed on the way.",
+    "The rules are not difficult to learn. Each player has 16 pieces on a board with 64 squares. The pieces move in different ways. The queen is the strongest, but the king is the most important. When your king is under attack and cannot escape, you lose. This is called “checkmate”.",
+    "In 1997, something happened that surprised the world. A computer called Deep Blue won a match against Garry Kasparov, the world champion. Some people thought that this was the end of chess. Why play a game when a machine can do it better?",
+    "But the opposite happened. Today, millions of people play chess online, and they use computers to learn from their mistakes. We still run races, too, and cars are much faster than we are."
+   ],
+   "vocab": [
+    {
+     "key": "queen:n:1",
+     "form": "queen"
+    },
+    {
+     "key": "lose:v:1",
+     "form": "lose"
+    },
+    {
+     "key": "champion:n:1",
+     "form": "champion"
+    },
+    {
+     "key": "millions:n:1",
+     "form": "millions"
+    },
+    {
+     "key": "mistake:n:1",
+     "form": "mistakes"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "How many pieces does each player have?",
+   "options": [
+    "16",
+    "8",
+    "32",
+    "64"
+   ],
+   "why": "Mỗi người có 16 quân, còn bàn cờ có 64 ô."
+  },
+  {
+   "q": "Which piece is the most important?",
+   "options": [
+    "The king",
+    "The queen",
+    "The first piece",
+    "The smallest piece"
+   ],
+   "why": "Hậu mạnh nhất nhưng vua mới quan trọng nhất."
+  },
+  {
+   "q": "What does the text say about computers?",
+   "options": [
+    "They play chess very well",
+    "They can’t play chess",
+    "They always lose",
+    "They don’t know the rules"
+   ],
+   "why": "Máy tính chơi cờ rất giỏi, cả hai bản bài đọc đều nhắc tới."
+  }
+ ]
+}

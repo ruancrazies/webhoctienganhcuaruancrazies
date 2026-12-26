@@ -1,4 +1,4 @@
-import { READ_LEVELS, buildCloze, isHeading, isReadLevel, lemmaCandidates, levelForCefr, availableLevel, normalizeForm, type CatalogEntry, type ReadCloze, type ReadLevel, type ReadText } from "../../core/reading";
+import { READ_LEVELS, buildChecks, buildCloze, isStarter, isHeading, isReadLevel, lemmaCandidates, levelForCefr, availableLevel, normalizeForm, type CatalogEntry, type ReadCheck, type ReadCloze, type ReadLevel, type ReadText } from "../../core/reading";
 import { learnState } from "../../core/srs";
 import { dayNo } from "../../core/streak";
 import type { Word } from "../../core/types";
@@ -6,8 +6,8 @@ import type { ReadDoneRequest, ReadLookupQuery, ReadLookupResponse, ReadWord } f
 import { ServiceError } from "../errors";
 import { HOUR, MINUTE, READ_DONE_PER_HOUR, READ_LOOKUP_PER_MINUTE } from "../limits";
 import { hitRateLimit } from "../ratelimit";
-import { catalog, catalogEntry, loadArticle } from "../readingLibrary";
-import { progressFor, readMarks, saveRead, wordsByEn, wordsByKeys, type ReadMark } from "../repo";
+import { catalog, catalogEntry, examplesFromReading, loadArticle } from "../readingLibrary";
+import { progressFor, readMarks, saveRead, sentencesFor, wordsByEn, wordsByKeys, type ReadMark } from "../repo";
 import { logActivity } from "./activity";
 import { nowOf, type Ctx } from "./ctx";
 import { currentStudyLevel, getLevelStatuses } from "./levels";
@@ -36,12 +36,14 @@ export async function getReadingLibrary(userId: string, wantLevel?: string, ctx:
   const rows = catalog.map((c) => ({ ...c, done: done.get(c.slug) ?? [] }));
   // Bước nhảy nguyên tố để hai ngày liền nhau không ra hai bài cạnh nhau trong bảng chữ cái.
   // Bài đã đọc thì lấy bài chưa đọc kế tiếp, nên đọc xong một bài KHÁC không làm đổi bài hôm nay.
-  const start = (dayNo(nowOf(ctx)) * 73) % rows.length;
-  const today = [...rows.slice(start), ...rows.slice(0, start)].find((r) => r.done.length === 0) ?? rows[start];
+  const level = isReadLevel(wantLevel) ? wantLevel : levelForCefr(cefr!);
+  const pool = rows.filter((r) => READ_LEVELS.some((l) => isStarter(l) === isStarter(level) && r.words[l] !== undefined));
+  const start = (dayNo(nowOf(ctx)) * 73) % pool.length;
+  const today = [...pool.slice(start), ...pool.slice(0, start)].find((r) => r.done.length === 0) ?? pool[start];
   const texts = loadArticle(today.slug)?.levels ?? {};
   const leads: ReadingLibrary["leads"] = {};
   for (const l of READ_LEVELS) leads[l] = texts[l]?.paras.find((p) => !isHeading(p));
-  return { rows, level: isReadLevel(wantLevel) ? wantLevel : levelForCefr(cefr!), today, leads };
+  return { rows, level, today, leads };
 }
 
 async function toReadWords(userId: string, words: Word[]): Promise<ReadWord[]> {
@@ -59,6 +61,7 @@ export type ArticleView = {
   level: ReadLevel;
   paras: string[];
   vocab: (ReadWord & { form: string })[];
+  checks: ReadCheck[];
   cloze: ReadCloze[];
   done: ReadLevel[];
   next: CatalogEntry | null;
@@ -84,9 +87,11 @@ export async function getReadingArticle(userId: string, slug: string, wantLevel?
   const read = new Set(marks.map((m) => m.article));
   const at = catalog.indexOf(entry);
   const after = [...catalog.slice(at + 1), ...catalog.slice(0, at)];
-  const next = after.find((c) => c.topic === entry.topic && !read.has(c.slug)) ?? after.find((c) => !read.has(c.slug)) ?? null;
+  const unread = after.filter((c) => !read.has(c.slug));
+  const fits = unread.filter((c) => isStarter(availableLevel(c.words, level)) === isStarter(level)); // đang ở A1/A2 thì không đẩy sang bài báo B1
+  const next = fits.find((c) => c.topic === entry.topic) ?? fits[0] ?? unread[0] ?? null;
 
-  return { entry, level, paras: text.paras, vocab, cloze: buildCloze(text, Math.random), done: marks.filter((m) => m.article === slug).map((m) => m.level), next };
+  return { entry, level, paras: text.paras, vocab, checks: buildChecks(article.questions, Math.random), cloze: buildCloze(text, Math.random), done: marks.filter((m) => m.article === slug).map((m) => m.level), next };
 }
 
 /** Tra một từ bấm trong bài: đúng dạng gặp trước, rồi tới dạng gốc (studies → study). Không thấy thì trả danh sách rỗng. */
@@ -97,7 +102,14 @@ export async function lookupWord(q: ReadLookupQuery, userId: string): Promise<Re
   const forms = lemmaCandidates(q.w);
   const rank = new Map(forms.map((f, i) => [f, i]));
   const words = (await wordsByEn(forms)).sort((a, b) => rank.get(a.en)! - rank.get(b.en)!).slice(0, MAX_SENSES);
-  return { form: normalizeForm(q.w), words: await toReadWords(userId, words) };
+  const [cards, sentences] = await Promise.all([toReadWords(userId, words), sentencesFor(words.map((w) => w.id), 1)]);
+  return {
+    form: normalizeForm(q.w),
+    words: cards.map((c, i) => {
+      const s = sentences[c.wordId]?.[0];
+      return { ...c, example: s ? { en: s.en, vi: s.vi } : examplesFromReading(words[i].key, q.in)[0] };
+    }),
+  };
 }
 
 export async function markRead(req: ReadDoneRequest, userId: string): Promise<{ ok: true }> {

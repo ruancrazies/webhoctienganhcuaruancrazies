@@ -174,5 +174,37 @@
     }
    ]
   }
- }
+ },
+ "questions": [
+  {
+   "q": "What did Felix Baumgartner do?",
+   "options": [
+    "He jumped from a balloon at the edge of space",
+    "He flew a small plane all the way around the world",
+    "He walked on the moon",
+    "He climbed the highest mountain"
+   ],
+   "why": "Anh nhảy từ độ cao khoảng 24 dặm xuống New Mexico."
+  },
+  {
+   "q": "What was special about his speed?",
+   "options": [
+    "He fell faster than sound",
+    "He fell slower than expected",
+    "He flew at the speed of light",
+    "He never moved"
+   ],
+   "why": "Anh là người nhảy dù đầu tiên vượt tường âm thanh."
+  },
+  {
+   "q": "Why did he need a special suit?",
+   "options": [
+    "To protect his body from changes in pressure",
+    "To look good in front of the TV cameras",
+    "To make him heavier",
+    "To keep his phone safe"
+   ],
+   "why": "Không có bộ đồ, máu sẽ sôi và phổi sẽ vỡ."
+  }
+ ]
 }

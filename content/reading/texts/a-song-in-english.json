@@ -1,0 +1,117 @@
+{
+ "slug": "a-song-in-english",
+ "title": "A song in English",
+ "topic": "culture",
+ "levels": {
+  "a1": {
+   "words": 85,
+   "paras": [
+    "Minh wants to learn English. But he does not like his big grammar book. It is boring.",
+    "Minh likes music. He finds an English song. It is slow and easy.",
+    "On Monday, he listens to the song. He knows only five words.",
+    "On Tuesday, he reads the words and listens again. On Wednesday, he sings in the shower. His sister closes the door!",
+    "On Sunday, he knows all the words. He can sing the song without the paper.",
+    "Now Minh learns one song every week."
+   ],
+   "vocab": [
+    {
+     "key": "wants:v:1",
+     "form": "wants"
+    },
+    {
+     "key": "learn:v:1",
+     "form": "learn"
+    },
+    {
+     "key": "does:v:1",
+     "form": "does"
+    },
+    {
+     "key": "grammar:n:1",
+     "form": "grammar"
+    },
+    {
+     "key": "boring:adj:1",
+     "form": "boring"
+    },
+    {
+     "key": "music:n:1",
+     "form": "music"
+    },
+    {
+     "key": "song:n:1",
+     "form": "song"
+    },
+    {
+     "key": "easy:adj:1",
+     "form": "easy"
+    },
+    {
+     "key": "knows:v:1",
+     "form": "knows"
+    },
+    {
+     "key": "word:n:1",
+     "form": "words"
+    }
+   ]
+  },
+  "a2": {
+   "words": 205,
+   "paras": [
+    "Minh had an English test every Friday, and he usually got bad marks. He read the same page in his grammar book again and again, but the words didn’t stay in his head.",
+    "One evening, he heard an English song on the radio. The next morning, he was still singing it, but he didn’t know what the words meant. That gave him an idea.",
+    "He found the words of the song online and wrote them in his notebook. He looked up the new words and drew small pictures next to them. Then he listened to the song on the bus, in the kitchen and in the shower. “Please choose another song!” his sister shouted through the door.",
+    "After one week, he knew every word. He also noticed something else. His pronunciation was better, because he was copying the singer.",
+    "Songs are not perfect teachers. Singers often use slang, and sometimes they break grammar rules because it sounds good. So Minh still opens his grammar book, but now he opens it with a smile. When he meets a rule, he tries to find it in a song.",
+    "Last Friday, he got eight out of ten. His teacher asked how he did it. “I sang,” said Minh."
+   ],
+   "vocab": [
+    {
+     "key": "marks:n:1",
+     "form": "marks"
+    },
+    {
+     "key": "pronunciation:n:1",
+     "form": "pronunciation"
+    },
+    {
+     "key": "sounds:n:1",
+     "form": "sounds"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "What does Minh use to learn English?",
+   "options": [
+    "A song",
+    "A film",
+    "A game",
+    "A newspaper"
+   ],
+   "why": "Minh học từ mới qua một bài hát tiếng Anh."
+  },
+  {
+   "q": "Where does Minh sing?",
+   "options": [
+    "In the shower",
+    "In a park",
+    "On a stage",
+    "In a shop"
+   ],
+   "why": "Minh hát trong phòng tắm khiến em gái phải đóng cửa hoặc kêu lên."
+  },
+  {
+   "q": "What happens after about a week?",
+   "options": [
+    "He knows all the words of the song",
+    "He forgets most of the words again",
+    "He buys a guitar",
+    "He stops learning English"
+   ],
+   "why": "Sau khoảng một tuần, Minh thuộc hết lời bài hát."
+  }
+ ]
+}
