@@ -19,3 +19,4 @@ export { getMyEvents, claimEventTask, recordEventProgress, eventNames, listAdmin
 export type { EventView, MyEvents, ClaimEventResult, AdminEventRow, AdminEventView, RewardOption } from "./seasonEvents";
 export { equipCosmetic, getCollection, getMyLook, pollCosmetics, publicLooks, usableThemeOptions, countUnseen } from "./cosmetics";
 export type { Collection, CollectionItem, PollResult } from "./cosmetics";
+export { getReadingLibrary, getReadingArticle, lookupWord, markRead } from "./reading";

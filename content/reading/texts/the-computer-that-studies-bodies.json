@@ -1,0 +1,213 @@
+{
+ "slug": "the-computer-that-studies-bodies",
+ "title": "The computer that studies bodies",
+ "topic": "science",
+ "levels": {
+  "easy": {
+   "words": 375,
+   "paras": [
+    "A new computer-assisted autopsy system is becoming more and more popular in European hospitals. Its inventor says that the system could mean that now there will be no such thing as a 'perfect murder'.",
+    "The method, called 'Virtopsy', is being used at some forensic medical institutes in Europe. It was invented by a group of scientists at the University of Zurich. Instead of cutting the chest, like in a traditional autopsy, pathologists are now able to examine the dead body in 3-D via computer screens.",
+    "Michael Thali, the Director of Zurich’s Institute for Forensic Medicine in Europe, and one of the inventors of Virtopsy, said it could completely change criminal investigations. “Basically there will be no such thing as the perfect murder any more because a virtual autopsy allows you to find every piece of evidence,” he said.",
+    "“In order to analyze the colour of the blood, the thickness of body fluids or smells, we’ll need to use traditional autopsy methods,” said Lars Oesterhelweg, Deputy Director of the Institute of Forensic Medicine at the Charité Hospital in Berlin, which is using a version of the Virtopsy.",
+    "Virtopsies use powerful machines. Together, the machines are called a 'Virtobot'. Virtopsies can find injuries that are not seen during a traditional autopsy, as well as air pockets, heart attacks and even cancer.",
+    "“The Virtopsy could replace the autopsy one day,” said Richard Dirndorfer, one of the first people to use DNA analysis in criminology. “I think we’ll see it happen slowly, just like DNA analysis slowly replaced blood group analysis”.",
+    "The method allows doctors to see deep inside dead bodies. It can see things that cannot be found during traditional autopsies.",
+    "Criminologists from around the world have been travelling to Switzerland over the past few years to see the new method. Forensic scientists and pathologists think the method can be used together with the traditional autopsy.",
+    "He added that the new method was very helpful in re-examining cases where the cause of death was unclear. “It means that investigations can be re-examined and we can try again to find the murderer,” he said.",
+    "Scientists said that relatives of the dead prefer the Virtopsy method because, during a traditional autopsy, scientists have to cut and damage the dead body."
+   ],
+   "vocab": [
+    {
+     "key": "inventor:n:1",
+     "form": "inventor"
+    },
+    {
+     "key": "pathologist:n:1",
+     "form": "pathologists"
+    },
+    {
+     "key": "able:adj:1",
+     "form": "able"
+    },
+    {
+     "key": "examine:v:1",
+     "form": "examine"
+    },
+    {
+     "key": "completely:adv:1",
+     "form": "completely"
+    },
+    {
+     "key": "investigation:n:1",
+     "form": "investigations"
+    },
+    {
+     "key": "virtual:adj:1",
+     "form": "virtual"
+    },
+    {
+     "key": "analyze:v:1",
+     "form": "analyze"
+    },
+    {
+     "key": "thickness:n:1",
+     "form": "thickness"
+    },
+    {
+     "key": "fluids:n:1",
+     "form": "fluids"
+    }
+   ]
+  },
+  "medium": {
+   "words": 513,
+   "paras": [
+    "A new, high-tech computer-assisted autopsy system is becoming more and more popular in European hospitals. Its inventor has said the technique could eventually mean there is no such thing as a ‘perfect murder’.",
+    "The method, called ‘Virtopsy’, is now being used at some forensic medical institutes in Europe, after it was pioneered by a group of scientists at the University of Zurich. A traditional autopsy begins by using a knife to make a Y-shaped cut in the chest. But now pathologists are able to examine the dead body in 3-D via computer screens.",
+    "Michael Thali, the Director of Zurich’s Institute for Forensic Medicine in Europe, and one of the inventors of Virtopsy, said it had the potential to revolutionize criminal investigations. “Basically there will be no such thing as the perfect murder any more because a virtual autopsy allows you to find every piece of evidence,” he said.",
+    "Virtopsies combine the images from high-powered magnetic resonance imaging (MRI), computed tomography (CT) and surface scans of dead bodies. Combined, the machines are referred to as a ‘Virtobot’. The technique allows you to find injuries that are not seen during a traditional autopsy, as well as air pockets, heart attacks and even cancer.",
+    "“The Virtopsy might replace the autopsy one day,” Richard Dirndorfer, one of the pioneers of DNA analysis in criminology, and a developer of Virtopsy, told the German science magazine PM. “I think we’ll see it happen gradually, just like DNA analysis gradually replaced blood group analysis,” he said.",
+    "The computer imaging techniques allow doctors to see deep inside dead bodies. The method has already allowed the discovery of injuries that were not picked up during traditional autopsies. At first, the aim is to use the new method to complement the traditional autopsy.",
+    "“It will allow forensic scientists to plan their autopsies far more efficiently,” Dominic Wichmann, an internal medicine specialist at Hamburg’s University Hospital, told Spiegel. Criminologists from around the world have been travelling to Switzerland over the past few years to see the new method.",
+    "The method had been under development for decades. Then a donation from a rich ophthalmologist allowed the project to take off. The new generation of forensic scientists and pathologists don’t see it as a threat. They see it as something that will complement traditional methods and possibly even one day replace them, though probably not entirely.",
+    "“In order to analyze the colour of the blood, the consistencies (of body fluids) or smells, we’ll need to keep on with the traditional cut,” said Lars Oesterhelweg, Deputy Director of the Institute of Forensic Medicine at the Charité Hospital in Berlin, which is using a version of the Virtopsy.",
+    "He added that the new method was particularly helpful in re-examining cases where the cause of death was unclear. “It means that third opinions can be gathered, investigations can be re-examined and cases can be reopened,” he said.",
+    "Scientists using the new method said that relatives of the dead often don’t like the idea of autopsies because of the disfigurement they cause. They are much happier with the non-invasive method."
+   ],
+   "vocab": [
+    {
+     "key": "autopsy:n:1",
+     "form": "autopsy"
+    },
+    {
+     "key": "inventor:n:1",
+     "form": "inventor"
+    },
+    {
+     "key": "pathologist:n:1",
+     "form": "pathologists"
+    },
+    {
+     "key": "revolutionize:v:1",
+     "form": "revolutionize"
+    },
+    {
+     "key": "magnetic:adj:1",
+     "form": "magnetic"
+    },
+    {
+     "key": "resonance:n:1",
+     "form": "resonance"
+    },
+    {
+     "key": "compute:v:1",
+     "form": "computed"
+    },
+    {
+     "key": "pioneers:v:1",
+     "form": "pioneers"
+    },
+    {
+     "key": "efficiently:adv:1",
+     "form": "efficiently"
+    },
+    {
+     "key": "decades:n:1",
+     "form": "decades"
+    }
+   ]
+  },
+  "hard": {
+   "words": 634,
+   "paras": [
+    "The inventor of a state-of-the-art computer-assisted autopsy system that is increasingly being used in European hospitals has claimed the technique could eventually mean there is no such thing as a 'perfect murder'.",
+    "The method, called 'Virtopsy', is now being used at selected forensic medical institutes in Europe, having been pioneered by a group of scientists at the University of Zurich. Instead of reaching for the scalpel and making the Y-shaped incision in the chest with which a traditional autopsy begins, pathologists are now able to examine the corpse in 3-D via computer screens.",
+    "Michael Thali, the Director of Zurich’s Institute for Forensic Medicine in Europe, and one of the inventors of Virtopsy, said it had the potential to revolutionize criminal investigations. “Basically there will be no such thing as the perfect murder any more as a virtual autopsy allows you to find every piece of evidence,” he said.",
+    "Virtopsies combine the images from high-powered magnetic resonance imaging (MRI), computed tomography (CT) and surface scans of dead bodies. Combined, the devices are referred to as a 'Virtobot'. The technique allows the detection of injuries such as lesions and blows often undetectable during a traditional autopsy, as well as air pockets, heart attacks and even cancer.",
+    "“The Virtopsy has the potential to replace the autopsy one day,” Richard Dirndorfer, one of the pioneers of DNA analysis in criminology, and a founder developer of Virtopsy, told the German science magazine PM . “I think we’ll see it happen gradually, just like DNA analysis gradually replaced blood group analysis,” he said.",
+    "The computer imaging techniques allow doctors to gain in-depth insights into the deepest interiors of dead bodies. The method has already allowed the discovery of haemorrhages and fractures that were not picked up during conventional autopsies. The initial aim is to use the new method to complement the traditional autopsy.",
+    "“It will enable forensic scientists to plan their autopsies far more efficiently,” Dominic Wichmann, an internal medicine specialist at Hamburg’s University Hospital, told Spiegel. Criminologists from around the world have been travelling to Switzerland over the past few years to see the development of the new method for themselves.",
+    "The US forensic medical drama CSI has already twice featured Virtopsies. In one, the system was able to prove that a murder victim was killed by a bullet through the cheek; in another, a Virtopsy on a murdered man meant his wish to be cryogenically frozen could still go ahead as his body remained intact.",
+    "The method has been under development for decades, with the scientists behind it first housed in an unheated laboratory on a university campus where they were considered a bit of a laughing stock. Later, a donation from a rich ophthalmologist enabled the project to take off. Even then it was initially rejected for its potential to undermine the traditional skills of forensic scientists and pathologists. But a new generation appears to be seeing it as less of a threat and rather as something that will complement and substantiate conventional methods and possibly even one day replace them, though probably not entirely.",
+    "“In order to analyze the colour of the blood, the consistencies (of body fluids) or smells, we’ll need to keep on with the conventional cut,” said Lars Oesterhelweg, Deputy Director of the Institute of Forensic Medicine at the Charité Hospital in Berlin, which is using a version of the Virtopsy.",
+    "He added that the new method was particularly helpful in re-examining cases where the cause of death was unclear. “It means that third opinions can be gathered, investigations can be re-examined and cases can be reopened,” he said.",
+    "Scientists using the new method said that relatives of the dead, who are often reluctant for autopsies to be carried out because of the disfigurement they cause, were much keener on the non-invasive method."
+   ],
+   "vocab": [
+    {
+     "key": "autopsy:n:1",
+     "form": "autopsy"
+    },
+    {
+     "key": "scalpel:n:1",
+     "form": "scalpel"
+    },
+    {
+     "key": "incision:n:1",
+     "form": "incision"
+    },
+    {
+     "key": "corpse:n:1",
+     "form": "corpse"
+    },
+    {
+     "key": "magnetic:adj:1",
+     "form": "magnetic"
+    },
+    {
+     "key": "tomography:n:1",
+     "form": "tomography"
+    },
+    {
+     "key": "pioneers:v:1",
+     "form": "pioneers"
+    },
+    {
+     "key": "criminology:n:1",
+     "form": "criminology"
+    },
+    {
+     "key": "substantiate:v:1",
+     "form": "substantiate"
+    },
+    {
+     "key": "reopen:v:1",
+     "form": "reopened"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "What is new about the Virtopsy?",
+   "options": [
+    "Doctors don’t have to cut the body",
+    "It works only on living people",
+    "It is done by the family",
+    "It takes many months"
+   ],
+   "why": "Bác sĩ xem thi thể dạng 3D trên màn hình."
+  },
+  {
+   "q": "How could it help the police?",
+   "options": [
+    "It can find evidence that was missed before",
+    "It can catch criminals in the street",
+    "It can read people’s thoughts",
+    "It can replace the police"
+   ],
+   "why": "Nó tìm được vết thương mà cách mổ cũ không thấy."
+  },
+  {
+   "q": "What can’t the Virtopsy do?",
+   "options": [
+    "Show the smell or the colour of the blood",
+    "Find broken bones or a bullet in a body",
+    "Show the inside of the body",
+    "Find a heart attack"
+   ],
+   "why": "Muốn xem màu máu, mùi, độ đặc của dịch thì vẫn phải mổ."
+  }
+ ]
+}

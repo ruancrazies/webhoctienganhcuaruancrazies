@@ -1,0 +1,96 @@
+{
+ "slug": "the-sun-and-the-moon",
+ "title": "The sun and the moon",
+ "topic": "science",
+ "levels": {
+  "a1": {
+   "words": 100,
+   "paras": [
+    "Look at the sky in the day. You can see the sun. It is very big and very hot. It gives us light.",
+    "Look at the sky at night. You can often see the moon. The moon is not hot, and it has no light of its own. Its light comes from the sun.",
+    "The sun looks small, but it is very far away. The moon is much smaller than the sun, but it is near us.",
+    "People can walk on the moon. The first people walked there in 1969.",
+    "Nobody can walk on the sun. It is too hot!"
+   ],
+   "vocab": [
+    {
+     "key": "gives:v:1",
+     "form": "gives"
+    },
+    {
+     "key": "night:n:1",
+     "form": "night"
+    },
+    {
+     "key": "moon:n:1",
+     "form": "moon"
+    },
+    {
+     "key": "comes:v:1",
+     "form": "comes"
+    },
+    {
+     "key": "looks:v:1",
+     "form": "looks"
+    },
+    {
+     "key": "small:adj:1",
+     "form": "small"
+    }
+   ]
+  },
+  "a2": {
+   "words": 199,
+   "paras": [
+    "The sun and the moon look almost the same size in the sky, but they are very different.",
+    "The sun is a star. It is a very big ball of hot gas, and it gives us light and heat. Without the sun, there is no life on Earth. It is about 150 million kilometres away, and its light needs about eight minutes to reach us.",
+    "The moon is not a star. It is a ball of rock that travels around the Earth. One trip takes about four weeks. The moon doesn’t make its own light. When we see it at night, we are looking at light from the sun.",
+    "So why do they look the same size? The sun is about 400 times bigger than the moon, but it is also about 400 times further away.",
+    "In July 1969, two American astronauts, Neil Armstrong and Buzz Aldrin, walked on the moon for the first time. There is no wind there, so some of their footprints are probably still on the ground today.",
+    "Remember one thing: never look straight at the sun. It can hurt your eyes. But you can look at the moon for as long as you like."
+   ],
+   "vocab": [
+    {
+     "key": "kilometre:n:1",
+     "form": "kilometres"
+    },
+    {
+     "key": "astronaut:n:1",
+     "form": "astronauts"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "Where does the light of the moon come from?",
+   "options": [
+    "From the sun",
+    "From the Earth",
+    "From the stars",
+    "From inside the moon"
+   ],
+   "why": "Mặt trăng không tự phát sáng, nó phản chiếu ánh mặt trời."
+  },
+  {
+   "q": "What happened in 1969?",
+   "options": [
+    "People walked on the moon",
+    "People walked on the sun",
+    "The moon became smaller",
+    "A new star was found"
+   ],
+   "why": "Năm 1969 con người lần đầu đi trên mặt trăng."
+  },
+  {
+   "q": "Why does the sun look small to us?",
+   "options": [
+    "It is very far away",
+    "It is smaller than the moon",
+    "It is cold",
+    "It is behind the moon"
+   ],
+   "why": "Mặt trời lớn hơn mặt trăng rất nhiều nhưng ở rất xa."
+  }
+ ]
+}

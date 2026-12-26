@@ -1,0 +1,114 @@
+{
+ "slug": "my-grandfathers-bicycle",
+ "title": "My grandfather’s bicycle",
+ "topic": "society",
+ "levels": {
+  "a1": {
+   "words": 88,
+   "paras": [
+    "My grandfather has an old bicycle. It is green, and it is fifty years old.",
+    "It is slow and it makes a funny noise. But my grandfather loves it.",
+    "Every morning, he rides to the park. He meets his friends there. They drink coffee and play chess.",
+    "My father says, “Dad, I can buy you a new bicycle.”",
+    "“No, thank you,” says my grandfather. “This bicycle knows the way home.”",
+    "On Sundays, I sit behind him, and we ride to the river. I love that old bicycle, too."
+   ],
+   "vocab": [
+    {
+     "key": "grandfather:n:1",
+     "form": "grandfather"
+    },
+    {
+     "key": "bicycle:n:1",
+     "form": "bicycle"
+    },
+    {
+     "key": "year:n:1",
+     "form": "years"
+    },
+    {
+     "key": "funny:adj:1",
+     "form": "funny"
+    },
+    {
+     "key": "noise:n:1",
+     "form": "noise"
+    },
+    {
+     "key": "morning:n:1",
+     "form": "morning"
+    },
+    {
+     "key": "friends:n:1",
+     "form": "friends"
+    },
+    {
+     "key": "coffee:n:1",
+     "form": "coffee"
+    },
+    {
+     "key": "chess:n:1",
+     "form": "chess"
+    },
+    {
+     "key": "knows:v:1",
+     "form": "knows"
+    }
+   ]
+  },
+  "a2": {
+   "words": 195,
+   "paras": [
+    "My grandfather has a green bicycle that is older than my father. He bought it fifty years ago with the money from his first job.",
+    "In those days, he rode it to work every day. On his first date with my grandmother, he took her to the cinema on the back of it. It rained that night, and they both got very wet. She still married him.",
+    "Now the bicycle is slow, and it makes a strange noise. He has changed the wheels twice, and the bell doesn’t work any more. When he wants people to move, he just sings.",
+    "Last year, my father bought him a new electric bicycle for his birthday. It was fast, light and expensive. My grandfather said thank you and rode it for two days. Then he gave it to me.",
+    "“Don’t you like it?” I asked.",
+    "“It’s a very good bicycle,” he said. “But it doesn’t know any of my stories.”",
+    "So now we ride to the park together. I am on the new bicycle, and he is on the old one. I could go faster, but I don’t want to. He tells better stories when we go slowly."
+   ],
+   "vocab": [
+    {
+     "key": "married:adj:1",
+     "form": "married"
+    },
+    {
+     "key": "electric:adj:1",
+     "form": "electric"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "What colour is the old bicycle?",
+   "options": [
+    "Green",
+    "Red",
+    "Black",
+    "Blue"
+   ],
+   "why": "Chiếc xe đạp cũ màu xanh lá."
+  },
+  {
+   "q": "Who wants to give the grandfather a new bicycle?",
+   "options": [
+    "The writer’s father",
+    "The writer’s friend",
+    "The grandmother",
+    "A shop"
+   ],
+   "why": "Bố của người kể muốn mua xe mới cho ông."
+  },
+  {
+   "q": "Why does the grandfather keep the old bicycle?",
+   "options": [
+    "It is special to him",
+    "It is very fast",
+    "He can’t buy another one",
+    "It is new"
+   ],
+   "why": "Chiếc xe gắn với nhiều kỷ niệm nên ông không muốn đổi."
+  }
+ ]
+}

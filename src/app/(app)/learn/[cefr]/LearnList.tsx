@@ -276,8 +276,9 @@ export function LearnList({ cefr, topic, domain, mode }: Props) {
                 <div className="stack" style={{ gap: 8 }}>
                   {w.examples.map((ex, i) => (
                     <p key={i} className="ex">
-                      <em>{ex.en}</em>
+                      <em lang="en">{ex.en}</em>
                       {ex.vi ? <span>{ex.vi}</span> : null}
+                      {ex.article ? <Link href={`/read/${ex.article.slug}`} className="small">Trong bài <span lang="en">{ex.article.title}</span></Link> : null}
                     </p>
                   ))}
                 </div>

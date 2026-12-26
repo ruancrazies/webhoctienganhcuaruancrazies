@@ -1,0 +1,129 @@
+{
+ "slug": "the-library-on-a-boat",
+ "title": "The library on a boat",
+ "topic": "culture",
+ "levels": {
+  "a1": {
+   "words": 89,
+   "paras": [
+    "Rosa lives in a small village near a big river. There is no library in the village. There is no road.",
+    "But every month, a white boat comes. It is full of books!",
+    "The children run to the river. “The book boat is here!” they shout.",
+    "Rosa can take three books. She likes stories about animals and space.",
+    "Mr Luis drives the boat. He reads a story to the children under a tree.",
+    "Then the boat goes to the next village. Rosa opens her first book. She cannot wait!"
+   ],
+   "vocab": [
+    {
+     "key": "lives:n:1",
+     "form": "lives"
+    },
+    {
+     "key": "small:adj:1",
+     "form": "small"
+    },
+    {
+     "key": "village:n:1",
+     "form": "village"
+    },
+    {
+     "key": "river:n:1",
+     "form": "river"
+    },
+    {
+     "key": "library:n:1",
+     "form": "library"
+    },
+    {
+     "key": "road:n:1",
+     "form": "road"
+    },
+    {
+     "key": "month:n:1",
+     "form": "month"
+    },
+    {
+     "key": "comes:v:1",
+     "form": "comes"
+    },
+    {
+     "key": "books:n:1",
+     "form": "books"
+    },
+    {
+     "key": "space:n:1",
+     "form": "space"
+    }
+   ]
+  },
+  "a2": {
+   "words": 206,
+   "paras": [
+    "Rosa’s village is between a forest and a wide river. There is no road, so everything arrives by boat: rice, medicine, letters and books.",
+    "The library boat comes on the first Monday of every month. It belongs to Mr Luis, who was a teacher for thirty years. When he stopped working, he bought an old fishing boat, painted it white and filled it with books. At first, he had only two hundred. Now he has almost two thousand, because people in the city send him theirs.",
+    "Each child can take three books and keep them for a month. There is only one rule: keep them dry. That is not easy in a place where it rains so often, so Rosa’s mother made her a plastic bag for her books.",
+    "Rosa is eleven, and her favourite books are about space. She has read one of them six times. Last month, she asked Mr Luis a question. “How do you become an astronaut?”",
+    "He didn’t laugh. He thought for a moment and said, “First, you read a lot. I can help you with that part.”",
+    "This month, he brought her a big book about the stars. Inside, there was a note: “For Rosa. You can keep this one.”"
+   ],
+   "vocab": [
+    {
+     "key": "village:n:1",
+     "form": "village"
+    },
+    {
+     "key": "road:n:1",
+     "form": "road"
+    },
+    {
+     "key": "belongs:v:1",
+     "form": "belongs"
+    },
+    {
+     "key": "send:v:1",
+     "form": "send"
+    },
+    {
+     "key": "space:n:1",
+     "form": "space"
+    },
+    {
+     "key": "astronaut:n:1",
+     "form": "astronaut"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "How do the books come to Rosa’s village?",
+   "options": [
+    "By boat",
+    "By car",
+    "By plane",
+    "By train"
+   ],
+   "why": "Làng không có đường bộ nên sách tới bằng thuyền."
+  },
+  {
+   "q": "How many books can each child take?",
+   "options": [
+    "Three",
+    "One",
+    "Ten",
+    "Two hundred"
+   ],
+   "why": "Mỗi em được mượn ba cuốn."
+  },
+  {
+   "q": "What does Rosa like to read about?",
+   "options": [
+    "Space",
+    "Cars",
+    "Food",
+    "Sport"
+   ],
+   "why": "Rosa thích sách về vũ trụ."
+  }
+ ]
+}

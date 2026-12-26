@@ -1,0 +1,143 @@
+{
+ "slug": "how-elephants-say-hello",
+ "title": "How elephants say hello",
+ "topic": "nature",
+ "levels": {
+  "a1": {
+   "words": 88,
+   "paras": [
+    "Elephants are the biggest animals on land. They have big ears and a long nose. The nose is called a trunk.",
+    "An elephant uses its trunk to drink, eat and smell. It can pick up a big tree. It can pick up a small nut, too.",
+    "Elephants live in families. The leader is usually an old female.",
+    "Elephants say hello with their trunks. They touch each other’s faces. When a baby is afraid, its mother touches it, and then it feels better.",
+    "Elephants need friends, just like us."
+   ],
+   "vocab": [
+    {
+     "key": "big:adj:1",
+     "form": "biggest"
+    },
+    {
+     "key": "animal:n:1",
+     "form": "animals"
+    },
+    {
+     "key": "have:v:1",
+     "form": "have"
+    },
+    {
+     "key": "ears:n:1",
+     "form": "ears"
+    },
+    {
+     "key": "nose:n:1",
+     "form": "nose"
+    },
+    {
+     "key": "called:v:1",
+     "form": "called"
+    },
+    {
+     "key": "elephant:n:1",
+     "form": "elephant"
+    },
+    {
+     "key": "tree:n:1",
+     "form": "tree"
+    },
+    {
+     "key": "small:adj:1",
+     "form": "small"
+    },
+    {
+     "key": "family:n:1",
+     "form": "families"
+    }
+   ]
+  },
+  "a2": {
+   "words": 201,
+   "paras": [
+    "Elephants are the biggest animals on land. A large male African elephant can weigh six tonnes, or about the same as four cars. But they are also gentle and clever.",
+    "Elephants live in family groups, and the leader is usually the oldest female. She remembers where to find water when the weather is dry, and the others follow her. Young males leave the family when they are about twelve to fifteen years old.",
+    "An elephant’s trunk is a nose, a hand and a cup at the same time. It has thousands of muscles but no bones. With it, an elephant can pull down a tree or pick up one small nut.",
+    "Elephants also use their trunks to talk. When two friends meet, they touch each other’s faces and put their trunks together. When one elephant is afraid or sad, the others come and touch it softly. They make low sounds, too. Some of these sounds are so low that people can’t hear them, but other elephants can hear them from kilometres away.",
+    "Sadly, elephants are in danger. People take their land for farms, and some hunters kill them for their tusks. Many countries now have parks where elephants can live safely."
+   ],
+   "vocab": [
+    {
+     "key": "elephant:n:1",
+     "form": "elephant"
+    },
+    {
+     "key": "weigh:v:1",
+     "form": "weigh"
+    },
+    {
+     "key": "gentle:adj:1",
+     "form": "gentle"
+    },
+    {
+     "key": "follow:v:1",
+     "form": "follow"
+    },
+    {
+     "key": "males:n:1",
+     "form": "males"
+    },
+    {
+     "key": "thousands:n:1",
+     "form": "thousands"
+    },
+    {
+     "key": "muscles:n:1",
+     "form": "muscles"
+    },
+    {
+     "key": "pull:v:1",
+     "form": "pull"
+    },
+    {
+     "key": "sounds:n:1",
+     "form": "sounds"
+    },
+    {
+     "key": "kilometre:n:1",
+     "form": "kilometres"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "What is a trunk?",
+   "options": [
+    "An elephant’s nose",
+    "An elephant’s ear",
+    "A big tree",
+    "A baby elephant"
+   ],
+   "why": "Vòi chính là mũi của voi."
+  },
+  {
+   "q": "Who is usually the leader of an elephant family?",
+   "options": [
+    "An old female",
+    "A young male",
+    "The biggest male",
+    "A baby"
+   ],
+   "why": "Con đầu đàn thường là con cái lớn tuổi."
+  },
+  {
+   "q": "How do elephants say hello?",
+   "options": [
+    "They touch each other’s faces",
+    "They run away from each other",
+    "They close their eyes",
+    "They jump"
+   ],
+   "why": "Voi dùng vòi chạm mặt nhau để chào."
+  }
+ ]
+}

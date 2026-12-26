@@ -68,6 +68,18 @@ cùng `content:validate` / `content:sync`. Không cần nhập hai lần. Tab kh
 - `key` của `reading` / `reading_questions` không được trùng `key` trong `passages` / `passage_questions` (dùng chung một không gian key).
 - Lỗi được báo theo tab gốc (`reading dòng 7`).
 
+## Thư viện bài đọc (`content/reading`, trang `/read`)
+
+189 bài báo từ OneStopEnglish corpus (Vajjala & Lucic, 2018, **CC BY-SA 4.0**: phải giữ dòng ghi nguồn trên trang), mỗi bài có bản
+Dễ (B1), Vừa (B2), Khó (C1). Đây là nội dung **trong repo**, không qua Sheet và **không nằm trong bảng `passages`**: bảng đó là kho ra đề thi,
+nạp hàng trăm đoạn chưa có câu hỏi vào sẽ làm đề hay bốc trúng đoạn không dùng được và mất phần đọc.
+
+- `titles.psv`: tên file gốc, chủ đề, tiêu đề (web tự đặt). Sửa tiêu đề ở đây rồi nhập lại. Đổi tiêu đề là đổi slug, nên dấu "đã đọc" cũ của bài đó sẽ mất.
+- `catalog.json`, `texts/*.json`: **sinh tự động**, không sửa tay: `npm run reading:import -- "<thư mục chứa Ele-Txt, Int-Txt, Adv-Txt>"`.
+- Ba bài chỉ có mức Vừa và Khó vì file Elementary trong bộ gốc chứa nhầm bài khác: *A royal baby is born*, *Ramadan where the sun never sets*, *Millennials and their phones*.
+- "Từ nên biết" chọn từ `backup/words.jsonl` lúc nhập; nghĩa hiển thị lấy từ DB theo `key`.
+- Bài đã đọc lưu ở bảng `reading_progress` (migration `0022`). Chưa áp migration thì vẫn đọc và tra từ được, chỉ không lưu được dấu đã đọc.
+
 ## Lệnh
 
 ```bash
@@ -104,5 +116,6 @@ npm run content:export                            # DB → content/backup/*.json
 - `taxonomy/levels.yml`: ngưỡng số từ để được thi, cấu hình bài kiểm tra lên cấp.
 - `sheet.config.json`: ID Sheet, tên tab, `gid` (không chứa khóa bí mật).
 - `schema/`: hợp đồng cột và Zod schema cho cấu hình.
+- `reading/`: thư viện bài đọc (xem trên), có commit.
 - `seed/`: bộ bài đọc/bài nghe mẫu (CSV), có commit.
 - `import/`, `sources/`, `media/`: không commit. `backup/`: JSONL do `export.ts` (Bước 1) dump, có commit.

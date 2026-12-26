@@ -1,0 +1,132 @@
+{
+ "slug": "the-first-phone-call",
+ "title": "The first phone call",
+ "topic": "tech",
+ "levels": {
+  "a1": {
+   "words": 86,
+   "paras": [
+    "Today, many people have a phone in their bag. But 200 years ago, there were no phones. People wrote letters.",
+    "Alexander Graham Bell was a teacher and an inventor. He worked with a man called Thomas Watson.",
+    "On 10 March 1876, Bell was in one room, and Watson was in another room. Bell talked into his machine. “Mr Watson, come here,” he said. “I want to see you.”",
+    "Watson heard the words! He ran to Bell.",
+    "It was the first phone call. It was very short."
+   ],
+   "vocab": [
+    {
+     "key": "have:v:1",
+     "form": "have"
+    },
+    {
+     "key": "year:n:1",
+     "form": "years"
+    },
+    {
+     "key": "be:v:1",
+     "form": "were"
+    },
+    {
+     "key": "write:v:1",
+     "form": "wrote"
+    },
+    {
+     "key": "letter:n:1",
+     "form": "letters"
+    },
+    {
+     "key": "teacher:n:1",
+     "form": "teacher"
+    },
+    {
+     "key": "called:v:1",
+     "form": "called"
+    },
+    {
+     "key": "machine:n:1",
+     "form": "machine"
+    },
+    {
+     "key": "come:v:1",
+     "form": "come"
+    },
+    {
+     "key": "hear:v:1",
+     "form": "heard"
+    }
+   ]
+  },
+  "a2": {
+   "words": 218,
+   "paras": [
+    "Think about the last time you used your phone. Perhaps it was five minutes ago. For most of history, people could not talk to a friend in another town. They wrote a letter and waited for days or weeks.",
+    "Alexander Graham Bell wanted to change that. He was born in Scotland in 1847 and later moved to North America. His mother and his wife could not hear well, and Bell worked as a teacher of deaf people. He was very interested in sound.",
+    "Bell and his helper, Thomas Watson, worked on a machine that could send a voice through a wire. On 10 March 1876, they were in different rooms of the same house in Boston. Bell spoke into the machine: “Mr Watson, come here. I want to see you.” Watson heard every word and ran to him. It was the first phone call.",
+    "At first, many people thought that the telephone was only a toy. But ten years later, more than 100,000 people in the United States had one.",
+    "The first mobile phone call came in 1973. That phone weighed about one kilogram, and its battery was empty after about 30 minutes of talking.",
+    "Bell didn’t want a telephone in his own study. He said that it stopped him from working. Many people today will understand him."
+   ],
+   "vocab": [
+    {
+     "key": "born:v:1",
+     "form": "born"
+    },
+    {
+     "key": "deaf:adj:1",
+     "form": "deaf"
+    },
+    {
+     "key": "send:v:1",
+     "form": "send"
+    },
+    {
+     "key": "weigh:v:1",
+     "form": "weighed"
+    },
+    {
+     "key": "kilogram:n:1",
+     "form": "kilogram"
+    },
+    {
+     "key": "empty:adj:1",
+     "form": "empty"
+    },
+    {
+     "key": "understand:v:1",
+     "form": "understand"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "Who made the first phone call?",
+   "options": [
+    "Alexander Graham Bell",
+    "Thomas Watson",
+    "Bell’s mother",
+    "A doctor in London"
+   ],
+   "why": "Bell nói vào máy, Watson ở phòng khác nghe thấy."
+  },
+  {
+   "q": "When was the first phone call?",
+   "options": [
+    "In 1876",
+    "In 1776",
+    "In 1973",
+    "In 2006"
+   ],
+   "why": "Cuộc gọi diễn ra ngày 10/3/1876."
+  },
+  {
+   "q": "What did people do before there were phones?",
+   "options": [
+    "They wrote letters",
+    "They sent emails",
+    "They used the radio",
+    "They never talked"
+   ],
+   "why": "Trước khi có điện thoại, người ta viết thư."
+  }
+ ]
+}

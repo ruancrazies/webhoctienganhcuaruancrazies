@@ -1,0 +1,118 @@
+{
+ "slug": "lost-in-the-city",
+ "title": "Lost in the city",
+ "topic": "world",
+ "levels": {
+  "a1": {
+   "words": 98,
+   "paras": [
+    "Linh is in London. It is her first day there. She wants to see Big Ben.",
+    "She looks at the map on her phone. Oh no! Her phone is dead. It has no battery.",
+    "She sees an old man with a dog. “Excuse me,” she says. “Where is Big Ben?”",
+    "“Go straight,” the man says. “Then turn left at the bank. It’s next to the river.”",
+    "Linh walks for ten minutes. She turns left at the bank. She sees the river and a very big clock.",
+    "“Thank you!” she thinks. She is happy, and her feet are tired."
+   ],
+   "vocab": [
+    {
+     "key": "wants:v:1",
+     "form": "wants"
+    },
+    {
+     "key": "looks:v:1",
+     "form": "looks"
+    },
+    {
+     "key": "dead:adj:1",
+     "form": "dead"
+    },
+    {
+     "key": "river:n:1",
+     "form": "river"
+    },
+    {
+     "key": "clock:n:1",
+     "form": "clock"
+    },
+    {
+     "key": "happy:adj:1",
+     "form": "happy"
+    },
+    {
+     "key": "tired:adj:1",
+     "form": "tired"
+    }
+   ]
+  },
+  "a2": {
+   "words": 202,
+   "paras": [
+    "Linh arrived in London on a cold Monday morning. She had one free day before her English course started, and she wanted to see Big Ben.",
+    "She followed the map on her phone and took a lot of photos. But after an hour, the phone stopped. The battery was dead. Linh looked around. All the streets looked the same, and she didn’t know the way back to her hotel.",
+    "For a moment, she wanted to cry. Then she saw an old man with a small white dog.",
+    "“Excuse me,” she said slowly. “Can you tell me the way to Big Ben, please?”",
+    "“Of course,” the man said. “Go straight on and turn left at the bank. Then you’ll see the river.” He looked at her face and added, “In fact, my dog needs a walk. We can go together.”",
+    "On the way, he asked about Vietnam, and Linh told him about the food and the weather. Sometimes she made mistakes, but he understood her.",
+    "Ten minutes later, they were standing in front of the big clock. “Your English is good,” the man said. Linh smiled. She lost her way that morning, but she had her first English lesson before the course started."
+   ],
+   "vocab": [
+    {
+     "key": "follow:v:1",
+     "form": "followed"
+    },
+    {
+     "key": "dead:adj:1",
+     "form": "dead"
+    },
+    {
+     "key": "fact:n:1",
+     "form": "fact"
+    },
+    {
+     "key": "mistake:n:1",
+     "form": "mistakes"
+    },
+    {
+     "key": "understand:v:1",
+     "form": "understood"
+    },
+    {
+     "key": "lost:adj:1",
+     "form": "lost"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "What does Linh want to see?",
+   "options": [
+    "Big Ben",
+    "A bank",
+    "A zoo",
+    "A football match"
+   ],
+   "why": "Linh muốn đi xem tháp đồng hồ Big Ben."
+  },
+  {
+   "q": "What is the problem with her phone?",
+   "options": [
+    "The battery is dead",
+    "She lost it",
+    "It fell into the river",
+    "It is too old"
+   ],
+   "why": "Điện thoại hết pin nên không xem được bản đồ."
+  },
+  {
+   "q": "Who helps Linh?",
+   "options": [
+    "An old man with a dog",
+    "A young police officer",
+    "A bus driver",
+    "Her teacher"
+   ],
+   "why": "Ông cụ dắt chó chỉ đường cho Linh."
+  }
+ ]
+}

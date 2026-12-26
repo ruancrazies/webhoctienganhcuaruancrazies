@@ -5,6 +5,7 @@
 import { z } from "zod";
 import type { InsightMetrics, ReasonCode } from "../core/insights";
 import type { QuestId, QuestView } from "../core/quests";
+import { READ_LEVELS } from "../core/reading";
 import type { PartTally, ReviewedItem } from "../core/results";
 import type { Cefr, ClientPassage, LevelStatus, Question, ReviewItem, RevealedPassage } from "../core/types";
 
@@ -71,6 +72,13 @@ export type MarkReviewedRequest = z.infer<typeof markReviewedSchema>;
 export const claimQuestSchema = z.object({ quest: z.enum(["learn", "review", "play", "test", "all"]) });
 export type ClaimQuestRequest = z.infer<typeof claimQuestSchema>;
 
+const readSlug = z.string().regex(/^[a-z0-9-]{1,80}$/);
+/** in: bài đang mở, để không lấy lại câu của chính bài đó làm ví dụ. */
+export const readLookupSchema = z.object({ w: z.string().trim().min(1).max(40), in: readSlug.optional() });
+export type ReadLookupQuery = z.infer<typeof readLookupSchema>;
+export const readDoneSchema = z.object({ slug: readSlug, level: z.enum(READ_LEVELS) });
+export type ReadDoneRequest = z.infer<typeof readDoneSchema>;
+
 export const practiceStartSchema = z.object({});
 export const practiceSubmitSchema = z.object({
   testId: z.uuid(),
@@ -122,6 +130,8 @@ export type FinishResponse = {
 };
 
 export type LearnState = "new" | "learned" | "due" | "mastered";
+/** `article`: câu lấy từ bài đọc nào (không có bản dịch); thiếu nghĩa là câu của kho ví dụ. */
+export type WordExample = { en: string; vi?: string | null; article?: { slug: string; title: string } };
 export type LearnCard = {
   wordId: number;
   key: string;
@@ -133,10 +143,14 @@ export type LearnCard = {
   cefr: Cefr;
   domain: string;
   state: LearnState;
-  examples: { en: string; vi?: string | null }[];
+  examples: WordExample[];
 };
 /** `nextCursor` undefined = đã tới cuối; "Làm mới" khi đó quay lại đầu danh sách. */
 export type LearnPage = { items: LearnCard[]; nextCursor?: string; mode: LearnMode };
+
+/** Nghĩa của một từ trong bài đọc. `locked`: từ thuộc cấp chưa mở nên chưa đánh dấu "Đã học" được. */
+export type ReadWord = Pick<LearnCard, "wordId" | "en" | "pos" | "vi" | "viAlt" | "ipa" | "cefr" | "state"> & { locked: boolean; example?: WordExample };
+export type ReadLookupResponse = { form: string; words: ReadWord[] };
 
 export type ExamStartResponse = { examId: string; items: Question[]; passages: ClientPassage[]; expiresAt: string; resumed: boolean };
 export type ExamResult = {

@@ -1,0 +1,127 @@
+{
+ "slug": "bees-are-small-but-important",
+ "title": "Bees are small but important",
+ "topic": "nature",
+ "levels": {
+  "a1": {
+   "words": 89,
+   "paras": [
+    "Bees are small insects. They are yellow and black or brown. Many bees live together in one home.",
+    "Bees like flowers. They fly from flower to flower and drink from them. They make honey. People like honey, and bears like it, too!",
+    "Bees help plants. When bees visit flowers, they help plants make fruit. Apples need bees. Strawberries need bees, too.",
+    "Some people are afraid of bees. But bees are usually not angry. If you see a bee, do not hit it. Stand still, and it will fly away."
+   ],
+   "vocab": [
+    {
+     "key": "small:adj:1",
+     "form": "small"
+    },
+    {
+     "key": "insect:n:1",
+     "form": "insects"
+    },
+    {
+     "key": "flower:n:1",
+     "form": "flower"
+    },
+    {
+     "key": "honey:n:1",
+     "form": "honey"
+    },
+    {
+     "key": "fruit:n:1",
+     "form": "fruit"
+    },
+    {
+     "key": "afraid:adj:1",
+     "form": "afraid"
+    },
+    {
+     "key": "angry:adj:1",
+     "form": "angry"
+    }
+   ]
+  },
+  "a2": {
+   "words": 194,
+   "paras": [
+    "A bee is smaller than your finger, but it does a very important job.",
+    "Bees visit flowers because they need food. When a bee sits on a flower, a yellow powder called pollen sticks to its body. Then the bee flies to the next flower, and some of the pollen falls off there. This helps the plant make fruit and seeds.",
+    "Many of the foods that we eat need bees and other insects. Apples, strawberries, pumpkins and coffee are some examples. Without them, our meals would be more boring and more expensive.",
+    "Honey bees live in big families. There can be more than 30,000 bees in one home! When a bee finds good flowers, it goes home and dances. The dance tells the other bees where the flowers are.",
+    "But in many places, there are fewer bees than before. They lose their homes when people cut down wild plants, and some farm chemicals kill them.",
+    "You can help, and you don’t need a big garden. Put a pot of flowers outside your window. And if a bee comes near you, don’t hit it. It is not interested in you. It is looking for lunch."
+   ],
+   "vocab": [
+    {
+     "key": "finger:n:1",
+     "form": "finger"
+    },
+    {
+     "key": "falls:v:1",
+     "form": "falls"
+    },
+    {
+     "key": "seeds:n:1",
+     "form": "seeds"
+    },
+    {
+     "key": "insect:n:1",
+     "form": "insects"
+    },
+    {
+     "key": "strawberry:n:1",
+     "form": "strawberries"
+    },
+    {
+     "key": "fewer:adj:1",
+     "form": "fewer"
+    },
+    {
+     "key": "lose:v:1",
+     "form": "lose"
+    },
+    {
+     "key": "wild:adj:1",
+     "form": "wild"
+    },
+    {
+     "key": "plants:n:1",
+     "form": "plants"
+    }
+   ]
+  }
+ },
+ "questions": [
+  {
+   "q": "Why do bees visit flowers?",
+   "options": [
+    "To get food",
+    "To sleep",
+    "To hide from bears",
+    "To meet people"
+   ],
+   "why": "Ong tìm thức ăn ở hoa."
+  },
+  {
+   "q": "How do bees help plants?",
+   "options": [
+    "They help them make fruit",
+    "They give them water",
+    "They clean the leaves",
+    "They keep them warm"
+   ],
+   "why": "Ong bay từ hoa này sang hoa khác giúp cây ra quả."
+  },
+  {
+   "q": "What should you do when a bee comes near you?",
+   "options": [
+    "Don’t hit it",
+    "Run and shout",
+    "Hit it quickly",
+    "Give it honey"
+   ],
+   "why": "Ong thường không tấn công, đừng đập nó."
+  }
+ ]
+}
