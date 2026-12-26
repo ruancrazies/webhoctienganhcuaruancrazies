@@ -1,0 +1,217 @@
+tab,key,en,pos,vi,nhom,ly_do,giu_lai
+sentences,s:a1-1895,"Mommie, look!",,"Mẹ ơi, nhìn kìa!",câu ví dụ,mọi từ gắn với câu đã bị bỏ,
+sentences,s:a1-1896,My mommie is kind.,,Mẹ của tôi rất tốt bụng.,câu ví dụ,mọi từ gắn với câu đã bị bỏ,
+C2,angio:n:1,angio,n,angio-: liên quan đến mạch máu,"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+B1,aureus:n:1,aureus,n,tụ cầu vàng (S. aureus),"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C1,blanc:n:1,blanc,n,sốt blanc (nước sốt trắng),"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+B1,coli:n:1,coli,n,coli,"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,communis:n:1,communis,n,"chung, phổ biến (tiếng Latin)","mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,corneum:n:1,corneum,n,lớp sừng (da),"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,cutis:n:1,cutis,n,da,"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,femoris:n:1,femoris,n,xương đùi,"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+B1,habeas:n:1,habeas,n,liên quan lệnh habeas corpus,"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,longus:n:1,longus,n,cơ dài (trong danh pháp giải phẫu),"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,manus:n:1,manus,n,bàn tay,"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+B2,mater:n:1,mater,n,mẹ (dùng trong trường học Anh hoặc đùa cợt),"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,molluscum:n:1,molluscum,n,u mềm lây (molluscum contagiosum),"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,pallidum:n:1,pallidum,n,cầu nhạt (phần trong của nhân bèo),"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,porta:n:1,porta,n,lỗ (trong cơ thể),"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,rectus:n:1,rectus,n,cơ thẳng,"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,serratus:n:1,serratus,n,cơ răng cưa (ở thân),"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,teres:n:1,teres,n,cơ tròn (vai),"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,vena:n:1,vena,n,tĩnh mạch,"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,venae:n:1,venae,n,các tĩnh mạch,"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+B1,vive:adj:1,vive,adj,muôn năm,"mảnh Latin, tiếng nước ngoài",không đứng một mình như từ tiếng Anh,
+C2,cocain:n:1,cocain,n,"cô-ca-in, cocaine",sai chính tả,dạng đúng: cocaine,
+C2,flatout:adv:1,flatout,adv,hết tốc lực,sai chính tả,dạng đúng: flat-out,
+C2,goodby:n:1,goodby,n,lời tạm biệt,sai chính tả,dạng đúng: goodbye,
+C1,highschool:n:1,highschool,n,trường trung học phổ thông,sai chính tả,dạng đúng: high school,
+A2,hiphop:n:1,hiphop,n,nhạc hip hop,sai chính tả,dạng đúng: hip hop,
+C2,intrusted:v:1,intrusted,v,được giao phó (dạng cũ của entrusted),sai chính tả,dạng đúng: entrusted,
+C2,misdemanour:n:1,misdemanour,n,tội nhẹ,sai chính tả,dạng đúng: misdemeanor,
+A1,mommie:n:1,mommie,n,mẹ,sai chính tả,dạng đúng: mommy,
+B1,morphin:n:1,morphin,n,morphin,sai chính tả,dạng đúng: morphine,
+B1,occuring:v:1,occuring,v,đang xảy ra,sai chính tả,dạng đúng: occurring,
+C1,offsprings:n:1,offsprings,n,các con cái,sai chính tả,dạng đúng: offspring,
+C2,porten:n:1,porten,n,điềm báo,sai chính tả,dạng đúng: portent,
+C1,revealings:n:1,revealings,n,các sự tiết lộ,sai chính tả,không phải từ tiếng Anh thông dụng,
+C1,unscathing:adj:1,unscathing,adj,không gay gắt,sai chính tả,không phải từ tiếng Anh thông dụng,
+B2,wornout:adj:1,wornout,adj,mòn,sai chính tả,dạng đúng: worn-out,
+B2,aaron:n:1,aaron,n,cầu thủ bóng chày Mỹ Hank Aaron,tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,akins:n:1,akins,n,các tương tự,tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,alamo:n:1,alamo,n,trận Alamo (cuộc vây hãm năm 1836),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,allen:n:1,allen,n,diễn viên hài Mỹ (Gracie Allen),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,angeles:n:1,angeles,n,các thiên thần,tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,argonne:n:1,argonne,n,chiến dịch Argonne (Thế chiến I),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,biles:n:1,biles,n,các mật,tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,bragg:n:1,bragg,n,tướng Bragg (Liên minh miền Nam),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,burnside:n:1,burnside,n,tướng Burnside (Nội chiến Mỹ),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,campbell:n:1,campbell,n,nhà thần thoại học Mỹ Joseph Campbell,tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,carson:n:1,carson,n,nhà sinh vật học Carson (người phản đối thuốc trừ sâu),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,chickamauga:n:1,chickamauga,n,"trận Chickamauga (Nội chiến Mỹ, 1863)",tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,cowpens:n:1,cowpens,n,trận Cowpens (trong Cách mạng Mỹ),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,custer:n:1,custer,n,tướng Custer (bị giết ở trận Little Bighorn),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,cyrus:n:1,cyrus,n,Cyrus (hoàng tử Ba Tư),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,davy:n:1,davy,n,nhà hóa học Davy,tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,diaz:n:1,diaz,n,nhà thám hiểm Bồ Đào Nha Diaz,tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,fillmore:n:1,fillmore,n,tổng thống Fillmore (Hoa Kỳ),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,gibson:n:1,gibson,n,họa sĩ Gibson (tác giả Gibson girl),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,hampton:n:1,hampton,n,nhạc sĩ jazz Mỹ Hampton,tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,jena:n:1,jena,n,"trận Jena (1806, Napoléon thắng Phổ)",tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,jeremiah:n:1,jeremiah,n,tiên tri Giê-rê-mi,tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,joel:n:1,joel,n,nhà tiên tri Giô-ên (trong Kinh Thánh),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,johnny:n:1,johnny,n,lính miền Nam (trong Nội chiến Mỹ),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,johnston:n:1,johnston,n,tướng Johnston (Liên minh miền Nam),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,lucy:n:1,lucy,n,bộ xương Lucy (hóa thạch người vượn),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,makins:n:1,makins,n,các trận Makin (Thế chiến II),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,marengo:n:1,marengo,n,trận Marengo (1800),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,marx:n:1,marx,n,anh em nhà Marx (danh hài Mỹ),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,mccauley:n:1,mccauley,n,nữ anh hùng trong Chiến tranh Cách mạng Mỹ (Molly Pitcher),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,meade:n:1,meade,n,tướng Meade (chỉ huy quân Liên bang tại Gettysburg),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,merrimac:n:1,merrimac,n,tàu bọc sắt Merrimac (của Liên minh miền Nam),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,morley:n:1,morley,n,nhà hóa học và vật lý học Mỹ (Edward Morley),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,noguchi:n:1,noguchi,n,(điêu khắc) Noguchi,tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,oliver:n:1,oliver,n,nhạc sĩ jazz Oliver (người Mỹ),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,pontiac:n:1,pontiac,n,tù trưởng Pontiac (thủ lĩnh người Ottawa),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,seton:n:1,seton,n,Thánh Elizabeth Ann Seton (người Mỹ đầu tiên được phong thánh),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,shaw:n:1,shaw,n,nghệ sĩ kèn clarinet và trưởng ban nhạc Mỹ (Artie Shaw),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,shiloh:n:1,shiloh,n,trận Shiloh (Nội chiến Mỹ 1862),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,simpson:n:1,simpson,n,bà Simpson (vợ Edward VIII),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,thermopylae:n:1,thermopylae,n,trận Thermopylae (480 TCN),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,tilden:n:1,tilden,n,tay vợt Tilden (người Mỹ),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+B2,trafalgar:n:1,trafalgar,n,trận Trafalgar (1805),tên riêng,"chỉ là tên người, trận đánh hoặc tàu, không phải từ vựng thường dùng",
+C2,aix:n:1,aix,n,vịt trời,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C2,aline:v:1,aline,v,sắp hàng,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C1,amelia:n:1,amelia,n,thiếu chi bẩm sinh (mất cánh tay hoặc chân từ khi sinh),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,caroline:adj:1,caroline,adj,thuộc thời vua Charles (Anh),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C2,chara:n:1,chara,n,tảo vôi (tảo lục ở hồ nước ngọt),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C2,charing:v:1,charing,v,đang đốt thành than,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,chen:n:1,chen,n,ngỗng trời lông trắng,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,clarence:n:1,clarence,n,xe ngựa bốn bánh có mui,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C1,colbert:n:1,colbert,n,"bơ colbert (bơ trộn mùi tây, ngải giấm, chiết xuất thịt bò)",tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,cole:n:1,cole,n,"cải xoăn, cải rổ",tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,collins:n:1,collins,n,rượu pha nước trái cây (Collins),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,coventry:n:1,coventry,n,"sự tẩy chay, cô lập",tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C2,cristal:n:1,cristal,n,rượu sâm panh Cristal,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C2,dobson:n:1,dobson,n,ấu trùng bọ cánh gân,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C2,emmet:n:1,emmet,n,kiến,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C1,gemma:n:1,gemma,n,chồi non,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,jonathan:n:1,jonathan,n,táo Jonathan (táo đỏ chín muộn),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,leon:n:1,leon,n,León (vùng lịch sử Tây Ban Nha),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,liza:n:1,liza,n,cá đối (vùng Caribe),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,maria:n:1,maria,n,vùng tối trên Mặt Trăng,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C2,molle:n:1,molle,n,cây tiêu Peru (Schinus molle),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C2,newmarket:n:1,newmarket,n,áo khoác đi cưỡi ngựa (thế kỷ 19),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C2,noma:n:1,noma,n,cam tẩu mã,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,prima:n:1,prima,n,táo Prima (giống táo ăn),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+C2,ramona:n:1,ramona,n,cây ramona (cây thơm dùng làm gia vị),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,rosa:n:1,rosa,n,chi Hoa hồng (Rosa),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,saratoga:n:1,saratoga,n,cá saratoga (cá lớn ở Úc),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,timothy:n:1,timothy,n,cỏ Timothy (cỏ làm khô),tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,wilton:n:1,wilton,n,thảm nhung Wilton,tên riêng nghĩa hiếm,"tên riêng, Sheet chỉ dùng nghĩa từ thường rất hiếm",
+B2,alcoholic:n:2,alcoholic,n,người nghiện rượu,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",alcoholic:n:1
+A2,along:prep:2,along,prep,dọc theo,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",along:prep:1
+B1,award:n:2,award,n,giải thưởng,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",award:n:1
+B2,bark:n:2,bark,n,vỏ cây,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",bark:n:1
+B2,bat:n:3,bat,n,con dơi,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",bat:n:2
+B2,bear:v:2,bear,v,chịu đựng,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",bear:v:1
+B1,bite:v:2,bite,v,cắn,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",bite:v:1
+C1,case:n:3,case,n,vụ án,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",case:n:2
+B2,cell:n:2,cell,n,tế bào,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",cell:n:1
+B1,chemical:n:2,chemical,n,hóa chất,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",chemical:n:1
+B1,click:v:2,click,v,nhấp chuột,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",click:v:1
+C1,commission:n:2,commission,n,hoa hồng,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",commission:n:1
+A2,copy:n:2,copy,n,bản sao,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",copy:n:1
+C1,credit:n:2,credit,n,tín dụng,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",credit:n:1
+B2,criminal:adj:2,criminal,adj,tội phạm,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",criminal:adj:1
+A2,cry:v:2,cry,v,khóc,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",cry:v:1
+C1,damages:n:2,damages,n,tiền bồi thường thiệt hại,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",damages:n:1
+C1,debit:n:2,debit,n,ghi nợ,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",debit:n:1
+B1,divide:v:2,divide,v,chia,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",divide:v:1
+A2,draw:v:2,draw,v,vẽ,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",draw:v:1
+A2,dream:n:2,dream,n,giấc mơ,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",dream:n:1
+B1,either:det:2,either,det,một trong hai,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",either:det:1
+C1,element:n:3,element,n,nguyên tố (hóa học),trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",element:n:2
+B2,finance:n:2,finance,n,tài chính,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",finance:n:1
+B2,flash:n:2,flash,n,chớp sáng,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",flash:n:1
+B1,float:v:2,float,v,nổi,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",float:v:1
+C1,force:n:3,force,n,lực (vật lý),trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",force:n:2
+B1,fry:v:2,fry,v,chiên,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",fry:v:1
+B1,function:n:2,function,n,chức năng,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",function:n:1
+B1,kindly:adv:2,kindly,adv,một cách tử tế,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",kindly:adv:1
+B1,mention:v:2,mention,v,đề cập,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",mention:v:1
+B2,mouse:n:3,mouse,n,chuột máy tính,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",mouse:n:2
+A2,move:n:2,move,n,sự di chuyển,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",move:n:1
+A2,need:v:2,need,v,cần,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",need:v:1
+B1,net:n:2,net,n,lưới,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",net:n:1
+A2,outside:prep:2,outside,prep,bên ngoài,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",outside:prep:1
+C1,party:n:3,party,n,"bên (trong hợp đồng, vụ kiện)",trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",party:n:2
+B1,past:adj:2,past,adj,quá khứ,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",past:adj:1
+C1,plane:n:3,plane,n,mặt phẳng (hình học),trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",plane:n:2
+B1,plastic:n:2,plastic,n,nhựa,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",plastic:n:1
+B1,plenty:pron:2,plenty,pron,nhiều,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",plenty:pron:1
+C1,power:n:3,power,n,lũy thừa (toán học),trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",power:n:2
+C1,premium:n:2,premium,n,phí bảo hiểm,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",premium:n:1
+B2,present:v:2,present,v,trình bày,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",present:v:1
+B2,principal:n:2,principal,n,hiệu trưởng,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",principal:n:1
+A2,purple:adj:2,purple,adj,màu tím,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",purple:adj:1
+B1,quality:n:2,quality,n,chất lượng,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",quality:n:1
+B2,resident:n:2,resident,n,cư dân,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",resident:n:1
+B2,rule:v:2,rule,v,cai trị,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",rule:v:1
+C1,ruling:n:2,ruling,n,phán quyết,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",ruling:n:1
+B1,search:v:2,search,v,tìm kiếm,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",search:v:1
+C1,sentence:n:3,sentence,n,bản án,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",sentence:n:2
+C1,sentence:v:2,sentence,v,tuyên án,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",sentence:v:1
+C1,series:n:2,series,n,chuỗi,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",series:n:1
+B2,share:n:2,share,n,cổ phần,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",share:n:1
+C1,share:n:3,share,n,cổ phần,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",share:n:1
+B1,ski:v:2,ski,v,trượt tuyết,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",ski:v:1
+C1,solution:n:3,solution,n,dung dịch (hóa học),trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",solution:n:2
+A2,stand:v:2,stand,v,đứng,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",stand:v:1
+A2,still:adv:2,still,adv,vẫn,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",still:adv:1
+C1,stock:n:2,stock,n,cổ phiếu,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",stock:n:1
+A2,straight:adj:2,straight,adj,thẳng,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",straight:adj:1
+B1,strike:v:2,strike,v,đánh,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",strike:v:1
+C1,suit:n:3,suit,n,vụ kiện,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",suit:n:2
+A2,sweet:adj:2,sweet,adj,ngọt,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",sweet:adj:1
+B1,tear:v:2,tear,v,xé,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",tear:v:1
+A2,travel:v:2,travel,v,đi du lịch,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",travel:v:1
+B2,unlike:prep:2,unlike,prep,không giống,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",unlike:prep:1
+B1,until:conj:2,until,conj,cho đến khi,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",until:conj:1
+C1,vessel:n:2,vessel,n,mạch máu,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",vessel:n:1
+B2,volume:n:2,volume,n,thể tích,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",volume:n:1
+B2,volunteer:n:2,volunteer,n,tình nguyện viên,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",volunteer:n:1
+B1,wake:v:2,wake,v,thức dậy,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",wake:v:1
+A2,wish:v:2,wish,v,ước,trùng,"trùng từ, loại từ và nghĩa với mục giữ lại",wish:v:1
+B2,bastard:n:1,bastard,n,"con hoang, đồ khốn","tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,bimbo:n:1,bimbo,n,cô gái xinh nhưng ngờ nghệch (khinh),"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B1,bitch:n:1,bitch,n,chó cái,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,bollocks:v:1,bollocks,v,làm hỏng,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C1,boob:n:1,boob,n,"thằng ngốc, kẻ khờ","tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C1,butch:n:1,butch,n,người đồng tính nữ nam tính (xúc phạm),"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B1,crap:n:1,crap,n,phân,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C1,crappy:adj:1,crappy,adj,tệ hại,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B2,cum:n:1,cum,n,tinh dịch,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B2,dick:n:1,dick,n,cặc,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C1,dumbass:n:1,dumbass,n,đồ ngu,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C1,effing:v:1,effing,adj,chết tiệt (nói tránh từ tục),"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B2,fanny:n:1,fanny,n,"mông, đít","tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B2,fuck:v:1,fuck,v,"làm tình, đụ, chịch (tục)","tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B2,fucking:adj:1,fucking,adj,chết tiệt,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B2,gook:n:1,gook,n,chất nhớt,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,hillbilly:n:1,hillbilly,n,"người nhà quê, dân quê mùa (xúc phạm)","tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B2,hooker:n:1,hooker,n,gái mại dâm,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,horseshit:n:1,horseshit,n,chuyện nhảm nhí,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,hussy:n:1,hussy,n,người đàn bà hư hỏng,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C1,jackass:n:1,jackass,n,"thằng ngốc, đồ ngu","tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,midget:n:1,midget,n,người lùn (xúc phạm),"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,nance:n:1,nance,n,thằng bóng,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,poof:n:1,poof,n,người đồng tính nam (xúc phạm),"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B2,shit:n:1,shit,n,cứt,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,shithead:n:1,shithead,n,đồ ngu,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+B2,slut:n:1,slut,n,đĩ,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,squaw:n:1,squaw,n,từ miệt thị phụ nữ thổ dân Mỹ,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,titty:n:1,titty,n,"vú, bầu vú","tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,turd:n:1,turd,n,cục cứt,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,wank:n:1,wank,n,sự thủ dâm (tục),"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
+C2,wanking:v:1,wanking,v,đang thủ dâm,"tục, xúc phạm",nghĩa chính tục hoặc xúc phạm,
