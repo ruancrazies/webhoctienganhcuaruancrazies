@@ -1,0 +1,49 @@
+key,skill,level,title,text,topic
+p:l:a1:2,listening,A1,At the school office,"A: Good morning. What is your name, please?
+B: My name is Sara Brown.
+A: How old are you, Sara?
+B: I'm eleven.
+A: OK. You are in Miss Green's class. It is in room twelve.
+B: What is my first lesson?
+A: English. It starts at half past eight.",school-education
+p:l:a1:3,listening,A1,Ben's day,"Hi, I'm Ben. I am a bus driver. I get up at five o'clock every day. I have bread and eggs for breakfast. I start work at six and finish at two. In the afternoon I sleep for one hour. In the evening I cook dinner for my wife and my two sons. I don't work on Sunday.",work-study
+p:l:a1:4,listening,A1,A T-shirt for my son,"A: Hi. Can I help you?
+B: Yes, please. I want a T-shirt for my son.
+A: What colour does he like?
+B: He likes blue, but he has many blue T-shirts. Do you have a green one?
+A: Yes, here you are. It is ten dollars.
+B: Great. Do you have a small one?
+A: Sorry, we only have medium and large.
+B: OK. Medium, please.",shopping-money
+p:l:a1:5,listening,A1,Where is the post office?,"A: Excuse me. Where is the post office?
+B: Go straight and turn left at the bank. The post office is next to the cinema.
+A: Is it far?
+B: No. It is five minutes on foot.
+A: Is it open now?
+B: Yes. It closes at four o'clock.",geography-places
+p:r:a1:2,reading,A1,My small room,"I have a small room, but I love it. My bed is next to the window. There are ten books and a blue lamp on my desk. My clothes are in a big white box under the bed. I don't have a TV in my room. At night I read a book in bed and then I sleep. My cat sleeps on the chair.",home-objects
+p:r:a1:3,reading,A1,An email from Peter,"Hi Minh,
+I'm in Da Nang with my family. The weather is sunny and very hot. Our hotel is near the beach. In the morning we swim in the sea. In the afternoon my sister and I eat ice cream, and my parents drink coffee. The food here is good and cheap. We go home on Friday. See you at school on Monday!
+Peter",travel-basics
+p:r:a1:4,reading,A1,The school shop,"The school shop is open from Monday to Friday. It opens at ten o'clock and closes at one o'clock. We sell water, milk, fruit and sandwiches. We don't sell sweets. An apple is one dollar and a sandwich is three dollars. Please bring your own bag.",food-drink
+p:r:a1:5,reading,A1,My friend Hoa,"Hoa is my best friend. She is tall and she has long black hair. She is twelve and I am eleven. She can play the piano, but she can't swim. I can swim very well. On Saturday Hoa teaches me the piano, and on Sunday I teach her to swim. We are always happy together.",people-appearance
+p:l:a2:2,listening,A2,A message for David,"Hi David, this is Emma. I'm calling about the cinema tonight. I'm sorry, but I can't meet you at six because I have to work late. Can we meet at half past seven? The film starts at eight, so we will still have time. Let's meet in front of the cinema, not at the café. Oh, and I have already bought the tickets, so you don't need to buy one. See you later. Bye!",arts-entertainment
+p:l:a2:3,listening,A2,At the doctor's,"A: Good afternoon. What's the problem?
+B: I've had a headache for three days, and I can't sleep well.
+A: Do you spend a lot of time on the computer?
+B: Yes. Last week I worked ten hours a day.
+A: You should rest your eyes every hour and drink more water.
+B: Do I need any medicine?
+A: No, not now. If you don't feel better by Friday, come back and see me.",medical-care
+p:l:a2:4,listening,A2,The weekend weather,"Here is the weather for the weekend. On Saturday morning it will be cloudy, but it won't rain. In the afternoon the sun will come out, and it will be twenty-eight degrees. Sunday will be very different. It will be cooler, with strong wind and heavy rain all day. If you want to go to the beach, go on Saturday afternoon. And don't forget your umbrella on Sunday.",environment-weather
+p:l:a2:5,listening,A2,Grandma's birthday,"A: It's Grandma's birthday next Thursday. What shall we get her?
+B: How about a scarf?
+A: We gave her a scarf last year. She loves her garden, so maybe a plant.
+B: Good idea. I'll buy it on Wednesday after work.
+A: Great, and I'll make a chocolate cake.
+B: Can you make a lemon one? Grandma doesn't like chocolate.
+A: Oh, you're right. Lemon, then.",family
+p:r:a2:2,reading,A2,My first job,"When I was sixteen, I got a summer job in a small bakery. I had to get up at four in the morning because the bread had to be ready before seven. The first week was terrible. I was always tired, and I burned a lot of bread. But Mr Lam, the baker, was very patient and showed me everything again. By the end of the summer, I could make ten kinds of bread. Today I work in an office, but I still bake every weekend.",work-study
+p:r:a2:3,reading,A2,Lost cat,"Our cat Milo has been missing since Tuesday evening. He is three years old and grey, with white feet, and he is wearing a red collar. Milo is friendly, but he is afraid of dogs and loud noise. We last saw him near the library on Oak Street. Please look in your garden and garage. If you find him, don't run after him. Give him some fish and call Anna. We will give fifty dollars to the person who finds him.",nature-animals
+p:r:a2:4,reading,A2,Cycling to work,"Linh used to drive to work every day. The trip was only six kilometres, but it often took forty minutes because of the traffic. Last spring her car broke down, so she borrowed her brother's bicycle. She was surprised because the trip took only twenty-five minutes. Now she cycles to work, but she takes the bus when it rains. She feels healthier and spends less money. Last month she sold her car.",transport
+p:r:a2:5,reading,A2,The City Museum,"The City Museum is open every day except Monday, from nine to five. Tickets are eight dollars for adults and four dollars for students. Children under six don't pay. On the first Sunday of the month, the museum is free for everyone, but it is usually very crowded. You can take photos in most rooms, but you mustn't use a flash. There is a café on the second floor, and you can leave big bags at the front desk.",arts-entertainment

@@ -7,7 +7,7 @@ import { useSpeech } from "@/lib/useSpeech";
 const SKILL_LABEL = { reading: "Bài đọc", listening: "Bài nghe" } as const;
 
 function Listening({ passage }: { passage: ClientPassage }) {
-  const { playing, play, stop } = useSpeech([passage.speech ?? ""]);
+  const { playing, play, stop } = useSpeech([passage.speech ?? ""], { dialogue: true });
   return (
     <div className="stack" style={{ gap: 10 }}>
       {passage.audioUrl ? (

@@ -1,0 +1,81 @@
+key,passage,kind,question,options,answer,explanation
+pq:l:b1:2:1,p:l:b1:2,mcq,Why does the customer call the hotel?,To ask for directions|To cancel the booking|To change the dates,3,"""I'd like to change the dates""."
+pq:l:b1:2:2,p:l:b1:2,mcq,What kind of room will the customer have?,A single room|A family room|A double room,2,Cuối tuần đó hết phòng đôi nên khách nhận phòng gia đình.
+pq:l:b1:2:3,p:l:b1:2,tf,The customer has to pay extra for breakfast.,,FALSE,Giá phòng đã gồm bữa sáng.
+pq:l:b1:2:4,p:l:b1:2,mcq,Why should the customer come by train?,There is nowhere to park|The train is cheaper|The roads are closed,1,"""Our car park is full because of a festival""."
+pq:l:b1:3:1,p:l:b1:3,mcq,Where are the tools?,In the shed|Next to the fence|On the table,1,"""The tools are in the green shed"". Trên bàn là găng tay."
+pq:l:b1:3:2,p:l:b1:3,mcq,What will people do this morning?,Pick tomatoes|Plant vegetables|Paint the fence,2,"""We're going to plant tomatoes and beans""."
+pq:l:b1:3:3,p:l:b1:3,tf,They will paint the fence next Saturday.,,TRUE,Sơn chưa đến nên dời sang thứ Bảy tuần sau.
+pq:l:b1:3:4,p:l:b1:3,mcq,Why shouldn't people water the plants at midday?,The plants are too small|There isn't enough water|The sun is too strong,3,"""Because the sun is too strong""."
+pq:l:b1:4:1,p:l:b1:4,mcq,What did Rosa study?,Law|Cooking|Medicine,1,"""I studied law for two years""."
+pq:l:b1:4:2,p:l:b1:4,mcq,How did Rosa feel about the job in the hotel kitchen?,She found it boring|She was paid well|She loved it,3,"""I had never been so happy"", dù việc nóng, ồn và lương thấp."
+pq:l:b1:4:3,p:l:b1:4,tf,Rosa's father never eats at her restaurant.,,FALSE,Bố Rosa đến mỗi thứ Sáu.
+pq:l:b1:4:4,p:l:b1:4,mcq,What does Rosa find most difficult?,Working long hours|Finding good staff|Working in the heat,2,"""For me, it's finding good staff and keeping them""."
+pq:l:b1:5:1,p:l:b1:5,mcq,What time will the bus leave?,8:15|8:00|8:30,1,"""A quarter past eight"" là 8 giờ 15."
+pq:l:b1:5:2,p:l:b1:5,mcq,Why should students bring lunch?,The food is expensive|The café is closed|They won't have time to buy it,2,"""The museum café is closed this month""."
+pq:l:b1:5:3,p:l:b1:5,tf,Students should take a warm jacket.,,TRUE,Các phòng dưới lòng đất có thể lạnh.
+pq:l:b1:5:4,p:l:b1:5,mcq,When should parents phone the school?,If they want a ticket|If their child needs money|If their child is ill,3,"""If your child is ill, please phone the school office""."
+pq:l:b2:2:1,p:l:b2:2,mcq,What surprised the company?,How much time meetings wasted|How quickly sales increased|How tired people still were,1,"""What surprised us was how much time we had been wasting in meetings""."
+pq:l:b2:2:2,p:l:b2:2,mcq,How was the customer service problem solved?,Staff were paid extra on Fridays|Staff took different days off|The team was made bigger,2,"""Giving people in that team different days off""."
+pq:l:b2:2:3,p:l:b2:2,tf,Sales fell after the change.,,FALSE,"""Sales stayed the same""."
+pq:l:b2:2:4,p:l:b2:2,mcq,What advice is given to other companies?,Close the office every Friday|Cancel all of their meetings|Try the idea before promising it,3,Nên thử sáu tháng trước khi hứa hẹn.
+pq:l:b2:3:1,p:l:b2:3,mcq,What happens if you sleep late on Sunday?,You wake up earlier on Monday|It is harder to sleep that night|You feel worse all day,2,Ngủ muộn làm lệch đồng hồ sinh học nên tối Chủ nhật khó ngủ hơn.
+pq:l:b2:3:2,p:l:b2:3,mcq,What does the speaker compare this to?,Working through the night|Changing jobs every week|Travelling across time zones,3,"""It is a bit like flying across several time zones and back every week""."
+pq:l:b2:3:3,p:l:b2:3,tf,The speaker recommends a nap of about an hour.,,FALSE,Chỉ nên ngủ không quá khoảng hai mươi phút.
+pq:l:b2:3:4,p:l:b2:3,mcq,Which habit does the speaker find most useful?,Getting up at a regular time|Going to bed before midnight|Staying in bed until rested,1,"""Get up at roughly the same time every day""."
+pq:l:b2:4:1,p:l:b2:4,mcq,What was wrong with the desk?,One part was damaged|It was the wrong size|One part was missing,1,"""One of the legs was cracked""."
+pq:l:b2:4:2,p:l:b2:4,mcq,What will the company send?,A full refund|A new desk|A new leg,3,Khách chỉ xin gửi chân bàn mới và quản lý đã đồng ý.
+pq:l:b2:4:3,p:l:b2:4,tf,The customer will get some money off the price.,,TRUE,Được giảm mười phần trăm.
+pq:l:b2:4:4,p:l:b2:4,mcq,What should the customer do with the broken part?,Send it back|Throw it away|Try to repair it,2,"""Just throw it away""."
+pq:l:b2:5:1,p:l:b2:5,mcq,What was going to happen to the building?,It was going to become a school|It was going to be pulled down|It was going to become flats,3,"""Was going to be turned into flats""."
+pq:l:b2:5:2,p:l:b2:5,mcq,How did the group raise the money?,By showing films|By selling shares|By renting out the hall,2,Họ mời mọi người mua cổ phần từ hai mươi bảng.
+pq:l:b2:5:3,p:l:b2:5,tf,The former owner could have sold the building for more.,,TRUE,Ông đã từ chối một mức giá cao hơn từ một nhà xây dựng.
+pq:l:b2:5:4,p:l:b2:5,mcq,Why can't the cinema open yet?,The roof has to be replaced|The owner has not agreed|More money must be raised,1,"""The building still needs a new roof""."
+pq:l:c1:2:1,p:l:c1:2,mcq,"Why, according to the speaker, do trees lose funding?",They are seen as decoration|They damage the drains|They cost more than expected,1,Ta hay chỉ nói về vẻ đẹp của cây nên chúng bị cắt ngân sách đầu tiên.
+pq:l:c1:2:2,p:l:c1:2,mcq,Why do many planting campaigns fail?,Politicians oppose them|The wrong trees are chosen|Nobody pays for aftercare,3,"""There is money to plant, but none to water""."
+pq:l:c1:2:3,p:l:c1:2,tf,Newly planted trees bring most of their benefits within a few years.,,FALSE,Phần lớn lợi ích đến sau hàng chục năm (decades from now).
+pq:l:c1:2:4,p:l:c1:2,mcq,What should a city with little money do?,Improve its drains first|Protect its existing trees|Plant as many trees as it can,2,"""I would rather it looked after the mature trees it already has""."
+pq:l:c1:3:1,p:l:c1:3,mcq,Why doesn't the translator read the whole book first?,To finish the work sooner|To avoid giving away the ending|To enjoy the book more,2,Biết trước kết thúc sẽ vô tình để lộ gợi ý mà tác giả không định đưa ra.
+pq:l:c1:3:2,p:l:c1:3,mcq,How does the translator deal with jokes?,By explaining them in a note|By translating them word for word|By finding one with the same effect,3,"""Any joke that does the same job will serve""."
+pq:l:c1:3:3,p:l:c1:3,tf,The translator once accepted that an author was right.,,TRUE,"""I must admit he was right""."
+pq:l:c1:3:4,p:l:c1:3,mcq,How does the translator feel about rewriting?,It is a price worth paying|It is a waste of time|It should be left to the author,1,Thà sửa lỗi của mình còn hơn làm hỏng sự hồi hộp của tác giả.
+pq:l:c1:4:1,p:l:c1:4,mcq,What is the main concern about the new office?,The length of the lease|The cost of the rent|The distance from home,1,Điều đáng lo là ký hợp đồng thuê mười năm khi nửa nhân viên làm ở nhà.
+pq:l:c1:4:2,p:l:c1:4,mcq,What do the speakers decide to ask for?,A lower rent for the first year|A shorter contract with the landlord|Permission to rent out unused space,3,"""The right to rent out any floors we don't use""."
+pq:l:c1:4:3,p:l:c1:4,tf,The vote will take place as planned.,,FALSE,"""Let's put off the vote"", tức là hoãn bỏ phiếu."
+pq:l:c1:4:4,p:l:c1:4,mcq,What is the first speaker's attitude to the move?,"Firmly against it|In favour, with conditions|Completely indifferent",2,"""I'm not against the move"", nhưng không muốn bị kẹt với phòng trống."
+pq:l:c1:5:1,p:l:c1:5,mcq,What does the speaker compare memory to?,A photograph in an album|A recording that slowly fades|A story told again and again,3,"""A better comparison is a story we retell"". So sánh với bản ghi là cách nghĩ thường gặp mà người nói bác bỏ."
+pq:l:c1:5:2,p:l:c1:5,mcq,What does the speaker say about confidence?,It increases as we get older|It does not prove we are right|It helps us recall details,2,"""Confidence is a poor guide""."
+pq:l:c1:5:3,p:l:c1:5,tf,The speaker thinks the flexibility of memory has some benefits.,,TRUE,Nhờ nó ta có thể hình dung tương lai.
+pq:l:c1:5:4,p:l:c1:5,mcq,What does the speaker advise?,Being less sure of our memories|Relying more on photographs|Writing down important events,1,"""It does suggest a little humility""."
+pq:r:b2:2:1,p:r:b2:2,mcq,Why do some shops throw returned clothes away?,The law does not allow resale|The clothes are usually dirty|Dealing with them costs more,3,"""It is cheaper to throw items away than to deal with them""."
+pq:r:b2:2:2,p:r:b2:2,tf,Customers were angrier about the fees than companies had expected.,,FALSE,"""The reaction has been calmer than feared""."
+pq:r:b2:2:3,p:r:b2:2,mcq,When do shoppers accept a fee?,When delivery is free|When they are told in advance|When the clothes are expensive,2,Khi phí được ghi rõ trước lúc trả tiền.
+pq:r:b2:2:4,p:r:b2:2,mcq,Why are better size guides useful?,They prevent returns|They speed up returns|They make clothes cheaper,1,Dễ xử lý nhất là món hàng không bị trả lại.
+pq:r:b2:3:1,p:r:b2:3,mcq,What advantage do adult learners have?,They have more time to practise|They understand instructions quickly|They are not afraid of mistakes,2,Hai điều còn lại là lợi thế của trẻ em.
+pq:r:b2:3:2,p:r:b2:3,mcq,What is the main problem for older beginners?,They feel embarrassed|They choose difficult music|Their fingers are stiff,1,"""Not their fingers but their pride""."
+pq:r:b2:3:3,p:r:b2:3,tf,Marta practised in a place where nobody could hear her.,,TRUE,Bà tập trong nhà để xe.
+pq:r:b2:3:4,p:r:b2:3,mcq,What does Marta say about the orchestra?,It is only for older people|The music is too hard|Everyone makes mistakes,3,"""She still plays wrong notes, but so does everyone else""."
+pq:r:b2:4:1,p:r:b2:4,mcq,Why did the village first turn off its lights?,To protect wild animals|To reduce its costs|To attract more visitors,2,"""To save money""."
+pq:r:b2:4:2,p:r:b2:4,tf,Crime rose after the lights were switched off.,,FALSE,"Có người lo tội phạm tăng, nhưng ""it did not""."
+pq:r:b2:4:3,p:r:b2:4,mcq,How has winter changed in Stonebeck?,It has become safer|It has become quieter|It has become busier,3,"Mùa đông từng vắng nhất, giờ có khách thuê phòng."
+pq:r:b2:4:4,p:r:b2:4,mcq,What does the guide ask visitors to do?,Use a different kind of light|Arrive before midnight|Leave their cars outside the village,1,Dùng đèn đỏ vì ít ảnh hưởng đến khả năng nhìn trong tối.
+pq:r:b2:5:1,p:r:b2:5,mcq,Why do supporters like named storms?,They are easier to predict|They cause less damage|People notice them more,3,"""People pay more attention to a name than to a technical warning""."
+pq:r:b2:5:2,p:r:b2:5,mcq,How do names help emergency teams?,They prevent confusion|They show how strong a storm is|They save money,1,"Khi có hai cơn bão cùng tuần, các đội biết chắc đang nói về cơn nào."
+pq:r:b2:5:3,p:r:b2:5,tf,A mild storm with a name may make people ignore later warnings.,,TRUE,"""People may ignore the next one""."
+pq:r:b2:5:4,p:r:b2:5,mcq,What do experts say about names?,They should no longer be used|They need clear advice as well|They should sound frightening,2,Tên phải đi kèm thông tin rõ ràng về cơn bão và việc cần làm.
+pq:r:c1:2:1,p:r:c1:2,mcq,Why does the writer compare boredom to hunger?,Both disappear if we wait|Both push us to do something|Both are bad for our health,2,"Cả hai khó chịu ""because it is meant to make us act""."
+pq:r:c1:2:2,p:r:c1:2,mcq,What does the example of chewing gum show?,Distraction does not solve the problem|Bad habits are hard to break|Small pleasures improve our mood,1,Lướt điện thoại làm dịu khó chịu nhưng không chạm tới nguyên nhân.
+pq:r:c1:2:3,p:r:c1:2,tf,The writer thinks people in dull jobs should learn to enjoy boredom.,,FALSE,"""Nobody trapped in a mind-numbing job should be told to savour it""."
+pq:r:c1:2:4,p:r:c1:2,mcq,What is the writer's main point?,Phones make people bored|Boredom should be avoided|A little boredom can be useful,3,Mười lăm phút trống thỉnh thoảng có thể cho ta biết điều gì đó.
+pq:r:c1:3:1,p:r:c1:3,mcq,What does the writer say about the museums' old argument?,It is supported by most visitors|It has never been challenged|It is no longer convincing,3,"""The argument has worn thin"" nghĩa là không còn sức thuyết phục."
+pq:r:c1:3:2,p:r:c1:3,mcq,Why have galleries not been emptied?,Most requests are refused|Few objects are actually claimed|Copies have replaced the originals,2,Phần lớn yêu cầu chỉ liên quan đến một số ít hiện vật đặc biệt.
+pq:r:c1:3:3,p:r:c1:3,tf,Some returned objects are no longer shown to the public.,,TRUE,"""Withdrawn from display altogether""."
+pq:r:c1:3:4,p:r:c1:3,mcq,What might some curators find hard to accept?,"Objects being used, not just kept|Objects being lent for a fee|Visitors losing interest in history",1,Hiện vật được dùng lại trong nghi lễ thay vì chỉ được bảo quản.
+pq:r:c1:4:1,p:r:c1:4,mcq,Why are repairs so often delayed?,Old systems rarely break down|Engineers cannot agree on them|Waiting seems harmless at first,3,Lúc nào cũng có thể hoãn thêm một năm nên người ta cứ hoãn.
+pq:r:c1:4:2,p:r:c1:4,mcq,What does the writer compare delayed repairs to?,A hidden debt|A broken promise|A lost prize,1,"""A form of borrowing that nobody admits to""."
+pq:r:c1:4:3,p:r:c1:4,tf,Politicians are enthusiastic about the idea of an upkeep fund.,,FALSE,"""Predictably lukewarm"" nghĩa là hờ hững, không mặn mà."
+pq:r:c1:4:4,p:r:c1:4,mcq,What does the last sentence suggest?,Old buildings are better than new ones|Real progress includes maintenance|Modern societies build too slowly,2,Xã hội biết xây mà không biết giữ gìn thì chưa hẳn là tiến bộ.
+pq:r:c1:5:1,p:r:c1:5,mcq,What do students who write by hand have to do?,Copy every word they hear|Ask the lecturer to slow down|Choose and reword ideas,3,"""Forced to select and rephrase, since they cannot keep up""."
+pq:r:c1:5:2,p:r:c1:5,mcq,What does the text say about the research?,It has only just begun|Its results are mixed|It proves writing is better,2,"""Studies have reached different conclusions""."
+pq:r:c1:5:3,p:r:c1:5,tf,The writer admits that typing has real advantages.,,TRUE,"Gõ phím nhanh hơn, dễ đọc hơn và dễ sửa hơn nhiều."
+pq:r:c1:5:4,p:r:c1:5,mcq,What does the writer conclude?,The right tool depends on the situation|Schools should stop using computers|Handwriting will soon disappear,1,"""Which one the moment calls for""."
