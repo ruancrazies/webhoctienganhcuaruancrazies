@@ -1,0 +1,81 @@
+key,level,question,options,answer,topic,explanation
+g:a1:11,A1,We ___ in the same class.,are|is|am,are,to-be,Chủ ngữ we đi với are.
+g:a1:12,A1,___ your brother at home?,Are|Is|Am,Is,to-be,Your brother là số ít nên câu hỏi dùng Is.
+g:a1:13,A1,My parents ___ not at work today.,am|is|are,are,to-be,My parents là số nhiều nên dùng are.
+g:a1:14,A1,My sister ___ in a hospital.,working|works|work,works,present-simple,My sister là ngôi thứ ba số ít nên động từ thêm -s.
+g:a1:15,A1,He ___ like fish.,doesn't|isn't|don't,doesn't,present-simple,Phủ định hiện tại đơn với he: doesn't + động từ nguyên mẫu.
+g:a1:16,A1,I ___ have a car.,am not|doesn't|don't,don't,present-simple,Phủ định hiện tại đơn với I: don't + động từ nguyên mẫu.
+g:a1:17,A1,Where ___ your father work?,is|do|does,does,questions,Câu hỏi hiện tại đơn với ngôi thứ ba số ít dùng does.
+g:a1:18,A1,The shop ___ at nine o'clock every day.,open|opens|opening,opens,present-simple,"Every day là thói quen, the shop là số ít nên động từ thêm -s."
+g:a1:19,A1,Look! The baby ___.,is sleeping|sleeps|sleep,is sleeping,present-continuous,Look! cho biết việc đang xảy ra nên dùng am/is/are + V-ing.
+g:a1:20,A1,They ___ football now.,plays|is playing|are playing,are playing,present-continuous,Now đi với hiện tại tiếp diễn; they dùng are.
+g:a1:21,A1,What are you ___?,does|doing|do,doing,present-continuous,Hiện tại tiếp diễn: are + you + V-ing.
+g:a1:22,A1,She has ___ old bike.,an|a|two,an,articles,Old bắt đầu bằng nguyên âm nên dùng an; bike là số ít nên không dùng two.
+g:a1:23,A1,My mother is ___ teacher.,an|some|a,a,articles,Nói nghề nghiệp của một người dùng a/an; teacher bắt đầu bằng phụ âm nên dùng a.
+g:a1:24,A1,___ sun is very hot today.,An|The|A,The,articles,Mặt trời là vật duy nhất nên dùng the.
+g:a1:25,A1,I have three ___.,children|childs|child,children,plural,Số nhiều của child là children (bất quy tắc).
+g:a1:26,A1,These ___ are very heavy.,boxs|box|boxes,boxes,plural,Danh từ tận cùng là x thêm -es: boxes.
+g:a1:27,A1,___ is my friend Nam.,Those|This|These,This,demonstratives,Giới thiệu một người dùng This is.
+g:a1:28,A1,___ shoes are new.,These|That|This,These,demonstratives,Shoes là số nhiều nên dùng these.
+g:a1:29,A1,There ___ a bank near my house.,be|is|are,is,there-is,A bank là số ít nên dùng there is.
+g:a1:30,A1,There ___ five people in my family.,are|is|am,are,there-is,Five people là số nhiều nên dùng there are.
+g:a1:31,A1,___ there any eggs in the fridge?,Is|Do|Are,Are,there-is,Eggs là số nhiều nên câu hỏi dùng Are there.
+g:a1:32,A1,How ___ apples do you want?,many|much|old,many,quantifiers,Apples đếm được nên dùng how many.
+g:a1:33,A1,How ___ water do you drink every day?,long|many|much,much,quantifiers,Water không đếm được nên dùng how much.
+g:a1:34,A1,We don't have ___ bread.,many|any|a,any,quantifiers,Câu phủ định dùng any; bread không đếm được nên không dùng a hay many.
+g:a1:35,A1,This is ___ car.,my father|my fathers|my father's,my father's,possessives,Sở hữu của người: thêm 's sau danh từ.
+g:a1:36,A1,Nam and Lan love ___ dog.,they|their|them,their,possessives,Trước danh từ dùng tính từ sở hữu; Nam and Lan ứng với their.
+g:a1:37,A1,I know Mai. I see ___ every day.,her|hers|she,her,pronouns,Sau động từ dùng đại từ tân ngữ her.
+g:a1:38,A1,This book is for ___.,I|me|my,me,pronouns,Sau giới từ dùng đại từ tân ngữ me.
+g:a1:39,A1,My brother can ___ very fast.,run|running|runs,run,can,Sau can dùng động từ nguyên mẫu.
+g:a1:40,A1,"She ___ swim, but she can ride a bike.",isn't|aren't|can't,can't,can,But cho thấy ý trái ngược; trước động từ nguyên mẫu swim dùng can't.
+g:a1:41,A1,"___ you help me, please?",Is|Can|Are,Can,can,Nhờ giúp đỡ: Can you + động từ nguyên mẫu.
+g:a1:42,A1,I get up ___ six o'clock.,at|in|on,at,prepositions,Trước giờ dùng at.
+g:a1:43,A1,My birthday is ___ May.,at|on|in,in,prepositions,Trước tháng dùng in.
+g:a1:44,A1,We don't go to school ___ Sunday.,on|in|at,on,prepositions,Trước thứ trong tuần dùng on.
+g:a1:45,A1,The bank is ___ the school and the park.,on|at|between,between,prepositions,Between ... and ... nghĩa là ở giữa hai nơi.
+g:a1:46,A1,___ is your birthday? – In March.,Where|When|Who,When,questions,Câu trả lời là thời gian nên hỏi bằng When.
+g:a1:47,A1,___ do you live? – In Hue.,Where|Who|When,Where,questions,Câu trả lời là nơi chốn nên hỏi bằng Where.
+g:a1:48,A1,___ is that woman? – She's my teacher.,When|Who|Where,Who,questions,Câu trả lời cho biết đó là ai nên hỏi bằng Who.
+g:a1:49,A1,I ___ at home yesterday.,were|am|was,was,past-simple,Yesterday là quá khứ; I đi với was.
+g:a1:50,A1,"___ run in the classroom, please.",Not|Don't|No,Don't,imperatives,Câu mệnh lệnh phủ định: Don't + động từ nguyên mẫu.
+g:a2:11,A2,She ___ a new phone last week.,buyed|buys|bought,bought,past-simple,Last week là quá khứ; buy là động từ bất quy tắc: bought.
+g:a2:12,A2,___ you see Mai at the party last night?,Did|Were|Do,Did,past-simple,Câu hỏi quá khứ đơn: Did + chủ ngữ + động từ nguyên mẫu.
+g:a2:13,A2,We didn't ___ any fish yesterday.,catching|catch|caught,catch,past-simple,Sau didn't dùng động từ nguyên mẫu.
+g:a2:14,A2,Where ___ you yesterday afternoon?,was|did|were,were,past-simple,Câu không có động từ chính nên dùng to be; you đi với were.
+g:a2:15,A2,What ___ you doing at eight o'clock last night?,were|did|was,were,past-continuous,Việc đang diễn ra ở một giờ trong quá khứ: were + you + V-ing.
+g:a2:16,A2,They ___ when the teacher came in.,were talking|are talking|talking,were talking,past-continuous,Việc đang diễn ra thì việc khác xen vào: was/were + V-ing.
+g:a2:17,A2,I have never ___ to Japan.,be|been|was,been,present-perfect,Hiện tại hoàn thành: have + V3; have been to nghĩa là đã từng đến.
+g:a2:18,A2,Have you ___ your homework yet?,finish|finishing|finished,finished,present-perfect,Hiện tại hoàn thành: Have + chủ ngữ + V3.
+g:a2:19,A2,She has ___ left. You can still see her bus.,yet|ever|just,just,present-perfect,"Just đứng giữa has và V3, nghĩa là vừa mới."
+g:a2:20,A2,He ___ to London in 2019.,goes|went|has gone,went,past-simple,In 2019 là mốc quá khứ đã qua nên dùng quá khứ đơn.
+g:a2:21,A2,"I usually walk to work, but today I ___ the bus.",am taking|takes|taking,am taking,present-continuous,Today khác với thói quen nên dùng hiện tại tiếp diễn: am + V-ing.
+g:a2:22,A2,My father ___ coffee in the evening.,drinks never|never drinks|never drink,never drinks,frequency,Trạng từ tần suất đứng trước động từ thường; my father nên động từ thêm -s.
+g:a2:23,A2,This bag is ___ than that one.,more expensive|expensiver|most expensive,more expensive,comparatives,So sánh hơn của tính từ dài: more + tính từ.
+g:a2:24,A2,My English is ___ than last year.,good|best|better,better,comparatives,So sánh hơn của good là better.
+g:a2:25,A2,Today is not as ___ as yesterday.,hotter|hot|hottest,hot,comparatives,Not as + tính từ nguyên mẫu + as.
+g:a2:26,A2,Mount Everest is the ___ mountain in the world.,highest|high|higher,highest,superlatives,So sánh nhất của tính từ ngắn: the + tính từ thêm -est.
+g:a2:27,A2,It was the ___ exam of the year.,more difficult|difficultest|most difficult,most difficult,superlatives,So sánh nhất của tính từ dài: the most + tính từ.
+g:a2:28,A2,Look at those clouds! It ___ rain.,is going|goes to|is going to,is going to,future,Đoán dựa vào dấu hiệu trước mắt: be going to + động từ nguyên mẫu.
+g:a2:29,A2,I think she ___ the race.,winning|will win|will wins,will win,future,"Sau will dùng động từ nguyên mẫu, không thêm -s."
+g:a2:30,A2,We ___ our friends at seven tonight.,are meeting|meeting|meets,are meeting,future,Lịch hẹn đã sắp xếp dùng hiện tại tiếp diễn: are + V-ing.
+g:a2:31,A2,"If you ___ hard, you will pass the exam.",will study|studied|study,study,first-conditional,"Điều kiện loại 1: sau if dùng hiện tại đơn, không dùng will."
+g:a2:32,A2,I ___ you if I have time.,will call|called|calling,will call,first-conditional,Điều kiện loại 1: mệnh đề chính dùng will + động từ.
+g:a2:33,A2,You look ill. You ___ see a doctor.,shouldn't|should|are,should,modals,Should dùng để khuyên nên làm gì.
+g:a2:34,A2,We ___ wear a uniform. It is our choice.,don't have to|must|have,don't have to,modals,Don't have to nghĩa là không bắt buộc.
+g:a2:35,A2,"___ I open the window, please?",Have|May|Am,May,modals,May I + động từ nguyên mẫu dùng để xin phép lịch sự.
+g:a2:36,A2,"When I was five, I ___ swim.",can|am|could,could,modals,Could diễn tả khả năng trong quá khứ.
+g:a2:37,A2,There are only ___ eggs left.,much|a little|a few,a few,quantifiers,Eggs đếm được nên dùng a few.
+g:a2:38,A2,"I have ___ money, so I can't buy it.",little|few|many,little,quantifiers,"Money không đếm được; little nghĩa là rất ít, gần như không đủ."
+g:a2:39,A2,There are too ___ cars in this city.,much|many|any,many,quantifiers,Cars đếm được nên dùng too many.
+g:a2:40,A2,"I'm hungry, but there is ___ in the fridge.",anything|any|nothing,nothing,indefinite-pronouns,Câu khẳng định mang nghĩa không có gì dùng nothing.
+g:a2:41,A2,She enjoys ___ novels.,reading|read|to read,reading,gerunds,Enjoy + V-ing.
+g:a2:42,A2,I want ___ a doctor.,being|to be|be,to be,infinitives,Want + to + động từ nguyên mẫu.
+g:a2:43,A2,He went to the shop ___ some milk.,for buy|to buy|buys,to buy,infinitives,Nói mục đích dùng to + động từ nguyên mẫu.
+g:a2:44,A2,He drives very ___.,care|careful|carefully,carefully,adverbs,Bổ nghĩa cho động từ drive dùng trạng từ: carefully.
+g:a2:45,A2,She sings ___.,beautifully|beautiful|beauty,beautifully,adverbs,Bổ nghĩa cho động từ sing dùng trạng từ: beautifully.
+g:a2:46,A2,The man ___ lives next door is a pilot.,where|which|who,who,relative-clauses,Who thay cho người làm chủ ngữ.
+g:a2:47,A2,This is the school ___ I studied.,which|where|who,where,relative-clauses,"Where thay cho nơi chốn, theo sau là chủ ngữ + động từ."
+g:a2:48,A2,"I was tired, ___ I went to bed early.",so|because|but,so,linking-words,So nêu kết quả của việc đứng trước.
+g:a2:49,A2,We have lived here ___ ten years.,for|since|during,for,prepositions,For đi với khoảng thời gian; since đi với mốc thời gian.
+g:a2:50,A2,"I ___ live in a small village, but now I live in the city.",am used to|used to|use to,used to,used-to,"Used to + động từ nguyên mẫu nói về việc trước đây có, nay không còn."

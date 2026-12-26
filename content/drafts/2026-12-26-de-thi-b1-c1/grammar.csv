@@ -1,0 +1,121 @@
+key,level,question,options,answer,topic,explanation
+g:b1:11,B1,She's tired because she ___ all day.,has been working|is working|works,has been working,present-perfect-continuous,Việc kéo dài từ trước đến giờ và để lại kết quả: has been + V-ing.
+g:b1:12,B1,This is the first time I ___ sushi.,eat|have eaten|am eating,have eaten,present-perfect,This is the first time + hiện tại hoàn thành.
+g:b1:13,B1,When ___ you start learning English?,were|have|did,did,past-simple,Hỏi thời điểm trong quá khứ dùng did + động từ nguyên mẫu.
+g:b1:14,B1,She didn't come to the cinema because she ___ the film before.,sees|had seen|has seen,had seen,past-perfect,Việc xảy ra trước một việc khác trong quá khứ dùng had + V3.
+g:b1:15,B1,"When I got to the station, the train ___. I had to wait for the next one.",had already left|already leaves|has already left,had already left,past-perfect,Tàu rời đi trước khi tôi đến nên dùng quá khứ hoàn thành.
+g:b1:16,B1,I cut my finger while I ___ vegetables.,am chopping|have chopped|was chopping,was chopping,past-continuous,Việc đang diễn ra trong quá khứ thì việc khác xen vào: was + V-ing.
+g:b1:17,B1,What ___ you do if you won the lottery?,did|will|would,would,second-conditional,"Điều kiện loại 2: would + động từ, if + quá khứ đơn."
+g:b1:18,B1,"If I ___ you, I would talk to her.",am|were|will be,were,second-conditional,If I were you dùng để khuyên người khác.
+g:b1:19,B1,You won't pass unless you ___ harder.,study|won't study|studied,study,first-conditional,"Unless nghĩa là if not, theo sau là hiện tại đơn dạng khẳng định."
+g:b1:20,B1,"If you heat ice, it ___.",melted|would melt|melts,melts,zero-conditional,Sự thật luôn đúng: cả hai vế dùng hiện tại đơn.
+g:b1:21,B1,English ___ in many countries.,is speaking|is spoken|speaks,is spoken,passive,Tiếng Anh được nói nên dùng bị động: is + V3.
+g:b1:22,B1,The new bridge ___ next year.,will be opened|will opened|was opened,will be opened,passive,Bị động tương lai: will be + V3.
+g:b1:23,B1,My bike ___ yet.,hasn't repaired|wasn't repairing|hasn't been repaired,hasn't been repaired,passive,Bị động hiện tại hoàn thành: has not been + V3.
+g:b1:24,B1,She told me ___ too much.,not worrying|not to worry|don't worry,not to worry,reported-speech,Tường thuật lời khuyên phủ định: tell someone not to + động từ.
+g:b1:25,B1,He asked me where I ___.,lived|do I live|did live,lived,reported-speech,Câu hỏi gián tiếp không đảo ngữ và lùi thì: lived.
+g:b1:26,B1,Mai said she ___ call me the next day.,is|going to|would,would,reported-speech,Tường thuật lùi thì: will thành would.
+g:b1:27,B1,The book ___ I'm reading is very funny.,whose|which|who,which,relative-clauses,Which thay cho vật.
+g:b1:28,B1,That's the girl ___ brother is in my class.,whose|which|who,whose,relative-clauses,"Whose chỉ sự sở hữu, theo sau là danh từ."
+g:b1:29,B1,The town ___ I grew up is very quiet.,that|where|which,where,relative-clauses,"Where thay cho nơi chốn, theo sau là mệnh đề đầy đủ."
+g:b1:30,B1,I'm looking forward to ___ you.,seeing|see|saw,seeing,gerunds,Look forward to + V-ing.
+g:b1:31,B1,She is good at ___ people laugh.,make|to make|making,making,gerunds,Sau giới từ at dùng V-ing.
+g:b1:32,B1,___ too much sugar is bad for you.,Eating|Eat|Eaten,Eating,gerunds,V-ing có thể làm chủ ngữ.
+g:b1:33,B1,We decided ___ a taxi.,take|taking|to take,to take,infinitives,Decide + to + động từ nguyên mẫu.
+g:b1:34,B1,He is too young ___ a car.,for drive|to drive|driving,to drive,infinitives,Too + tính từ + to + động từ nguyên mẫu.
+g:b1:35,B1,She isn't answering. She ___ be asleep.,has|ought|might,might,modals,Might + động từ nguyên mẫu diễn tả điều có thể đúng.
+g:b1:36,B1,That ___ be Tom. He's in Japan now.,mustn't|can't|shouldn't,can't,modals,Can't be dùng khi chắc chắn điều đó không đúng.
+g:b1:37,B1,You ___ better see a dentist.,had|should|would,had,modals,Had better + động từ nguyên mẫu nghĩa là nên.
+g:b1:38,B1,"There ___ be a cinema here, but it closed.",would|used to|is used to,used to,used-to,Used to nói về tình trạng trước đây; would không dùng cho tình trạng.
+g:b1:39,B1,The film wasn't ___ good as the book.,as|than|more,as,comparatives,Not as + tính từ + as.
+g:b1:40,B1,It's getting ___.,cold and cold|more cold and cold|colder and colder,colder and colder,comparatives,So sánh hơn lặp lại nghĩa là càng ngày càng.
+g:b1:41,B1,It was ___ a boring lesson that I fell asleep.,very|such|so,such,so-such,Such + a + tính từ + danh từ + that.
+g:b1:42,B1,The soup was ___ hot that I couldn't eat it.,so|too|such,so,so-such,So + tính từ + that.
+g:b1:43,B1,He isn't tall ___ to reach the shelf.,very|too|enough,enough,too-enough,Tính từ + enough + to + động từ.
+g:b1:44,B1,"___ it was raining, we went for a walk.",Although|Despite|Because of,Although,linking-words,Although + mệnh đề; despite và because of đi với cụm danh từ.
+g:b1:45,B1,Take an umbrella in ___ it rains.,order|spite|case,case,linking-words,In case + mệnh đề nghĩa là phòng khi.
+g:b1:46,B1,"You live near here, ___?",aren't you|don't you|isn't it,don't you,question-tags,Câu khẳng định hiện tại đơn với you: don't you.
+g:b1:47,B1,"She hasn't eaten yet, ___?",has she|did she|hasn't she,has she,question-tags,Câu phủ định thì phần đuôi khẳng định: has she.
+g:b1:48,B1,"This time tomorrow, I ___ on the beach.",will lying|will be lying|lay,will be lying,future-continuous,Việc đang diễn ra tại một thời điểm tương lai: will be + V-ing.
+g:b1:49,B1,Please turn ___ the lights when you leave.,into|after|off,off,phrasal-verbs,Turn off nghĩa là tắt.
+g:b1:50,B1,I need to look ___ my little sister tonight.,out|after|up,after,phrasal-verbs,"Look after nghĩa là chăm sóc, trông nom."
+g:b2:11,B2,"If she had left earlier, she ___ the train.",didn't miss|wouldn't miss|wouldn't have missed,wouldn't have missed,third-conditional,"Điều kiện loại 3: If + had + V3, would have + V3."
+g:b2:12,B2,They would have won if they ___ harder.,had trained|would have trained|trained,had trained,third-conditional,Mệnh đề if của điều kiện loại 3 dùng had + V3.
+g:b2:13,B2,"If I had studied medicine, I ___ a doctor now.",had been|would be|will be,would be,mixed-conditionals,"Điều kiện trong quá khứ, kết quả ở hiện tại (now): would + động từ."
+g:b2:14,B2,I wish I ___ to her party last night.,went|would go|had gone,had gone,wishes,Tiếc việc trong quá khứ: wish + had + V3.
+g:b2:15,B2,I wish it ___ raining. I want to go out.,would stop|will stop|stops,would stop,wishes,Wish + would khi muốn một việc thay đổi.
+g:b2:16,B2,The thief is believed ___ the country last night.,to have left|to be left|having left,to have left,passive-reporting,Is believed to have + V3 nói về việc đã xảy ra trước.
+g:b2:17,B2,It ___ that the company will close.,says|is said|is saying,is said,passive-reporting,It is said that nghĩa là người ta nói rằng.
+g:b2:18,B2,I need to have my car ___.,repairing|to repair|repaired,repaired,causative,Have + vật + V3: nhờ người khác làm.
+g:b2:19,B2,She got her brother ___ her with the move.,help|helped|to help,to help,causative,Get + người + to + động từ nguyên mẫu.
+g:b2:20,B2,You ___ have told me! I was so worried.,ought|should|shall,should,modals-perfect,Should have + V3 trách việc đáng lẽ nên làm; ought phải có to.
+g:b2:21,B2,The ground is wet. It ___ have rained last night.,must|can|shall,must,modals-perfect,Must have + V3 suy đoán gần như chắc chắn về quá khứ.
+g:b2:22,B2,"He ___ have seen me, because he didn't say hello.",mustn't|can't|shouldn't,can't,modals-perfect,Can't have + V3: chắc chắn việc đó đã không xảy ra.
+g:b2:23,B2,You ___ have bought milk. We already have plenty.,needn't|can't|couldn't,needn't,modals-perfect,Needn't have + V3: đã làm nhưng thật ra không cần.
+g:b2:24,B2,"By next June, I ___ here for ten years.",will work|have worked|will have worked,will have worked,future-perfect,By + mốc tương lai đi với will have + V3.
+g:b2:25,B2,Don't call at eight. We ___ dinner then.,have had|will be having|had,will be having,future-continuous,Việc đang diễn ra tại một thời điểm tương lai: will be + V-ing.
+g:b2:26,B2,She was out of breath because she ___.,had been running|runs|has been running,had been running,past-perfect-continuous,Việc kéo dài ngay trước một thời điểm quá khứ: had been + V-ing.
+g:b2:27,B2,"I regret ___ her the truth, because now she's upset.",tell|told|telling,telling,gerunds,Regret + V-ing: hối tiếc việc đã làm.
+g:b2:28,B2,"He stopped ___ ten years ago, and he feels much healthier.",smoke|to smoke|smoking,smoking,gerunds,Stop + V-ing: bỏ hẳn; stop to + động từ: dừng lại để làm việc khác.
+g:b2:29,B2,I can't help ___ when I watch this film.,cry|crying|to cry,crying,gerunds,Can't help + V-ing: không nhịn được.
+g:b2:30,B2,She pretended ___ me.,not to see|don't see|not seeing,not to see,infinitives,Pretend + (not) to + động từ nguyên mẫu.
+g:b2:31,B2,He was made ___ the whole room.,clean|cleaning|to clean,to clean,infinitives,Make ở dạng bị động đi với to: be made to do.
+g:b2:32,B2,"My boss, ___ I have known for years, is leaving.",whom|that|which,whom,relative-clauses,Mệnh đề có dấu phẩy không dùng that; whom thay cho người làm tân ngữ.
+g:b2:33,B2,"The house, the roof of ___ was damaged, is for sale.",that|which|whose,which,relative-clauses,Sau giới từ of dùng which cho vật.
+g:b2:34,B2,"He failed the exam, ___ surprised everyone.",which|that|what,which,relative-clauses,Which thay cho cả ý phía trước.
+g:b2:35,B2,"___ by the noise, the baby started to cry.",Frighten|Frightened|Frightening,Frightened,participle,Em bé bị làm cho sợ nên dùng V3.
+g:b2:36,B2,"___ finished her work, she went home.",Have|Had|Having,Having,participle,Having + V3: làm xong việc này rồi mới làm việc sau.
+g:b2:37,B2,"___ the traffic, we arrived on time.",Even though|Although|In spite of,In spite of,linking-words,In spite of + cụm danh từ.
+g:b2:38,B2,She whispered ___ not to wake the baby.,so as|so that|in order that,so as,linking-words,So as not to + động từ: để không.
+g:b2:39,B2,I'll lend you the money ___ you pay me back by Friday.,unless|as long as|in case,as long as,linking-words,As long as nghĩa là với điều kiện là.
+g:b2:40,B2,"Some people like the city, ___ others prefer the countryside.",despite|therefore|whereas,whereas,linking-words,Whereas nối hai ý trái ngược.
+g:b2:41,B2,Never ___ such a strange story.,have I heard|I have heard|I heard,have I heard,inversion,Never đứng đầu câu thì đảo trợ động từ.
+g:b2:42,B2,Only when I got home ___ that I had lost my phone.,realised I|did I realise|I realised,did I realise,inversion,Only when đứng đầu câu thì đảo ngữ ở mệnh đề chính.
+g:b2:43,B2,He accused me ___ his phone.,for stealing|of stealing|to steal,of stealing,reporting-verbs,Accuse someone of + V-ing.
+g:b2:44,B2,She apologised ___ late.,of being|to be|for being,for being,reporting-verbs,Apologise for + V-ing.
+g:b2:45,B2,It took me months to get used ___ on the left.,to driving|to drive|driving,to driving,be-used-to,Get used to + V-ing: quen dần với.
+g:b2:46,B2,This is by ___ the best restaurant in town.,more|much|far,far,superlatives,By far nhấn mạnh so sánh nhất.
+g:b2:47,B2,___ of the two answers is correct. They are both wrong.,None|Neither|Either,Neither,quantifiers,Neither of the two: không cái nào trong hai cái.
+g:b2:48,B2,___ rich should pay more tax.,The|A|Some,The,articles,The + tính từ chỉ cả một nhóm người.
+g:b2:49,B2,It was Anna ___ solved the problem.,who|which|what,who,cleft,Câu chẻ nhấn mạnh người: It was + người + who.
+g:b2:50,B2,I'd prefer ___ at home tonight.,stayed|to stay|stay,to stay,infinitives,Would prefer + to + động từ nguyên mẫu.
+g:c1:11,C1,Under no circumstances ___ this door.,you open|you should open|should you open,should you open,inversion,Under no circumstances đứng đầu câu thì đảo trợ động từ.
+g:c1:12,C1,Hardly ___ down when the phone rang.,I had sat|did I sit|had I sat,had I sat,inversion,Hardly had + chủ ngữ + V3 ... when.
+g:c1:13,C1,Not until the next morning ___ the damage.,did we discover|we discovered|we did discover,did we discover,inversion,Not until + thời gian đứng đầu thì đảo ngữ ở mệnh đề chính.
+g:c1:14,C1,So ___ that nobody could sleep.,the music was loud|loud was the music|loud the music was,loud was the music,inversion,So + tính từ + be + chủ ngữ + that.
+g:c1:15,C1,"___ you need any help, please let me know.",Should|Could|Would,Should,conditional-inversion,Should + chủ ngữ + động từ thay cho If you should need.
+g:c1:16,C1,"___ we to accept the offer, we would lose money.",Had|Were|Should,Were,conditional-inversion,Were + chủ ngữ + to + động từ thay cho if ở điều kiện loại 2.
+g:c1:17,C1,On no account ___ alone.,should be the patient left|the patient should be left|should the patient be left,should the patient be left,inversion,On no account đứng đầu câu thì đảo trợ động từ lên trước chủ ngữ.
+g:c1:18,C1,I recommend that the meeting ___ postponed.,to be|being|be,be,subjunctive,Recommend that + chủ ngữ + động từ nguyên mẫu.
+g:c1:19,C1,It is essential that every visitor ___ a badge.,to wear|wear|wearing,wear,subjunctive,It is essential that + chủ ngữ + động từ nguyên mẫu.
+g:c1:20,C1,I'd rather you ___ me the truth yesterday.,had told|told|tell,had told,would-rather,Would rather + chủ ngữ + had + V3 khi nói về quá khứ.
+g:c1:21,C1,If only I ___ his advice at the time.,had taken|would take|took,had taken,wishes,If only + had + V3: tiếc việc trong quá khứ.
+g:c1:22,C1,"If I weren't so shy, I ___ to her at the party last night.",will speak|would have spoken|had spoken,would have spoken,mixed-conditionals,"Tính cách ở hiện tại, kết quả trong quá khứ: would have + V3."
+g:c1:23,C1,"___ your support, I would have given up.",Except|Unless|But for,But for,conditionals,But for + danh từ nghĩa là nếu không có.
+g:c1:24,C1,The painting is thought ___ in the sixteenth century.,to be painting|to have been painted|to have painted,to have been painted,passive-reporting,Bức tranh được vẽ trong quá khứ: to have been + V3.
+g:c1:25,C1,There ___ to be several survivors.,is believed|believe|are believed,are believed,passive-reporting,Động từ hòa hợp với several survivors nên dùng are.
+g:c1:26,C1,"___ in 1890, the hotel still has its original doors.",Built|Having built|Building,Built,participle,Khách sạn được xây nên dùng V3.
+g:c1:27,C1,"Not ___ the language, he relied on gestures.",knew|known|knowing,knowing,participle,Not + V-ing nêu lý do ở thể chủ động.
+g:c1:28,C1,"All things ___, it was a success.",considered|considering|to consider,considered,participle,All things considered nghĩa là xét mọi mặt.
+g:c1:29,C1,"Weather ___, the match will start at noon.",permitted|permitting|permits,permitting,participle,Weather permitting nghĩa là nếu thời tiết cho phép.
+g:c1:30,C1,I would appreciate ___ a reply by Monday.,receiving|receive|to receive,receiving,gerunds,Appreciate + V-ing.
+g:c1:31,C1,She narrowly avoided ___ by a car.,hitting|being hit|to be hit,being hit,gerunds,Avoid + V-ing; ở thể bị động là being + V3.
+g:c1:32,C1,He resented ___ like a child.,to be treated|treating|being treated,being treated,gerunds,Resent + being + V3 vì anh ấy bị đối xử.
+g:c1:33,C1,She claims ___ the president in person last year.,having met|meeting|to have met,to have met,infinitives,Claim + to have + V3 nói về việc đã xảy ra.
+g:c1:34,C1,There is no point ___ about it now.,in arguing|to argue|of arguing,in arguing,gerunds,There is no point in + V-ing.
+g:c1:35,C1,"He wrote three novels, none of ___ sold well.",them|which|that,which,relative-clauses,None of which nối mệnh đề quan hệ cho vật.
+g:c1:36,C1,The speed ___ which the disease spread shocked doctors.,on|at|in,at,relative-clauses,Speed đi với giới từ at: at a speed.
+g:c1:37,C1,"___ happens, I will support you.",Wherever|What|Whatever,Whatever,wh-ever,"Whatever làm chủ ngữ, nghĩa là bất cứ điều gì."
+g:c1:38,C1,What I need ___ a long holiday.,is|are|being,is,cleft,What + mệnh đề làm chủ ngữ số ít.
+g:c1:39,C1,It was not until 1998 ___ they met again.,which|that|when,that,cleft,It was not until + thời gian + that.
+g:c1:40,C1,The fact ___ he resigned surprised us all.,that|of|which,that,noun-clauses,The fact that + mệnh đề đầy đủ.
+g:c1:41,C1,You ___ have warned me about the stairs. I nearly fell!,can|may|might,might,modals-perfect,Might have + V3 có thể dùng để trách nhẹ việc người khác không làm.
+g:c1:42,C1,The results ___ well change before the final count.,must|may|shall,may,modals,May well + động từ: rất có thể.
+g:c1:43,C1,"___ difficult the task may seem, do not give up.",Although|Whatever|However,However,concession,However + tính từ: dù ... đến đâu.
+g:c1:44,C1,He spoke slowly ___ he be misunderstood.,lest|unless|so that,lest,linking-words,"Lest + động từ nguyên mẫu: để khỏi, e rằng."
+g:c1:45,C1,"Much ___ I admire her, I can't agree with her.",as|than|while,as,concession,Much as + mệnh đề: mặc dù rất.
+g:c1:46,C1,"The plan failed, ___ because of poor timing.",no less|not least|the least,not least,linking-words,"Not least nghĩa là nhất là, đặc biệt là."
+g:c1:47,C1,"Exhausted ___ she was, she kept working.",so|if|as,as,concession,Tính từ + as + chủ ngữ + be: mặc dù.
+g:c1:48,C1,"I haven't read it, but I've been meaning ___.",to|it|so,to,ellipsis,Giữ lại to để tránh lặp cả cụm to read it.
+g:c1:49,C1,The new version is nowhere ___ as good as the old one.,close|near|far,near,comparatives,Nowhere near as ... as: kém xa.
+g:c1:50,C1,She is second ___ none when it comes to chess.,by|of|to,to,idioms,Second to none nghĩa là không thua kém ai.
