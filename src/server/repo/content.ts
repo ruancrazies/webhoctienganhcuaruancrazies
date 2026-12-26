@@ -1,5 +1,6 @@
 import { createAdminClient } from "../db";
 import { ServiceError } from "../errors";
+import { pickDistractors } from "../../core/distractors";
 import { INSIGHT_CFG } from "../../core/insights";
 import { shuffle } from "../../core/questions";
 import type { Cefr, GrammarQ, Sentence, Word } from "../../core/types";
@@ -187,18 +188,12 @@ export async function distractorPools(
       if (pool.size >= need) break;
       for (const row of await randomRows(pos, c, need - pool.size + own.size, rng)) if (!own.has(row.id)) pool.set(row.id, row);
     }
-    const list = [...pool.values()];
+    const list = [...pool.values()].map((r) => ({ en: r.en, vi: r.vi, viAlt: r.vi_alt }));
     group.forEach((w, k) => {
-      const banned = new Set([w.vi, ...(w.viAlt ?? [])].map((s) => s.normalize("NFC").trim()));
-      const viOut: string[] = [];
-      const enOut: string[] = [];
-      for (let j = 0; j < list.length && (viOut.length < PER_WORD_DISTRACTORS || enOut.length < PER_WORD_DISTRACTORS); j++) {
-        const row = list[(k * 3 + j) % list.length]; // xoay vòng để mỗi từ nhận bộ nhiễu khác nhau
-        if (viOut.length < PER_WORD_DISTRACTORS && !banned.has(row.vi.normalize("NFC").trim())) viOut.push(row.vi);
-        if (enOut.length < PER_WORD_DISTRACTORS && row.en.toLowerCase() !== w.en.toLowerCase()) enOut.push(row.en);
-      }
-      vi[w.id] = viOut;
-      en[w.id] = enOut;
+      // xoay vòng để mỗi từ nhận bộ nhiễu khác nhau
+      const d = pickDistractors(w, list, k * 3, PER_WORD_DISTRACTORS);
+      vi[w.id] = d.vi;
+      en[w.id] = d.en;
     });
   });
   return { vi, en };
